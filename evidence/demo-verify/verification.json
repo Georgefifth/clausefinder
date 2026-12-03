@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "attempt": 1,
+  "attempt": 2,
   "maxAttempts": 2,
   "exhaustedRetries": false,
   "video": "/home/yap/Hack/devwoc/submission/assets/demo.mp4",
   "durationSec": 116.971,
-  "sizeBytes": 22275989,
-  "bitRate": 1523522,
+  "sizeBytes": 22431153,
+  "bitRate": 1534134,
   "videoStream": {
     "codec": "h264",
     "width": 1920,
@@ -19,7 +19,7 @@
   "decodeClean": true,
   "decodeErrors": null,
   "loudness": {
-    "integratedLufs": -16.24,
+    "integratedLufs": -16.23,
     "truePeakDbTp": -1.47,
     "lra": 4.1
   },
@@ -96,7 +96,7 @@
     {
       "name": "loudness_lufs",
       "status": "PASS",
-      "observed": "-16.24 LUFS, peak -1.47 dBTP",
+      "observed": "-16.23 LUFS, peak -1.47 dBTP",
       "threshold": "target -16 +-2.5 LUFS, peak <=0 dBTP"
     },
     {

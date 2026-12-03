@@ -31,22 +31,24 @@ function HookSlide() {
         tag: "APP SIGN-UP",
         badge: "Discord ToS",
         title: "Review the Terms of Service",
-        meta: "9,769 words",
-        rows: ["Tap Accept to continue"],
+        meta: "9,769 words · effective December 15, 2026",
+        rows: [
+          { label: "Document", value: "Terms of Service" },
+          { label: "Length", value: "9,769 words" },
+          { label: "Your choice", value: "Tap Accept to continue" },
+        ],
       }}
       backCard={{
         tag: "THE BURIED CLAUSES",
         title: "What you actually agreed to",
-        rows: [
-          "ARB-1 · Binding arbitration",
-          "CAW-1 · Class-action waiver",
-          "TRM-1 · Termination at any time",
-        ],
+        detail: "Binding arbitration. A class-action waiver. Termination at any time.",
+        quote: "…we reserve the right to suspend or terminate your account … for any reason…",
+        source: "Discord Terms of Service — flagged as TRM-1, Serious",
       }}
       stampText="FLAGGED"
       stampTone="danger"
-      flipAtFrame={40}
-      stampAtFrame={85}
+      flipAtFrame={60}
+      stampAtFrame={105}
     />
   );
 }
