@@ -1,0 +1,1 @@
+51 rule entries counted in src/engine/rules.ts (claim: 51)

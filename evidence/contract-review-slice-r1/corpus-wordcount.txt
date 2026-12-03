@@ -1,0 +1,8 @@
+9769 evidence/ruleset-validation/corpus/discord.txt (matches spec claim 9,769 words)
+  8647 evidence/ruleset-validation/corpus/apple.txt
+  9769 evidence/ruleset-validation/corpus/discord.txt
+  4725 evidence/ruleset-validation/corpus/google.txt
+ 17891 evidence/ruleset-validation/corpus/microsoft.txt
+  6814 evidence/ruleset-validation/corpus/spotify.txt
+  7726 evidence/ruleset-validation/corpus/steam.txt
+ 55572 total

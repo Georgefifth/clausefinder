@@ -35,14 +35,15 @@ Every label a user will read, written the way they would say it. No internal nam
 | empty result | No red flags found in this text. That's rare — you can still read the full text below. | report state |
 | too-short input | Paste the terms of service you want to check — at least a few sentences. | input error |
 | example data | Example: an excerpt of Discord's real Terms of Service (effective December 2026) | example banner |
-| privacy | Your text never leaves this tab. No uploads, no accounts, no API keys. | under the fold |
+| privacy | Your text never leaves this tab, and nothing is saved — refreshing clears it. No uploads, no accounts, no API keys. | under the fold |
+| legal safety | Not legal advice. | persistent footer line |
 | rule inspector | Every rule, in plain words | inspector view |
 | copy report | Copy report / Report copied | summary bar button |
 
 ## States
 | Screen | Empty | Loading | Success | Error / bad input |
 |---|---|---|---|---|
-| Home (input) | A calm textarea with the placeholder "Paste the terms of service here…", focus on page load; buttons visible; example button always available | Scan is synchronous (<1 s for a full real ToS); for very large pastes the button shows "Scanning…" and results replace the view within a second | (moves to Report) | **Paste with no text / under ~200 characters:** message under the textarea: "Paste the terms of service you want to check — at least a few sentences.", input keeps focus, user's typed text preserved. **Text with no matches:** the Report shows "No red flags found in this text." with the source pane still available. |
+| Home (input) | A calm textarea with the placeholder "Paste the terms of service here…", focus on page load; buttons visible; example button always available | Scan is synchronous (<1 s for a full real ToS); for very large pastes the button shows "Scanning…" and results replace the view within a second | (moves to Report) | **Paste with no text / fewer than 200 characters:** message under the textarea: "Paste the terms of service you want to check — at least a few sentences.", input keeps focus, user's typed text preserved. **Text with no matches:** the Report shows "No red flags found in this text." with the source pane still available. |
 | Report | — | — | Findings ranked Serious → Worth knowing → Standard; summary counts; source pane shows the full pasted text with every finding underlined; clicking a finding highlights and scrolls to its sentence; Copy report puts plain text on the clipboard and confirms with "Report copied" | If the pasted text cannot be segmented (e.g. no sentence punctuation at all), findings still attempt a whole-text match; the copy report and source pane still work |
 | Rules inspector | All 51 rules listed with ID, plain name, family label, severity word, plain-English meaning — the same text the scanner uses | — | — | — |
 
