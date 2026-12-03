@@ -1,0 +1,82 @@
+[
+  {
+    "tag": "button",
+    "cls": "btn btn-secondary btn-edit",
+    "aria": null,
+    "text": "Scan different text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "btn btn-primary",
+    "aria": null,
+    "text": "Copy report",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 1 of the list, Broad licence to your content)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 2 of the list, Broad licence to your content)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 3 of the list, Licence is perpetual and irrevocable)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 4 of the list, Account can end at any time)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 5 of the list, You indemnify the company)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 6 of the list, Class action waiver)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  }
+]

@@ -401,6 +401,12 @@ textarea[aria-invalid="true"] {
   box-shadow: var(--shadow-2);
 }
 
+/* Keyboard users get the same affordance as the pointer: a visible ring on the card itself. */
+.card:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
 .card-active {
   border-color: var(--accent-primary);
   box-shadow: var(--shadow-2);

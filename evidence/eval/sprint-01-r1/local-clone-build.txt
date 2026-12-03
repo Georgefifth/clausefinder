@@ -1,0 +1,18 @@
+== ls-files .env grep ==
+(exit 1)
+== git grep secrets ==
+(exit 1)
+== npm install ==
+== npm run build ==
+> clausefinder@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 1581 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.73 kB │ gzip:  0.45 kB
+dist/assets/index-yEUk8VrC.css   11.82 kB │ gzip:  2.91 kB
+dist/assets/index-BBtcZ_xP.js   198.11 kB │ gzip: 63.67 kB
+✓ built in 628ms

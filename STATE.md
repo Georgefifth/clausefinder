@@ -2,11 +2,11 @@
 
 - hackathon: devwoc
 - url: https://devwoc.devpost.com/
-- stage: 3
+- stage: 4
 - status: in_progress
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
-- human_approved_slice: no
+- human_approved_slice: yes
 - human_approved_demo: no
 - human_submitted: no
 - updated: 2026-12-03

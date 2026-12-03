@@ -1,0 +1,103 @@
+{
+  "url": "https://devwoc.vercel.app",
+  "at": "2026-12-03T16:17:30.867Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 2305,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "ClauseFinder — see what you're agreeing to",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 388,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0,
+      "lowContrastShare": 0,
+      "upperShare": 0.05128205128205128,
+      "families": [
+        [
+          "Geist",
+          388
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 4,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 73,
+      "controlsTotal": 4,
+      "controlsInFold": 4
+    },
+    "laptop": {
+      "loadMs": 2309,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "ClauseFinder — see what you're agreeing to",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1366,
+      "totalChars": 388,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0,
+      "lowContrastShare": 0,
+      "upperShare": 0.05128205128205128,
+      "families": [
+        [
+          "Geist",
+          388
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 4,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 73,
+      "controlsTotal": 4,
+      "controlsInFold": 4
+    },
+    "mobile": {
+      "loadMs": 2245,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "ClauseFinder — see what you're agreeing to",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 388,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0,
+      "lowContrastShare": 0,
+      "upperShare": 0.05128205128205128,
+      "families": [
+        [
+          "Geist",
+          388
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 4,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 73,
+      "controlsTotal": 4,
+      "controlsInFold": 4
+    }
+  },
+  "findings": []
+}

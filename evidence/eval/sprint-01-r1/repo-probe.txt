@@ -1,0 +1,28 @@
+== git remote -v ==
+(exit 0)
+== git stash list ==
+== git worktree list ==
+/home/yap/Hack/devwoc  67d779b [master]
+== repo_url from config ==
+''
+== curl empty repo_url ==
+000
+== git ls-remote with empty url ==
+fatal: no path specified; see 'git help pull' for valid url syntax
+(exit 128)
+== gh auth/repo probe ==
+Georgefifth/hackathon-pipeline		private	2026-12-03T13:42:37Z
+Georgefifth/demo-recorder	Code-driven Technical Presentation & Hackathon Demo Video Engine (Remotion + React SVG + Three.js/GSAP 3D + Playwright Live Capture + Edge-TTS/GPT-SoVITS + WhisperX + Librosa + Blender + Manim + FFmpeg)	public	2026-12-03T13:42:34Z
+Georgefifth/sysknife	An AI that administers Linux through typed, approval-gated, Ed25519-audited actions. The model selects the action; the daemon builds the command.	public, fork	2026-12-03T05:39:58Z
+Georgefifth/journey	The Build Log — a signal trace of hackathons: what I built, what broke, what I learned.	public	2026-12-03T02:59:19Z
+Georgefifth/stackcheck	Paste a docker compose file. See what users actually reported after upgrading each pinned image — verbatim quotes, maintainer verdicts, and re-pin steps.	public	2026-12-03T02:06:55Z
+Georgefifth/leakledger		public	2026-11-30T18:26:34Z
+Georgefifth/kiroween-2026		private	2026-11-30T08:51:17Z
+Georgefifth/kiroween-2026-v2		private	2026-11-28T03:21:02Z
+Georgefifth/packport-meetthebuilders		public	2026-11-26T01:13:34Z
+Georgefifth/deskhud-kit-kiroween		public	2026-11-24T08:24:38Z
+Georgefifth/aegisgate-moomoo-qoder		public	2026-11-23T14:50:11Z
+Georgefifth/hermes-agent	The agent that grows with you	public, fork	2026-11-23T08:48:15Z
+Georgefifth/mojo-dllm	Local inference for diffusion language models (LLaDA, Dream), written in Mojo	public, fork	2026-11-23T08:28:52Z
+Georgefifth/roadguardian		public	2026-11-19T17:35:25Z
+Georgefifth/harshield-workbench		public	2026-11-19T17:35:23Z

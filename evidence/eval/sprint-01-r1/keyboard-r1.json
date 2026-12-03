@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "name": "c1-cards-are-tab-stops",
+      "ok": false,
+      "ms": 31,
+      "error": "Error: expected 11 card <article> tab stops, got 0. Tab sequence: button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.link-btn -> BODY."
+    },
+    {
+      "name": "c2-enter-on-card-jumps",
+      "ok": false,
+      "ms": 1,
+      "error": "Error: card <article> cannot receive focus (no tabIndex) — precondition of the check fails"
+    },
+    {
+      "name": "c3-space-on-card-jumps-no-scrollfirst",
+      "ok": false,
+      "ms": 1,
+      "error": "Error: card <article> cannot receive focus (no tabIndex) — precondition of the check fails"
+    },
+    {
+      "name": "c4-inner-button-enter-fires-once",
+      "ok": true,
+      "ms": 1768,
+      "siCalls": 1
+    },
+    {
+      "name": "c5-drag-select-no-jump",
+      "ok": true,
+      "ms": 1262,
+      "selection": {
+        "collapsed": false,
+        "text": "“Your content is yours, but",
+        "insideCard": true
+      }
+    },
+    {
+      "name": "c6-plain-card-click-jumps",
+      "ok": true,
+      "ms": 1688,
+      "pulse": {
+        "fid": "1",
+        "text": "But by using our services, you grant us a license to use, reproduce, distribute, create derivative works of, display, and perform your content.",
+        "inViewport": true,
+        "top": 331
+      }
+    },
+    {
+      "name": "e1-enter-on-active-card-idempotent",
+      "ok": false,
+      "ms": 2,
+      "error": "Error: card <article> cannot receive focus (no tabIndex) — precondition of the edge case fails"
+    },
+    {
+      "name": "e2-tab-order-card-before-button",
+      "ok": false,
+      "ms": 607,
+      "error": "Error: no finding card is a tab stop after keyboard-only scan: button.btn -> button.btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn -> button.jump-btn"
+    },
+    {
+      "name": "info-keyboard-flow-via-inner-buttons",
+      "ok": true,
+      "ms": 2227,
+      "tabsToFirstJumpBtn": 3
+    },
+    {
+      "name": "console-clean",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "nCards": 11
+}

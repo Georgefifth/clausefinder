@@ -1,0 +1,75 @@
+{
+  "url": "http://localhost:5173",
+  "results": [
+    {
+      "name": "c1-cards-are-tab-stops",
+      "ok": true,
+      "seq": [
+        "card sev-border-high",
+        "jump-btn",
+        "card sev-border-high",
+        "jump-btn"
+      ]
+    },
+    {
+      "name": "c2-enter-on-card-jumps",
+      "ok": true,
+      "pulse": {
+        "fid": "2",
+        "text": "This license is worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no ",
+        "inViewport": true,
+        "top": 401
+      }
+    },
+    {
+      "name": "c3-space-on-card-jumps-no-page-scroll",
+      "ok": true,
+      "before": 32,
+      "immediate": 32,
+      "afterSpace": 211,
+      "afterEnter": 211
+    },
+    {
+      "name": "c4-inner-btn-enter-once",
+      "ok": true,
+      "fires": 1
+    },
+    {
+      "name": "c5-drag-select-no-jump",
+      "ok": true,
+      "selLen": 12,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "name": "c6-plain-click-jumps",
+      "ok": true,
+      "pulse": {
+        "fid": "3",
+        "text": "Subject to applicable law, we reserve the right to suspend or terminate your account and/or your access to some or all of our services with ",
+        "inViewport": true,
+        "top": 401
+      },
+      "cls": "card sev-border-high card-active"
+    },
+    {
+      "name": "e1-enter-on-active-card-idempotent",
+      "ok": true
+    },
+    {
+      "name": "e2-keyboard-only-tab-order",
+      "ok": true,
+      "stops": [
+        "BUTTON.btn btn-secondary btn-edit",
+        "BUTTON.btn btn-primary",
+        "ARTICLE.card sev-border-high",
+        "BUTTON.jump-btn",
+        "ARTICLE.card sev-border-high",
+        "BUTTON.jump-btn",
+        "ARTICLE.card sev-border-high",
+        "BUTTON.jump-btn"
+      ]
+    }
+  ],
+  "consoleErrors": []
+}

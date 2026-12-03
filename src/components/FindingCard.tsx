@@ -52,12 +52,23 @@ export function FindingCard({
   return (
     <article
       className={`card sev-border-${finding.severity}${active ? " card-active" : ""}`}
+      tabIndex={0}
       onClick={(e) => {
         // Selecting text inside the card (to copy a quote) must not trigger the jump.
         const sel = window.getSelection();
         if (sel && !sel.isCollapsed) return;
         void e;
         onJump();
+      }}
+      onKeyDown={(e) => {
+        // Keyboard parity for the whole-card pointer affordance. Keys that
+        // bubble up from the inner jump button are left to that button so
+        // Enter there fires the jump exactly once.
+        if (e.target !== e.currentTarget) return;
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault(); // Space would scroll the page instead of jumping.
+          onJump();
+        }
       }}
     >
       <p className="card-top">
