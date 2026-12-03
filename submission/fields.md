@@ -71,15 +71,15 @@ Upload `submission/assets/demo.mp4` from this repo to YouTube (public or unliste
 
 ## Image gallery
 
-Upload each with its caption (all captions under 150 characters).
+Upload each with its caption (all captions under 140 characters).
 
 | File | Caption |
 |---|---|
 | submission/assets/thumbnail.png | Thumbnail card: the product headline with a real report screenshot. |
 | submission/assets/gallery-01-home.png | Paste any terms of service, or click Try a real example. No account, no setup — the scan runs in your browser. |
-| submission/assets/gallery-02-example-report.png | A ranked report on a real excerpt of Discord's Terms of Service: each flag shows the exact sentence, the rule that matched, and what it means. |
+| submission/assets/gallery-02-example-report.png | Ranked report on a real Discord ToS excerpt: every flag shows the exact sentence, matched rule, plain-English meaning, and next step. |
 | submission/assets/gallery-03-highlight.png | Click a finding and the sentence lights up in your own text — verify the words yourself instead of trusting a score. |
-| submission/assets/gallery-04-steam-report.png | Steam's real 7,726-word Subscriber Agreement pasted in full: the unilateral-amendment and termination-without-notice clauses, each with its quote. |
+| submission/assets/gallery-04-steam-report.png | Steam's 7,726-word Subscriber Agreement pasted in full: flags unilateral changes and termination without notice with exact quotes. |
 | submission/assets/gallery-05-rules.png | Every rule is inspectable — ID, name, and plain-English meaning — in the app and in the open-source repo. |
 
 ## Sponsor tools
