@@ -5,10 +5,11 @@ Durable facts a fresh session needs. Read at session start. Keep it short and cu
 
 ## Decisions
 - 2026-12-03 Idea A (ClauseFinder) approved by human; brief stands as written in project/brief.md.
-- 2026-12-03 Kill criterion PASSED before any UI: 51 deterministic regex rules (src/engine/rules.ts) + scan engine (src/engine/scan.ts) tested against 6 real policies (evidence/ruleset-validation/): 135 findings, 2.2% FP (kill threshold 25%), zero misses of existing arbitration/indemnity/unilateral-change/termination clauses. See evidence/ruleset-validation/report.md.
+- 2026-12-03 Kill criterion PASSED before any UI: 51 deterministic regex rules (src/engine/rules.ts) + scan engine (src/engine/scan.ts) tested against 6 real policies (evidence/ruleset-validation/): 135 findings, 2.2% FP (kill threshold 25%), zero misses of existing arbitration/indemnity/unilateral-change/termination clauses. See evidence/ruleset-validation/report.md. (Post-benchmark-guard engine: 132 findings, 2.3% FP — the numbers in all public copy.)
 - 2026-12-03 Design direction: product-grade (light, calm, ChatGPT/Kiro bar per taste/mine/mine.md). Single accent #7C4DFF for primary action only.
 - 2026-12-03 Stack: Vite + React + TypeScript, plain CSS with design/tokens.css variables, lucide-react icons. No backend, no API keys, everything client-side.
 - 2026-12-03 processes_user_input=true (users paste arbitrary text); gate 5 real-input fixtures = the validated 6-policy corpus already in evidence/ruleset-validation/corpus/.
+- 2026-12-03 Stage 7 package complete: fields.md/checklist.md/bonus drafts + demo.mp4/thumbnail.png/5 gallery shots in submission/; gallery captured by evidence/scripts/capture-gallery.mjs (3:2, dpr2), thumbnail by evidence/scripts/make-thumbnail.mjs; all images VLM-reviewed PASS. Only human steps remain: YouTube upload, Devpost form, Submit, set human_submitted: yes. Do NOT submit or upload — human-only.
 
 ## Gotchas
 - Web search is DOWN (HTTP 402 provider credit) — do not retry; use webfetch or curl.

@@ -21,4 +21,7 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | nothing you paste leaves the browser tab — no uploads, no accounts, no API keys, no analytics | evidence/eval/slice-r2/desktop-r2-results.json | file |
 | no AI model calls and no backend — the scan is a deterministic ruleset running client-side | src/engine/rules.ts | file |
 | a 9,769-word policy takes about 49 minutes to read at 200 words per minute — the report shows the reading time it saves | evidence/eval/final-fixtures/fixtures-live-rerun.json | file |
+| the example report appears in under three seconds — measured at 291 ms on a cold load | evidence/eval/final-fixtures/pitch-rehearsal.json | file |
+| the largest policy in the validation corpus, Microsoft's Services Agreement, is 17,891 words | evaluation/fixture-results.md | file |
+| the demo video runs about 117 seconds | evidence/demo-verify/verification.json | file |
 

@@ -2,6 +2,8 @@
 
 ClauseFinder shows you the red flags in any terms of service — the exact sentence, in plain English — before you click agree.
 
+**Try it live: https://devwoc.vercel.app** — instant demo: click **Try a real example** and a ranked report on a real excerpt of Discord's Terms of Service appears in seconds. No account needed. Then paste any policy of your own.
+
 Paste any policy (or load the bundled real example). The 51 deterministic rules run entirely in your browser; nothing you paste is uploaded, saved, or sent anywhere. Every red flag displays the verbatim sentence from your own text, the rule that matched it, a plain-English meaning, and one concrete action you can take.
 
 **Not legal advice** — a reading aid that shows you what the words say.
