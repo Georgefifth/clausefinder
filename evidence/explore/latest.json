@@ -1,0 +1,266 @@
+{
+  "url": "http://localhost:5173",
+  "seed": 42,
+  "steps_per_viewport": 20,
+  "checked_at": "2026-12-03T15:37:03.322Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Try a real example"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 11,
+          "label": "button:Show this sentence in your text (finding 10 of the list, Ter"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Show this sentence in your text (finding 1 of the list, Broa"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Show this sentence in your text (finding 2 of the list, Broa"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Show this sentence in your text (finding 11 of the list, Con"
+        },
+        {
+          "step": 6,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Show this sentence in your text (finding 2 of the list, Broa"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 10,
+          "label": "button:Show this sentence in your text (finding 9 of the list, Jury"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Show this sentence in your text (finding 1 of the list, Broa"
+        },
+        {
+          "step": 9,
+          "action": "click",
+          "targetIdx": 9,
+          "label": "button:Show this sentence in your text (finding 8 of the list, Jury"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "textarea:Paste the terms of service here…"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 3,
+          "label": "button:See the 51 rules"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Back"
+        },
+        {
+          "step": 14,
+          "action": "dblclick",
+          "targetIdx": 1,
+          "label": "button:Find the red flags"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Scan different text"
+        },
+        {
+          "step": 16,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:Try a real example"
+        },
+        {
+          "step": 17,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Show this sentence in your text (finding 1 of the list, Broa"
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 6,
+          "label": "button:Show this sentence in your text (finding 5 of the list, You "
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Show this sentence in your text (finding 3 of the list, Lice"
+        },
+        {
+          "step": 20,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Scan different text"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Try a real example"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Show this sentence in your text (finding 2 of the list, Broa"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Show this sentence in your text (finding 1 of the list, Broa"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 10,
+          "label": "button:Show this sentence in your text (finding 9 of the list, Jury"
+        },
+        {
+          "step": 5,
+          "action": "dblclick",
+          "targetIdx": 7,
+          "label": "button:Show this sentence in your text (finding 6 of the list, Clas"
+        },
+        {
+          "step": 6,
+          "action": "dblclick",
+          "targetIdx": 3,
+          "label": "button:Show this sentence in your text (finding 2 of the list, Broa"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Copy report"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 9,
+          "label": "button:Show this sentence in your text (finding 8 of the list, Jury"
+        },
+        {
+          "step": 9,
+          "action": "dblclick",
+          "targetIdx": 12,
+          "label": "button:Show this sentence in your text (finding 11 of the list, Con"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:See the 51 rules"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Back"
+        },
+        {
+          "step": 13,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "",
+          "label": "textarea:Paste the terms of service here…"
+        },
+        {
+          "step": 14,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Find the red flags"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Try a real example"
+        },
+        {
+          "step": 16,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Copy report"
+        },
+        {
+          "step": 17,
+          "action": "dblclick",
+          "targetIdx": 13,
+          "label": "button:See the 51 rules"
+        },
+        {
+          "step": 18,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Back"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Show this sentence in your text (finding 6 of the list, Clas"
+        },
+        {
+          "step": 20,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Copy report"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": null,
+  "flaky_warning": false,
+  "replay_command": "node scripts/browser/explore.mjs \"http://localhost:5173\" --seed 42 --steps 20 --out \"/home/yap/Hack/devwoc/evidence/explore\""
+}

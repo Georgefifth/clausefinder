@@ -10,7 +10,7 @@
   "processes_user_input": true,
   "review_profile": "vultr",
   "idea_selection": "evidence-first",
-  "slice_candidates": 2,
+  "slice_candidates": 1,
   "quality_commands": [
     "npx tsc --noEmit",
     "npm test"

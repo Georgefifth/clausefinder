@@ -1,13 +1,17 @@
 // ClauseFinder scan engine: deterministic, client-side, no dependencies.
 // Splits the pasted text into sentences, matches the ruleset, ranks findings.
 
-import { RULES, SEVERITY_ORDER, type Rule, type Severity } from "./rules.ts";
+import { RULES, SEVERITY_ORDER, type Severity } from "./rules.ts";
 
 export interface Finding {
   ruleId: string;
   ruleName: string;
   family: string;
   severity: Severity;
+  /** What the clause means for the user (from the rule). */
+  meaning: string;
+  /** One concrete action the user can take (from the rule). */
+  action: string;
   /** The exact sentence that matched, verbatim from the source. */
   quote: string;
   /** The substring of the quote that triggered the rule. */
@@ -171,6 +175,8 @@ export function scanDocument(source: string): ScanResult {
         ruleName: rule.name,
         family: rule.family,
         severity: rule.severity,
+        meaning: rule.meaning,
+        action: rule.action,
         quote: sent.text,
         matchText: matched,
         start: sent.start,

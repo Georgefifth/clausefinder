@@ -1,5 +1,6 @@
 # Project memory
 
+
 Durable facts a fresh session needs. Read at session start. Keep it short and current.
 
 ## Decisions

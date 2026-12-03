@@ -1,0 +1,76 @@
+{
+  "stage": "slice",
+  "status": "passed",
+  "mode": "multi",
+  "checks": {
+    "candidate-1": [
+      {
+        "argv": [
+          "python3",
+          "scripts/precheck.py",
+          "--root",
+          ".",
+          "--url",
+          "http://localhost:5173",
+          "--explore"
+        ],
+        "exit": 0,
+        "output": "[ok] code_lint (2 warn)\n[ok] ui_lint\n[ok] quality: npx tsc --noEmit\n[ok] quality: npm test\n[ok] build: npm run build\n[ok] test: npm test\n[ok] explore\n\nPRECHECK OK\n"
+      },
+      {
+        "argv": [
+          "node",
+          "scripts/browser/shared-check.mjs",
+          "http://localhost:5173"
+        ],
+        "exit": 0,
+        "output": "# Shared browser task findings\n\n## First screen\n- Headline: \"Paste any terms of service.\\nSee what you're agreeing to.\"\n- Primary action: \"Find the red flags\"; secondary action: \"Try a real example\"\n- Textarea present and focused on load: true\n- Privacy line visible: \"Your text never leaves this tab, and nothing is saved — refreshing clears it. No uploads, no accounts, no API keys.\"\n- Not-legal-advice footer visible: true\n\n## Core outcome (one click, no account, no user data)\n- Clicking the example button produced a ranked report in 77 ms with 11 findings.\n- Example labelling banner shown: true\n- First finding's quote (verbatim from the bundled text): \"“But by using our services, you grant us a license to use, reproduce, distribute, create derivative \"\n- Clicking the finding highlighted the matching sentence in the source pane: true\n- The highlighted sentence matches the finding's quote: true\n\n## Representative case (full real Discord ToS pasted by the user)\n- Rule IDs found: CAW-1, LIC-1, LIC-2, TRM-1, IND-1, ARB-1, ARB-4, ARB-2, UNI-1, CRE-1, ACC-1, LIA-4, VEN-1, UNI-3, LIA-3, VEN-2\n- Required clause rules (ARB-1, ARB-4, CAW-1, IND-1, TRM-1): all present\n- Summary bar: 15 | Serious | 6 | Worth knowing | 3 | Standard |  | Reading time saved: about 49 minutes · 9769 words |  | Scan different text | Copy report\n- Verbatim check: 24 quotes, 0 not found in the pasted text\n\n## Sharing artifact\n- Button confirmation: \"Report copied\"\n- Clipboard report length: 12707 chars; carries the required source note (\"Scanned by ClauseFinder with 51 deterministic rules, in your browser. Not legal advice.\"): true\n\n## Error path\n- Too-short paste shows a message: true — \"Paste the terms of service you want to check — at least a few sentences.\"\n- Cursor back in the field: true; user text preserved: \"Too short.\"\n- No-match text shows a clean empty state: \"No red flags found in this text.\"\n- Rules inspector lists 51 rules\n\n## Viewport and layout observations (measured)\n- [desktop 1366x625, report state] horizontal overflow: false; buttons under 44px tall: none; severity words shown next to icons: [\"Serious\",\"Worth knowing\"] (never colour alone)\n- [desktop 1366x625, report state] accent-colour controls: 1 primary button(s), other accent-filled controls: 0; result container tint rgb(242, 242, 246) at 24px radius\n- [desktop 1366x625, report state] body 16px, quotes 17px, severity labels 12px; result panes stacked vertically: false; primary button in fold: true\n- [mobile 390x760, report state] horizontal overflow: false; buttons under 44px tall: none; severity words shown next to icons: [\"Serious\",\"Worth knowing\"] (never colour alone)\n- [mobile 390x760, report state] accent-colour controls: 1 primary button(s), other accent-filled controls: 0; result container tint rgb(242, 242, 246) at 24px radius\n- [mobile 390x760, report state] body 16px, quotes 17px, severity labels 12px; result panes stacked vertically: true; primary button in fold: true\n- First screen at 1366x625 — heading, textarea and both buttons fully visible without scrolling: {\"heading\":true,\"textarea\":true,\"primary\":true,\"secondary\":true}\n\n- Screenshots written to evidence/review/inputs/ (desktop-first, desktop-result, mobile-first, mobile-result)\n\nSHARED CHECK PASSED\n"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "candidate": "candidate-1",
+      "model": "vultr/deepseek-v4.1-flash-1017",
+      "criteria": "Verify the observed core result and error recovery against the shared task and contract. Inspect the representative product-use findings, including the starting condition, baseline, result and any required follow-on use. Fail a confirmed missing capability or outcome. Block if there is only bundled-demo evidence or the actual result cannot be established.",
+      "snapshot": "a7c54b5adfa69a4d838da3b936e2ebbda379dffa6e1219db6715d298cc85808c",
+      "status": "invalid_output"
+    },
+    {
+      "candidate": "candidate-1",
+      "model": "vultr/deepseek-v4.1-flash-1017",
+      "criteria": "Verify the observed core result and error recovery against the shared task and contract. Inspect the representative product-use findings, including the starting condition, baseline, result and any required follow-on use. Fail a confirmed missing capability or outcome. Block if there is only bundled-demo evidence or the actual result cannot be established.",
+      "snapshot": "a7c54b5adfa69a4d838da3b936e2ebbda379dffa6e1219db6715d298cc85808c",
+      "verdict": "PASS",
+      "reason": "All stage requirements and acceptance criteria are met. Shared-fixture core and error paths: the first screen shows the headline 'Paste any terms of service. See what you're agreeing to.', a focused textarea, the primary action 'Find the red flags' and secondary 'Try a real example'; clicking the example produced a ranked report in 77 ms with 11 findings, the example banner, a verbatim first quote, and clicking the finding highlighted the matching source sentence. Error recovery preserved the user's text, returned the cursor to the field, and showed 'Paste the terms of service you want to check - at least a few sentences.' for an 11-character paste; a no-match input showed 'No red flags found in this text.' Independent representative use, not the bundled example: pasting the full real Discord Terms of Service (9,769 words) and pressing the primary button rendered 24 findings in about 200 ms (15 Serious, 6 Worth knowing, 3 Standard); required clause rules ARB-1, ARB-4, CAW-1, IND-1 and TRM-1 were all present; all 24 quotes matched the pasted text verbatim (0 mismatches) and click-to-highlight worked. Baseline and follow-on use: manual reading was estimated at about 49 minutes at 200 words/minute, matching the displayed 'about 49 minutes - 9769 words'; 'Copy report' placed a 12,707-character plain-text report on the clipboard with severity, rule name and ID, verbatim sentence, plain-English meaning, action line and the required source note, and confirmed 'Report copied'. First-time comprehension and primary action: the headline communicates the product purpose and both actions are immediately visible. Viewports and visual direction: at desktop 1366x625 and mobile 390x760 there was no horizontal overflow, no buttons under 44 px, severity words accompanied icons, and the primary action was in the fold; desktop result panes were side by side and mobile panes stacked as required. The first screen had one accent-colour primary control, and the result state used a single primary action, a 24 px radius rgb(242,242,246) result container, and the specified 16 px body, 17 px quotes and 12 px severity labels. No confirmed missing capability or outcome was found.",
+      "evidence": [
+        "approved visual expectations",
+        "browser findings",
+        "hard_checks",
+        "product-use findings"
+      ]
+    },
+    {
+      "candidate": "candidate-1",
+      "model": "vultr/mimo-v2.6-flash",
+      "criteria": "Inspect the actual desktop and mobile first and result screenshots against the approved direction and reference images. For each state, name what draws attention first, what a visitor can see without scrolling, and whether that matches the intended outcome and action. Return FAIL with the specific viewport, state, screenshot and violated expectation when the wrong action dominates or the layout obscures key information that the approved direction says to show. Use BLOCKED if required screenshots or the approved visual expectations are absent. A clean browser report alone cannot satisfy this review. Reserve preferences on styling for A/B.",
+      "snapshot": "a7c54b5adfa69a4d838da3b936e2ebbda379dffa6e1219db6715d298cc85808c",
+      "verdict": "PASS",
+      "reason": "All four state screenshots match the approved visual direction. Desktop first (image1, 1366x625): the plain near-black headline 'Paste any terms of service. See what you're agreeing to.' draws attention first, followed by the hero textarea and exactly one violet (#7C4DFF) primary button 'Find the red flags' with the quieter outlined 'Try a real example'; browser findings confirm heading, textarea, primary and secondary button are all fully visible without scrolling (all true), plus the privacy line and not-legal-advice footer are also readable in the fold — no key information is obscured and the primary action is not contested (exactly 1 accent-filled control). Desktop result (image2): attention goes first to the findings list inside the single large rounded tinted container (#F2F2F6, 24px radius, measured) split into findings pane and source pane; the slim summary bar above shows severity counts with icon+word labels ('10 Serious', '1 Worth knowing', '0 Standard'), 'Reading time saved: about 4 minutes · 898 words', and 'Copy report' as the single violet primary action. Each finding leads with the verbatim quote (17px) beside severity word+icon, rule name with inspectable ID (LIC-1), plain-English meaning and action line; flagged source text is underlined and clickable-to-highlight (browser findings: highlight matches quote true). Mobile first (image3, 390x760): headline, supporting sentence, textarea, and both stacked full-width buttons (>=44px, none under 44px measured) are visible without scrolling; one accent control only. Mobile result (image4): panes stack as specified (stacked true), summary counts, reading-time line, and both actions appear above the first finding card within the fold (primary button in fold: true), no horizontal overflow on either viewport. Nothing dominated by the wrong action, no approved expectation about prominence or on-screen information is violated, and the reference bar on image5 (centered-input first screen, large tinted result container) is matched rather than contradicted. Core flow, error path, representative Discord ToS case (24 findings, all five required rules, 0/24 quote mismatches) and the copy-report follow-on artifact are all demonstrated independently, so the candidate passes.",
+      "evidence": [
+        "image1",
+        "image2",
+        "image3",
+        "image4",
+        "image5",
+        "approved visual expectations",
+        "browser findings",
+        "hard_checks",
+        "product-use findings"
+      ]
+    }
+  ],
+  "decisions": [],
+  "winner": "candidate-1",
+  "basis": "acceptance"
+}
