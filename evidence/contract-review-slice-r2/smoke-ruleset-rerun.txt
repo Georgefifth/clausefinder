@@ -1,0 +1,37 @@
+Ruleset:
+  ok   at least 50 rules (found 51)
+  ok   rule IDs are unique
+  ok   every rule has a name, meaning, action and patterns
+Real policies (fixtures):
+  ok   at least 5 real policies in the corpus (found 6)
+  ok   apple.txt: at least 5 findings (found 27)
+  ok   apple.txt: every quote is verbatim at its recorded offsets
+  ok   discord.txt: at least 5 findings (found 24)
+  ok   discord.txt: every quote is verbatim at its recorded offsets
+  ok   google.txt: at least 5 findings (found 10)
+  ok   google.txt: every quote is verbatim at its recorded offsets
+  ok   microsoft.txt: at least 5 findings (found 28)
+  ok   microsoft.txt: every quote is verbatim at its recorded offsets
+  ok   spotify.txt: at least 5 findings (found 22)
+  ok   spotify.txt: every quote is verbatim at its recorded offsets
+  ok   steam.txt: at least 5 findings (found 24)
+  ok   steam.txt: every quote is verbatim at its recorded offsets
+  ok   at least 100 findings across the corpus
+Big-4 clauses:
+  ok   Discord: binding arbitration caught (ARB-1)
+  ok   Discord: class action waiver caught (CAW-1)
+  ok   Discord: indemnification caught (IND-1)
+  ok   Discord: unilateral changes caught (UNI-1)
+  ok   Discord: termination at will caught (TRM-1)
+  ok   Microsoft: arbitration + individual-claims-only caught
+  ok   Spotify: 1-year claim deadline caught (LIA-5)
+  ok   Spotify: trial becomes paid caught (TRI-1)
+  ok   Steam: termination without notice caught (TRM-2)
+  ok   Steam: unilateral amendment caught (UNI-1)
+  ok   Apple: broad content licence caught (LIC-1)
+Benign text (negative control):
+  ok   ordinary prose produces no findings (found 0)
+Robustness:
+  ok   numbered fragments do not crash the scanner
+
+SMOKE TEST PASSED

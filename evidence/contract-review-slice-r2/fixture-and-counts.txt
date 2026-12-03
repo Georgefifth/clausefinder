@@ -1,0 +1,6 @@
+benign fixture exact length (chars): 317
+starts: "Welcome to the winter market. Every Saturday "
+ends: "er. The market closes at dusk."
+above 200-char floor: true
+unique rule IDs in rules.ts: 51
+reading time check: 9769/200 = 48.845 -> rounded 49

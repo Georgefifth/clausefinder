@@ -1,0 +1,4 @@
+digest round2 (current):
+cb4ebc65c2092dbbc4fe938fc31d5965888162703af45c05c288845550d2ac3a
+digest round1 (recorded): 606fc31135f5f5774bc9ff402d9c930ecbb1ad5f6a9297f94d866ada39894e3f
+digest covers: project/brief.md, project/spec.md, design/direction.md, design/ux-contract.md, contracts/slice.md

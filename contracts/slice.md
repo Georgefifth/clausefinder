@@ -23,9 +23,9 @@ This contract covers the first working slice of ClauseFinder: the landing/input 
 
 ## Edge cases
 - [ ] Given an empty input (or fewer than 200 characters), when the user clicks **Find the red flags**, then a message says what to paste ("Paste the terms of service you want to check — at least a few sentences."), the cursor is in the field and nothing the user typed is lost.
-- [ ] Given pasted text that matches no rules, when the user scans it, then the report shows "No red flags found in this text." with the full text still available in the source pane — no error, no empty screen (evaluator uses the engine-verified benign fixture: the "winter market" prose in scripts/smoke-ruleset.ts, 377 characters, 0 engine findings).
+- [ ] Given pasted text that matches no rules, when the user scans it, then the report shows "No red flags found in this text." with the full text still available in the source pane — no error, no empty screen (evaluator uses the engine-verified benign fixture: the "winter market" prose in scripts/smoke-ruleset.ts, 317 characters, 0 engine findings).
 - [ ] Given pasted non-legal prose (an ordinary-English text), when the user scans it, then the scanner produces no fabricated findings — every displayed sentence is verbatim from the pasted text or the result is the no-flags state.
-- [ ] Given a very large paste (a full 18,000-word policy), when the user scans it, then the result appears within 10 seconds on a normal laptop and the page stays interactive: a click on a visible control during the scan responds within 500 ms (measured with Playwright).
+- [ ] Given a very large paste (the full Microsoft Services Agreement, `evidence/ruleset-validation/corpus/microsoft.txt`, 17,891 words), when the user scans it, then the result appears within 10 seconds on a normal laptop and the page stays interactive: a click on a visible control during the scan responds within 500 ms (measured with Playwright).
 
 ## Not in this contract
 - No browser extension, no account, no storage of scanned documents, no server-side processing, no API keys, no AI model calls.
