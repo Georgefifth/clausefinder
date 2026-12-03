@@ -1,0 +1,10 @@
+{
+  "stage": 7,
+  "title": "Submission package",
+  "exit": 10,
+  "at": "2026-12-03T17:15:53+00:00",
+  "failed": [],
+  "human": [
+    "A human submits on Devpost, then sets `human_submitted: yes` in STATE.md."
+  ]
+}
