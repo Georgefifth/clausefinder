@@ -1,0 +1,10 @@
+== curl repo_url (anonymous) ==
+HTTP 200
+== git ls-remote HEAD ==
+13c48a482f206136d2f9f4ea65668aaa47feb4cd	HEAD
+== local HEAD ==
+13c48a482f206136d2f9f4ea65668aaa47feb4cd
+== ls-remote master ==
+13c48a482f206136d2f9f4ea65668aaa47feb4cd	refs/heads/master
+== live_url ==
+HTTP 200
