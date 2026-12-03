@@ -1,0 +1,148 @@
+{
+  "url": "https://devwoc.vercel.app",
+  "at": "2026-12-03T16:33:03.422Z",
+  "results": [
+    {
+      "case": "case1-discord",
+      "words": 9769,
+      "ms": 1064,
+      "findings": 22,
+      "sev": {
+        "Serious": 13,
+        "Worth knowing": 6,
+        "Standard": 3
+      },
+      "expectedRules": [
+        "ARB-1",
+        "ARB-4",
+        "CAW-1",
+        "IND-1",
+        "TRM-1"
+      ],
+      "missing": [],
+      "quoteVerbatimInSource": true,
+      "verdict": "PASS",
+      "summary": "13 Serious6 Worth knowing3 StandardReading time saved: about 49 minutes (9,769 words)Not legal advice.Scan different textCopy report",
+      "firstQuote": "“Your content is yours, but you give us a license (which is a form of permission) to it when you use Discord.”"
+    },
+    {
+      "case": "case2-microsoft",
+      "words": 17891,
+      "ms": 1353,
+      "findings": 27,
+      "sev": {
+        "Serious": 8,
+        "Worth knowing": 11,
+        "Standard": 8
+      },
+      "expectedRules": [
+        "ARB-1",
+        "CAW-2"
+      ],
+      "missing": [],
+      "quoteVerbatimInSource": true,
+      "verdict": "PASS",
+      "summary": "8 Serious11 Worth knowing8 StandardReading time saved: about 89 minutes (17,891 words)Not legal advice.Scan different textCopy report",
+      "firstQuote": "“b. To the extent necessary to provide the Services to you and others, to protect you and the Services, and to improve Microsoft products and services, you grant to Microsoft a wor"
+    },
+    {
+      "case": "case3-steam",
+      "words": 7726,
+      "ms": 746,
+      "findings": 24,
+      "sev": {
+        "Serious": 7,
+        "Worth knowing": 10,
+        "Standard": 7
+      },
+      "expectedRules": [
+        "UNI-1",
+        "TRM-2"
+      ],
+      "missing": [],
+      "quoteVerbatimInSource": true,
+      "verdict": "PASS",
+      "summary": "7 Serious10 Worth knowing7 StandardReading time saved: about 39 minutes (7,726 words)Not legal advice.Scan different textCopy report",
+      "firstQuote": "“You acknowledge that Valve is not required to provide you notice before terminating your Subscription(s) and/or Account.”"
+    },
+    {
+      "case": "case4-spotify",
+      "words": 6814,
+      "ms": 677,
+      "findings": 22,
+      "sev": {
+        "Serious": 7,
+        "Worth knowing": 11,
+        "Standard": 4
+      },
+      "expectedRules": [
+        "LIA-5",
+        "TRI-1",
+        "MRL-1"
+      ],
+      "missing": [],
+      "quoteVerbatimInSource": true,
+      "verdict": "PASS",
+      "summary": "7 Serious11 Worth knowing4 StandardReading time saved: about 34 minutes (6,814 words)Not legal advice.Scan different textCopy report",
+      "firstQuote": "“Accordingly, you hereby grant to Spotify a non-exclusive, transferable, sub-licensable, royalty-free, fully paid, irrevocable, worldwide license to reproduce, make available, perf"
+    },
+    {
+      "case": "case5-apple",
+      "words": 8647,
+      "ms": 695,
+      "findings": 27,
+      "sev": {
+        "Serious": 4,
+        "Worth knowing": 15,
+        "Standard": 8
+      },
+      "expectedRules": [
+        "IND-1",
+        "LIC-1"
+      ],
+      "missing": [],
+      "quoteVerbatimInSource": true,
+      "verdict": "PASS",
+      "summary": "4 Serious15 Worth knowing8 StandardReading time saved: about 43 minutes (8,647 words)Not legal advice.Scan different textCopy report",
+      "firstQuote": "“Except to the extent prohibited by law, you hereby grant Apple a worldwide, royalty-free, perpetual, nonexclusive license to use the materials you submit within the Services and r"
+    },
+    {
+      "case": "case6-google",
+      "words": 4725,
+      "ms": 832,
+      "findings": 10,
+      "sev": {
+        "Serious": 2,
+        "Worth knowing": 5,
+        "Standard": 3
+      },
+      "expectedRules": [
+        "VEN-1",
+        "LIA-2"
+      ],
+      "missing": [],
+      "quoteVerbatimInSource": true,
+      "verdict": "PASS",
+      "summary": "2 Serious5 Worth knowing3 StandardReading time saved: about 24 minutes (4,725 words)Not legal advice.Scan different textCopy report",
+      "firstQuote": "“royalty-free, which means there are no monetary fees for this license”"
+    },
+    {
+      "case": "case7-benign-prose",
+      "chars": 317,
+      "empty": true,
+      "emptyText": "No red flags found in this text.That's rare — you can still read the full text beside this list.",
+      "cards": 0,
+      "sourceKept": true,
+      "verdict": "PASS"
+    },
+    {
+      "case": "case8-short-input",
+      "error": "Paste the terms of service you want to check — at least a few sentences.",
+      "focusIsTextarea": true,
+      "value": "Too short.",
+      "cards": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "consoleErrors": []
+}

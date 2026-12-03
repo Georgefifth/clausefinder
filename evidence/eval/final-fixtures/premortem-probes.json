@@ -1,0 +1,22 @@
+[
+  {
+    "probe": "clipboard-denied",
+    "pass": true,
+    "state": {
+      "btnLabel": "Copy failed — try again",
+      "bodyText": true,
+      "cardsStillRendered": 11
+    },
+    "pageErrors": []
+  },
+  {
+    "probe": "fonts-cdn-blocked",
+    "pass": true,
+    "state": {
+      "cards": 11,
+      "fontFamily": "Geist, system-ui, sans-serif",
+      "bodyOverflow": false
+    },
+    "pageErrors": []
+  }
+]
