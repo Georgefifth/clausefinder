@@ -1,0 +1,111 @@
+{
+  "product": "tosdr",
+  "url": "https://tosdr.org/",
+  "finalUrl": "https://tosdr.org/en/service/536",
+  "accessed": "2026-12-03T15:41:33.590Z",
+  "viewport": "1366x625",
+  "scale": 1,
+  "actions": [
+    {
+      "n": 1,
+      "label": "click the 'Search for a service...' box",
+      "ms": 54
+    },
+    {
+      "n": 2,
+      "label": "type \"Discord\" into it",
+      "ms": 7
+    },
+    {
+      "n": 3,
+      "label": "submit the search (Enter)",
+      "ms": 3463
+    },
+    {
+      "n": 4,
+      "label": "open the \"Discord\" result (https://tosdr.org/en/service/536)",
+      "ms": 2626
+    },
+    {
+      "n": 5,
+      "label": "scroll to the arbitration / indemnity points on the Discord page",
+      "ms": 1144
+    }
+  ],
+  "actionCount": 5,
+  "totalMs": 12659,
+  "searchWorked": true,
+  "openedUrl": "https://tosdr.org/en/service/536",
+  "firstScreen": {
+    "url": "https://tosdr.org/en",
+    "title": "Home Page - ToS;DR",
+    "h1": "\"I have read and agree to the Terms\" is the biggest lie on the web. Together, we can fix that.",
+    "visibleInputs": [
+      "INPUT:Search for a service...",
+      "BUTTON:Search"
+    ],
+    "docHeight": 5105
+  },
+  "outcome": {
+    "url": "https://tosdr.org/en/service/536",
+    "title": "Discord - ToS;DR",
+    "h1": "Discord",
+    "grade": "E",
+    "wordsAboveFold": 66,
+    "firstScreenText": "Home Services About Download Communities Thanks Contribute Donate It's funding month! 🌟 ToS;DR is a not-for-profit, FOSS project that depends on donations to keep running. If everyone reading this donated just $1, we'd be funded for the next few years! × Discord Grade E Points Changes in policies are applied retroactively. They store data on you even if you did not interact with the service Your personal data is used for automated decision-making, profiling or AI training You must provide your identifiable information App required for this service requires broad device permissions Some personal data may be kept for business interests or legal obligations This service shares your personal da",
+    "mentions": {
+      "arbitration": true,
+      "indemnification": true,
+      "termination": true,
+      "classAction": true,
+      "changesRetroactively": true
+    },
+    "quoteSamples": [
+      "You are forced into binding arbitration in case of disputes if living in Canada or the U.S.",
+      "You are forced into binding arbitration in case of disputes if living in Canada or the U.S.",
+      "You aren’t forced into binding arbitration in case of disputes",
+      "You aren’t forced into binding arbitration in case of disputes"
+    ],
+    "hasSourceTextLink": [
+      "https://discord.com/terms/paid-services-terms",
+      "https://discord.com/guidelines",
+      "https://discord.com/privacy"
+    ],
+    "docHeight": 7331,
+    "innerHeight": 625,
+    "needsScrollForArbitration": 269,
+    "scanOrPasteInput": false
+  },
+  "consoleErrors": [
+    "ReferenceError: initial is not defined",
+    "ReferenceError: initial is not defined",
+    "ReferenceError: initial is not defined",
+    "ReferenceError: initial is not defined",
+    "ReferenceError: initial is not defined",
+    "ReferenceError: initial is not defined"
+  ],
+  "failedRequests": [
+    "GET https://logos.tosdr.org/2513.png net::ERR_BLOCKED_BY_ORB",
+    "GET https://logos.tosdr.org/7932.png net::ERR_BLOCKED_BY_ORB",
+    "GET https://logos.tosdr.org/4575.png net::ERR_BLOCKED_BY_ORB",
+    "GET https://logos.tosdr.org/5614.png net::ERR_BLOCKED_BY_ORB",
+    "GET https://logos.tosdr.org/11117.png net::ERR_BLOCKED_BY_ORB",
+    "GET https://logos.tosdr.org/10012.png net::ERR_BLOCKED_BY_ORB"
+  ],
+  "log": [
+    "15:41:23.738  landed  — https://tosdr.org/en",
+    "15:41:24.972  screenshot  — tosdr-first.png",
+    "15:41:24.976  first-screen read  — {\"url\":\"https://tosdr.org/en\",\"title\":\"Home Page - ToS;DR\",\"h1\":\"\\\"I have read and agree to the Terms\\\" is the biggest lie on the web. Together, we can fix that.\",\"visibleInputs\":[\"INPUT:Search for a service...\",\"BUTTON:Search\"],\"docHeight\":5105}",
+    "15:41:25.030  ACTION 1: click the 'Search for a service...' box  — 54ms",
+    "15:41:25.037  ACTION 2: type \"Discord\" into it  — 7ms",
+    "15:41:28.500  ACTION 3: submit the search (Enter)  — 3463ms",
+    "15:41:28.500  on  — https://tosdr.org/en/search/Discord",
+    "15:41:28.544  search results  — 9 service links; [{\"text\":\"Discord\",\"href\":\"/en/service/536\"},{\"text\":\"DiscordTop\",\"href\":\"/en/service/4965\"},{\"text\":\"DiscordHub\",\"href\":\"/en/service/8181\"},{\"text\":\"Discord Me\",\"href\":\"/en/service/11117\"},{\"text\":\"DiscordList\",\"href\":\"/en/service/2513\"},{\"text\":\"DiscordRep\",\"href\":\"/en/service/7932\"}]",
+    "15:41:31.184  ACTION 4: open the \"Discord\" result (https://tosdr.org/en/service/536)  — 2626ms",
+    "15:41:31.184  on  — https://tosdr.org/en/service/536",
+    "15:41:32.407  screenshot  — tosdr-outcome.png (first screen of the Discord page)",
+    "15:41:32.412  outcome read  — {\"grade\":\"E\",\"mentions\":{\"arbitration\":true,\"indemnification\":true,\"termination\":true,\"classAction\":true,\"changesRetroactively\":true},\"wordsAboveFold\":66,\"docHeight\":7331,\"arbitrationOffsetY\":269,\"sourceLinks\":[\"https://discord.com/terms/paid-services-terms\",\"https://discord.com/guidelines\",\"https://discord.com/privacy\"]}",
+    "15:41:33.556  ACTION 5: scroll to the arbitration / indemnity points on the Discord page  — 1144ms",
+    "15:41:33.589  screenshot  — tosdr-arbitration.png"
+  ]
+}

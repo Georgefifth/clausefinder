@@ -1,0 +1,30 @@
+{
+  "url": "https://tosdr.org/en/service/536",
+  "title": "Discord - ToS;DR",
+  "h1": "Discord",
+  "grade": "E",
+  "wordsAboveFold": 66,
+  "firstScreenText": "Home Services About Download Communities Thanks Contribute Donate It's funding month! 🌟 ToS;DR is a not-for-profit, FOSS project that depends on donations to keep running. If everyone reading this donated just $1, we'd be funded for the next few years! × Discord Grade E Points Changes in policies are applied retroactively. They store data on you even if you did not interact with the service Your personal data is used for automated decision-making, profiling or AI training You must provide your identifiable information App required for this service requires broad device permissions Some personal data may be kept for business interests or legal obligations This service shares your personal da",
+  "mentions": {
+    "arbitration": true,
+    "indemnification": true,
+    "termination": true,
+    "classAction": true,
+    "changesRetroactively": true
+  },
+  "quoteSamples": [
+    "You are forced into binding arbitration in case of disputes if living in Canada or the U.S.",
+    "You are forced into binding arbitration in case of disputes if living in Canada or the U.S.",
+    "You aren’t forced into binding arbitration in case of disputes",
+    "You aren’t forced into binding arbitration in case of disputes"
+  ],
+  "hasSourceTextLink": [
+    "https://discord.com/terms/paid-services-terms",
+    "https://discord.com/guidelines",
+    "https://discord.com/privacy"
+  ],
+  "docHeight": 7331,
+  "innerHeight": 625,
+  "needsScrollForArbitration": 269,
+  "scanOrPasteInput": false
+}
