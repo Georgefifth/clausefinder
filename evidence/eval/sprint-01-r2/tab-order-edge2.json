@@ -1,0 +1,72 @@
+[
+  {
+    "tag": "button",
+    "cls": "btn btn-secondary btn-edit",
+    "aria": null,
+    "text": "Scan different text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "btn btn-primary",
+    "aria": null,
+    "text": "Copy report",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousYour contentBroad licence to your content L",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 1 of the list, Broad licence to your content)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousYour contentBroad licence to your content L",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 2 of the list, Broad licence to your content)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousYour contentLicence is perpetual and irrevo",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  }
+]

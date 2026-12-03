@@ -1,0 +1,22 @@
+{
+  "timeline": [
+    {
+      "at_ms": 777,
+      "what": "landing loaded"
+    },
+    {
+      "at_ms": 891,
+      "what": "report visible"
+    },
+    {
+      "at_ms": 2603,
+      "what": "card tap -> pulse {\"top\":293,\"inViewport\":true}"
+    }
+  ],
+  "pulse": {
+    "top": 293,
+    "inViewport": true
+  },
+  "scrollWidth": 390,
+  "errors": []
+}

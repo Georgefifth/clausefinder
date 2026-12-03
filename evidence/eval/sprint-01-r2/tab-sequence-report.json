@@ -1,0 +1,235 @@
+[
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousYour contentBroad licence to your content L",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 1 of the list, Broad licence to your content)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousYour contentBroad licence to your content L",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 2 of the list, Broad licence to your content)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousYour contentLicence is perpetual and irrevo",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 3 of the list, Licence is perpetual and irrevocable)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousThey can end your accountAccount can end at",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 4 of the list, Account can end at any time)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousYou pay their legal costsYou indemnify the ",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 5 of the list, You indemnify the company)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousGoing to courtClass action waiver CAW-1“You",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 6 of the list, Class action waiver)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousGoing to courtBinding arbitration ARB-1“Onl",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 7 of the list, Binding arbitration)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousGoing to courtJury trial waived ARB-4“ARBIT",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 8 of the list, Jury trial waived)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousGoing to courtJury trial waived ARB-4“YOU H",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 9 of the list, Jury trial waived)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-high",
+    "aria": null,
+    "text": "SeriousThey can change the termsTerms can change a",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 10 of the list, Terms can change at any time)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "article",
+    "cls": "card sev-border-medium",
+    "aria": null,
+    "text": "Worth knowingThey can change the termsContinued us",
+    "isCardArticle": true,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "jump-btn",
+    "aria": "Show this sentence in your text (finding 11 of the list, Continued use counts as agreement)",
+    "text": "See it in the text",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "button",
+    "cls": "link-btn",
+    "aria": null,
+    "text": "See the 51 rules",
+    "isCardArticle": false,
+    "outlineWidth": "2px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(124, 77, 255)"
+  },
+  {
+    "tag": "BODY"
+  }
+]

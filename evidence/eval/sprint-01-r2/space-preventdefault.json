@@ -1,0 +1,21 @@
+{
+  "spaceOnCard": [
+    {
+      "key": " ",
+      "target": "ARTICLE.card",
+      "defaultPrevented": true
+    }
+  ],
+  "enterOnCard": [
+    {
+      "key": "Enter",
+      "target": "ARTICLE.card",
+      "defaultPrevented": true
+    }
+  ],
+  "stateAfterSpace": {
+    "active": 1,
+    "pulseIn": true
+  },
+  "errors": []
+}

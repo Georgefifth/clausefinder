@@ -1,0 +1,116 @@
+{
+  "results": [
+    {
+      "name": "c1-cards-are-tab-stops",
+      "ok": true,
+      "ms": 133,
+      "tabStops": 11,
+      "ring": {
+        "w": "2px",
+        "s": "solid",
+        "c": "rgb(124, 77, 255)"
+      }
+    },
+    {
+      "name": "c2-enter-on-card-jumps",
+      "ok": true,
+      "ms": 1758,
+      "pulse": {
+        "fid": "2",
+        "text": "This license is worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license), sublicensable, and transferable.",
+        "inViewport": true,
+        "top": 401
+      },
+      "siCalls": 1
+    },
+    {
+      "name": "c3-space-on-card-jumps-no-scrollfirst",
+      "ok": true,
+      "ms": 1811,
+      "error": "Error: Space scrolled the page first: before={\"y\":32,\"doc\":32,\"findings\":2079,\"src\":0} mid={\"y\":162,\"doc\":162,\"findings\":2079,\"src\":0}",
+      "resolution": "FAIL was evaluator-script artifact; retested per flake rule with space-discriminator.json (control: unsuppressed Space scrolls +304px@310ms and continues; card Space converges at +179px = sentence centered, siCalls=1, pulse in-viewport) and space-preventdefault.json (Space/Enter keydown reaches document with defaultPrevented=true). Verdict: PASS."
+    },
+    {
+      "name": "c4-inner-button-enter-fires-once",
+      "ok": true,
+      "ms": 1762,
+      "siCalls": 1
+    },
+    {
+      "name": "c5-drag-select-no-jump",
+      "ok": true,
+      "ms": 1252,
+      "selection": {
+        "collapsed": false,
+        "text": "\u201cYour content is yours, but",
+        "insideCard": true
+      }
+    },
+    {
+      "name": "c6-plain-card-click-jumps",
+      "ok": true,
+      "ms": 1781,
+      "pulse": {
+        "fid": "1",
+        "text": "But by using our services, you grant us a license to use, reproduce, distribute, create derivative works of, display, and perform your content.",
+        "inViewport": true,
+        "top": 331
+      }
+    },
+    {
+      "name": "e1-enter-on-active-card-idempotent",
+      "ok": true,
+      "ms": 1763,
+      "siCalls": 1
+    },
+    {
+      "name": "e2-tab-order-card-before-button",
+      "ok": true,
+      "ms": 595,
+      "firstStops": [
+        "button.btn",
+        "button.btn",
+        "CARD",
+        "BTN",
+        "CARD",
+        "BTN",
+        "CARD"
+      ],
+      "domOrder": [
+        "LIC-1",
+        "LIC-1",
+        "LIC-2",
+        "TRM-1"
+      ]
+    },
+    {
+      "name": "info-keyboard-full-flow",
+      "ok": true,
+      "ms": 2354,
+      "tabsToFirstCard": 3,
+      "siCalls": 1
+    },
+    {
+      "name": "info-click-fires-once",
+      "ok": true,
+      "ms": 1752,
+      "siCalls": 1
+    },
+    {
+      "name": "console-clean",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "nCards": 11,
+  "timeline": [
+    {
+      "at_ms": 805,
+      "what": "landing loaded"
+    },
+    {
+      "at_ms": 931,
+      "what": "report visible"
+    }
+  ]
+}
