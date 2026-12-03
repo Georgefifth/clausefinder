@@ -1,0 +1,123 @@
+{
+  "results": [
+    {
+      "name": "cards-five-elements",
+      "ok": true,
+      "ms": 3,
+      "n": 11
+    },
+    {
+      "name": "copy-report-exact",
+      "ok": true,
+      "ms": 69,
+      "chars": 5183
+    },
+    {
+      "name": "copy-doubleclick",
+      "ok": true,
+      "ms": 442,
+      "label": "Report copied"
+    },
+    {
+      "name": "inspector-51-and-back",
+      "ok": true,
+      "ms": 100,
+      "rows": 51,
+      "cards": 11
+    },
+    {
+      "name": "discord-paste-22-verbatim",
+      "ok": true,
+      "ms": 3543,
+      "scanMs": 58,
+      "n": 22,
+      "nonGET": 0
+    },
+    {
+      "name": "microsoft-17891w-under10s-interactive",
+      "ok": true,
+      "ms": 969,
+      "totalMs": 91,
+      "n": 27,
+      "clickMs": 92
+    },
+    {
+      "name": "short-input-exact-msg",
+      "ok": true,
+      "ms": 104,
+      "focused": "TEXTAREA",
+      "kept": "hello"
+    },
+    {
+      "name": "benign-no-flags-state",
+      "ok": true,
+      "ms": 110,
+      "cards": 0
+    },
+    {
+      "name": "report-primary-in-fold-1366",
+      "ok": true,
+      "ms": 1201,
+      "inFold": true
+    },
+    {
+      "name": "refresh-resets-cleanly",
+      "ok": true,
+      "ms": 2059,
+      "resetsToLanding": true,
+      "privacyLine": true
+    },
+    {
+      "name": "keyboard-only-flow",
+      "ok": true,
+      "ms": 2555
+    },
+    {
+      "name": "drag-select-guard",
+      "ok": true,
+      "ms": 525
+    },
+    {
+      "name": "clipboard-denied-feedback",
+      "ok": true,
+      "ms": 914,
+      "cards": 11,
+      "pageErrors": 0
+    },
+    {
+      "name": "fonts-blocked-works",
+      "ok": true,
+      "ms": 253,
+      "blockedRequests": 1
+    },
+    {
+      "name": "slow-network-loads",
+      "ok": true,
+      "ms": 1969,
+      "loadMs": 1334
+    },
+    {
+      "name": "offline-scan-works",
+      "ok": true,
+      "ms": 823,
+      "n": 11
+    },
+    {
+      "name": "main-console-clean",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "stranger": {
+    "t0": 1796315975349,
+    "loaded": 728,
+    "fiveSecondRead": "a tool that flags the risky sentences in terms of service you paste in, before you agree",
+    "example_clicked": 5855,
+    "report_visible": 5859,
+    "arbCardFoundMs": 5859,
+    "arbitration_verified": 7602,
+    "hesitations": 0,
+    "wrongClicks": 0,
+    "taskCompleteMs": 7602
+  }
+}

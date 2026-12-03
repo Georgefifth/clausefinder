@@ -1,0 +1,20 @@
+== evaluator final quality gates (2026-12-03T16:41:05Z) ==
+-- npx tsc --noEmit --
+OK
+-- npm test --
+
+SMOKE TEST PASSED
+-- audit_claims --
+CLAIMS AUDIT OK
+exit 0
+-- secret grep HEAD --
+(no matches)
+(no .env files)
+-- spec.md stale numbers (public repo file) --
+project/spec.md:12:3. The browser scans the text client-side with the 51-rule deterministic ruleset (`src/engine/rules.ts`, validated against 6 real policies with 2.2% false positives).
+project/spec.md:20:- Representative case: A user pastes Discord's actual Terms of Service (9,769 words, fetched 2026-12-03, in `evidence/ruleset-validation/corpus/discord.txt`) — the tool returns 24 findings including "we reserve the right to suspend or terminate your account … for any reason" (TRM-1), the mandatory arbitration and jury-waiver clauses (ARB-1/ARB-4) and the class-action waiver (CAW-1), each with the exact sentence; the user clicks TRM-1, sees the sentence highlighted in their own text, and copies the report to share. This case is independent of the bundled demo example (which is an excerpt, not the full document).
+project/spec.md:22:- Observable payoff: The user learns, in seconds, which rights-affecting clauses exist in the exact document in front of them, with evidence they can check against their own text (not a trust-me score). Falsified if: the report shows sentences not present in the pasted text (false evidence — kills the product), more than ~25% of flags look wrong to the user (noise — kill criterion, currently 2.2% on 6 policies), or the flow takes longer than skimming the heading list.
+project/spec.md:45:| Ruleset flags look wrong to users on policies outside the corpus | Medium | Kill-criterion validation on 6 real policies (done, 2.2% FP); each finding is individually verifiable against the verbatim sentence, so even an arguable flag is auditable; "Standard" severity keeps borderline families quiet | Drop a rule family if it is the repeated offender |
+-- repo HEAD vs live --
+8cb624bf900dda457f70029be38dd77df9ce34bc	HEAD
+8cb624bf900dda457f70029be38dd77df9ce34bc
