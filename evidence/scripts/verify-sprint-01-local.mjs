@@ -5,7 +5,7 @@ import { chromium } from "../../scripts/browser/node_modules/playwright/index.mj
 import fs from "node:fs";
 
 const URL = process.argv[2] || "http://localhost:5173";
-const OUT = "evidence/eval/sprint-01-local";
+const OUT = process.argv[3] || "evidence/eval/sprint-01-local";
 fs.mkdirSync(OUT, { recursive: true });
 
 const ACCENT = "rgb(124, 77, 255)"; // --accent-primary #7c4dff
