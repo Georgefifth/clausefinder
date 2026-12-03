@@ -1,0 +1,72 @@
+{
+  "url": "https://devwoc.vercel.app",
+  "at": "2026-12-03T16:34:58.661Z",
+  "results": [
+    {
+      "name": "ten-second demo: example -> report in under 3 s",
+      "ok": true,
+      "detail": "291 ms cold"
+    },
+    {
+      "name": "real excerpt of Discord's ToS (labelled example)",
+      "ok": true,
+      "detail": "Example: an excerpt of Discord's real Terms of Service (effective December 15, 2"
+    },
+    {
+      "name": "report is ranked Serious -> Worth knowing -> Standard",
+      "ok": true,
+      "detail": "first 6: Serious, Serious, Serious, Serious, Serious, Serious"
+    },
+    {
+      "name": "the exact sentence from your own text (verbatim)",
+      "ok": true,
+      "detail": "“Your content is yours, but you give us a license (which is a form of permission) to it wh"
+    },
+    {
+      "name": "rule that matched it, name + ID",
+      "ok": true,
+      "detail": "Broad licence to your content LIC-1"
+    },
+    {
+      "name": "one-line plain-English meaning",
+      "ok": true,
+      "detail": "In plain EnglishYou hand the company a licence to use what you post — sometimes "
+    },
+    {
+      "name": "one concrete thing you can do",
+      "ok": true,
+      "detail": "What you can doYou usually still own it, but the licence can cover commercial re"
+    },
+    {
+      "name": "arbitration clause, jury waiver, class-action waiver, termination present in the example",
+      "ok": true,
+      "detail": "all present"
+    },
+    {
+      "name": "click a finding -> the sentence lights up in your own text",
+      "ok": true,
+      "detail": "Your content is yours, but you give us a license (which is a form of permission) to it whe"
+    },
+    {
+      "name": "copy the report",
+      "ok": true,
+      "detail": "5183 chars on clipboard"
+    },
+    {
+      "name": "full core flow with prepared data (9,769-word Discord ToS)",
+      "ok": true,
+      "detail": "22 findings in 76 ms — 13 Serious6 Worth knowing3 StandardReading time saved: about 49 minutes (9,769 words)Not legal advice.Scan different textCopy report"
+    },
+    {
+      "name": "the ruleset is inspectable from the app (See the 51 rules)",
+      "ok": true,
+      "detail": "51 rows"
+    },
+    {
+      "name": "zero console/page errors during the whole rehearsal",
+      "ok": true,
+      "detail": "clean"
+    }
+  ],
+  "consoleErrors": []
+}
