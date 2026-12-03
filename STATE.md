@@ -2,7 +2,7 @@
 
 - hackathon: devwoc
 - url: https://devwoc.devpost.com/
-- stage: 4
+- stage: 5
 - status: in_progress
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
@@ -17,6 +17,8 @@ Stage 4 (build-out) in progress, scope kept deliberately tight per the human's g
 
 Engine: 51 rules in src/engine/rules.ts (132 findings on 6 real policies, 2.3% FP, big-4 all caught; evidence/ruleset-validation/report.md incl. post-benchmark addendum). Commands that work: `npm test` (smoke), `node scripts/validate-ruleset.ts`, `python3 scripts/gate.py 3`. Web search is down (HTTP 402); use webfetch/curl.
 ## Log
+- 2026-12-04 stage 4: sprint-01 built-out per human guidance (keyboard parity on FindingCard + public repo). Round-1 FAIL (deliverables absent, P1 repo missing), then fix built+deployed: article cards tabIndex/Enter/Space with currentTarget guard + focus-visible ring (all 8 checks pass live); public repo https://github.com/Georgefifth/clausefinder pushed clean (fresh clone: zero secrets/.env, build OK, HEAD match), repo_url set; production redeployed, probe clean. Round-2 PASS (function 4, clarity 5, design 4, originality 4, craft 5, truth 5; p0=p1=0; stranger PASS; product use PASS); both open P3s closed, bugs ledger 0 open. Gate 4: exit 0.
+
 - 2026-12-04 stage 3: slice built, QA'd and deployed to https://devwoc.vercel.app. Kill-criterion engine wired into Vite+React+TS UI; specialist review PASSED (functional+visual); competitor-UX benchmark ours 4/4/5/5 vs ToS;DR 3/3/3/2 (baseline->retest fixes: announcement-card guards, paste feedback, fold fit); slice evaluation round 1 PASS, all 6 findings fixed, round 2 PASS (clarity 5, design 4, truth 5, stranger 0 hesitations) + selection-guard fix redeployed. Gate 3: exit 10, waiting for human slice approval.
 
 - 2026-12-03 stage 1: evidence-first discovery → shortlisted Idea A (ClauseFinder, ToS red-flag scanner) and documented rejections (BasketPrint needs-validation, med-interactions, LLM wrappers) in project/ideas.md; independent cross-check by Qwen3.8 Flash Next wrote evaluation/idea-cross-check.md (A: supported with positioning rewrites applied; B: needs validation → moved to rejections). Gate 1: exit 10 waiting for human idea choice.
