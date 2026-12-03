@@ -1,0 +1,13 @@
+{
+  "stage": 4,
+  "title": "Build-out",
+  "exit": 1,
+  "at": "2026-12-03T16:29:56+00:00",
+  "failed": [
+    {
+      "check": "contract 'sprint-01': report cites at least 3 existing evidence files",
+      "detail": "found 2"
+    }
+  ],
+  "human": []
+}
