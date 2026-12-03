@@ -1,0 +1,115 @@
+{
+  "results": [
+    {
+      "name": "c01-example-under-10s",
+      "ok": true,
+      "ms": 92
+    },
+    {
+      "name": "FIX1-card-body-click-jumps",
+      "ok": true,
+      "ms": 679
+    },
+    {
+      "name": "FIX1-card-title-click-jumps",
+      "ok": false,
+      "ms": 383,
+      "error": "Error: title click: active=1 pulse=0"
+    },
+    {
+      "name": "FIX1-card-keyboard-enter-jumps",
+      "ok": true,
+      "ms": 312
+    },
+    {
+      "name": "FIX1-jump-btn-still-works",
+      "ok": true,
+      "ms": 378
+    },
+    {
+      "name": "FIX4-back-from-inspector-returns-to-report",
+      "ok": true,
+      "ms": 68
+    },
+    {
+      "name": "FIX4-back-from-inspector-opened-on-landing",
+      "ok": true,
+      "ms": 1041
+    },
+    {
+      "name": "FIX5-legal-line-in-report-and-inspector",
+      "ok": true,
+      "ms": 55
+    },
+    {
+      "name": "c02-five-elements-all-cards",
+      "ok": true,
+      "ms": 54
+    },
+    {
+      "name": "c01-quotes-verbatim-in-source",
+      "ok": true,
+      "ms": 16
+    },
+    {
+      "name": "c09-summary-counts-and-reading-time",
+      "ok": true,
+      "ms": 5
+    },
+    {
+      "name": "c05-copy-report-exact-note",
+      "ok": true,
+      "ms": 287
+    },
+    {
+      "name": "EDGE-double-click-example",
+      "ok": true,
+      "ms": 74
+    },
+    {
+      "name": "E1-short-input",
+      "ok": true,
+      "ms": 97
+    },
+    {
+      "name": "NET-no-uploads",
+      "ok": true
+    },
+    {
+      "name": "console-clean",
+      "ok": true
+    }
+  ],
+  "info": {
+    "FIX1": {
+      "active": 1,
+      "pulseY": 375
+    },
+    "FIX1_keyboard": {
+      "active": 1
+    },
+    "inspectorRows": 51,
+    "FIX4_afterBack": {
+      "url": "https://devwoc.vercel.app/",
+      "cards": 11
+    },
+    "FIX4_landingBack": {
+      "url": "https://devwoc.vercel.app/",
+      "landingVisible": true
+    },
+    "legalLinesInReport": 2,
+    "cardCount": 11,
+    "savedLineExample": "Reading time saved: about 4 minutes (898 words)",
+    "countsExample": "10 Serious 1 Worth knowing 0 Standard",
+    "clipHead": "ClauseFinder — red flags report | 10 Serious · 1 Worth knowing · 0 Standard · 898 words · about 4 minutes of reading skipped |  | [Serious] Broad licence to your content (LIC-1) | \"Your content is yours, but you give us a license (which is a form of permission) to it when you use Discord.\" | Plain English: You hand the company a licence to use what you post — sometimes to profit from it.",
+    "doubleClickCards": 11,
+    "requestsTotal": 6,
+    "requestsSuspicious": []
+  },
+  "timeline": [
+    "0.8s landing loaded ",
+    "0.9s report appeared via example 92ms"
+  ],
+  "errors": [],
+  "requestsTotal": 6
+}

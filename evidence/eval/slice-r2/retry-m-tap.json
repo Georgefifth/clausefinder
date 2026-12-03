@@ -1,0 +1,14 @@
+[
+  {
+    "card": "arbitration",
+    "arrivedMs": 961,
+    "finalY": 387,
+    "pass": true
+  },
+  {
+    "card": "terminate",
+    "arrivedMs": 958,
+    "finalY": 520,
+    "pass": true
+  }
+]

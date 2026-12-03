@@ -52,7 +52,13 @@ export function FindingCard({
   return (
     <article
       className={`card sev-border-${finding.severity}${active ? " card-active" : ""}`}
-      onClick={onJump}
+      onClick={(e) => {
+        // Selecting text inside the card (to copy a quote) must not trigger the jump.
+        const sel = window.getSelection();
+        if (sel && !sel.isCollapsed) return;
+        void e;
+        onJump();
+      }}
     >
       <p className="card-top">
         <SeverityMark severity={finding.severity} />

@@ -1,0 +1,26 @@
+{
+  "focusable": {
+    "tabIndex": -1,
+    "role": null,
+    "tag": "ARTICLE"
+  },
+  "activeBefore": 0,
+  "focusLanded": "",
+  "activeAfterEnterOnCard": 0,
+  "tabStops": [
+    "BUTTON.btn:Scan different text",
+    "BUTTON.btn:Copy report",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text",
+    "BUTTON.jump-btn:See it in the text"
+  ],
+  "cardActiveNow": 0,
+  "jumpBtnInTabOrder": true
+}

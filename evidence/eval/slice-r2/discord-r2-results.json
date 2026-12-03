@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "name": "C04-paste-full-discord-tos",
+      "ok": true,
+      "ms": 195
+    },
+    {
+      "name": "C04-required-rules-present",
+      "ok": true,
+      "ms": 14
+    },
+    {
+      "name": "C04-all-quotes-verbatim-vs-corpus-file",
+      "ok": true,
+      "ms": 26
+    },
+    {
+      "name": "FIX6-word-count-locale-formatted",
+      "ok": true,
+      "ms": 8
+    },
+    {
+      "name": "C04-card-body-click-jumps-to-TRM1",
+      "ok": true,
+      "ms": 1709
+    },
+    {
+      "name": "C05-copy-discord-report-note",
+      "ok": true,
+      "ms": 72
+    },
+    {
+      "name": "console-clean",
+      "ok": true
+    }
+  ],
+  "info": {
+    "exampleCardsBefore": 11,
+    "scanMs": 65,
+    "discordFindings": 22,
+    "quotesChecked": 22,
+    "savedLineDiscord": "Reading time saved: about 49 minutes (9,769 words)",
+    "trmPulse": {
+      "y": 401,
+      "text": "Our right to terminate. Subject to applicable law, we reserve the right to suspend or term"
+    },
+    "clipDiscordLen": 11834
+  },
+  "errors": []
+}

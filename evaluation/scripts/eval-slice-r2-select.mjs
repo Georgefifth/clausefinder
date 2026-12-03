@@ -1,0 +1,25 @@
+// Edge: does selecting text inside a card now trigger a false jump? (mouse-only affordance probe)
+import { chromium } from "../../scripts/browser/node_modules/playwright/index.mjs";
+import fs from "node:fs";
+const URL = JSON.parse(fs.readFileSync("project/config.json", "utf8")).live_url;
+const OUT = "evidence/eval/slice-r2";
+const browser = await chromium.launch();
+const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+await page.goto(URL, { waitUntil: "networkidle" });
+await page.getByRole("button", { name: "Try a real example" }).click();
+await page.locator(".card").first().waitFor();
+const out = {};
+out.activeBefore = await page.locator(".card-active").count();
+const q = page.locator(".card").nth(1).locator("blockquote");
+const b = await q.boundingBox();
+await page.mouse.move(b.x + 10, b.y + 10);
+await page.mouse.down();
+await page.mouse.move(b.x + b.width * 0.6, b.y + b.height * 0.7, { steps: 8 });
+await page.mouse.up();
+await page.waitForTimeout(400);
+out.activeAfterSelect = await page.locator(".card-active").count();
+out.selection = await page.evaluate(() => window.getSelection().toString().slice(0, 40));
+await page.screenshot({ path: `${OUT}/edge-text-select.png` });
+fs.writeFileSync(`${OUT}/edge-select.json`, JSON.stringify(out, null, 2));
+console.log(JSON.stringify(out));
+await browser.close();

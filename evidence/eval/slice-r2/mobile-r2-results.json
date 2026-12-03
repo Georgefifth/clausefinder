@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "name": "m-example-report",
+      "ok": true,
+      "ms": 95
+    },
+    {
+      "name": "FIX2-copy-report-full-width-single-line-top",
+      "ok": true,
+      "ms": 41
+    },
+    {
+      "name": "FIX1+m10-card-body-tap-scrolls-highlights",
+      "ok": false,
+      "ms": 512,
+      "error": "Error: pulse not in viewport: {\"x\":61,\"y\":1916.90625,\"width\":264,\"height\":251.34375}"
+    },
+    {
+      "name": "m10-no-horizontal-scroll-and-targets",
+      "ok": true,
+      "ms": 2
+    },
+    {
+      "name": "m-copy-report",
+      "ok": true,
+      "ms": 962
+    },
+    {
+      "name": "console-clean",
+      "ok": true
+    }
+  ],
+  "info": {
+    "mExampleMs": 95,
+    "FIX2": {
+      "copy": {
+        "w": 308,
+        "h": 44,
+        "x": 41,
+        "y": 212
+      },
+      "scan": {
+        "w": 308,
+        "h": 44,
+        "x": 41,
+        "y": 264
+      },
+      "actionsRow": {
+        "left": 41,
+        "right": 349
+      },
+      "viewportW": 390,
+      "copyOnTop": true
+    },
+    "mTap": {
+      "before": 4263,
+      "after": 7784,
+      "moved": 3521,
+      "pulseY": 1917,
+      "vh": 760
+    },
+    "smallTapTargets": [],
+    "mLegal": [
+      {
+        "cls": "summary-legal",
+        "y": 175
+      },
+      {
+        "cls": "footer-legal",
+        "y": 11761
+      }
+    ]
+  },
+  "errors": []
+}

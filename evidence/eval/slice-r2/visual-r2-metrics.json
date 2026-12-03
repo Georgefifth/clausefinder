@@ -1,0 +1,9 @@
+{
+  "out": {
+    "legalLanding": "in-fold top=580",
+    "legalReport": "in-fold top=39",
+    "copyInFold": "in-fold top=77",
+    "legalInspector": "in-fold top=68"
+  },
+  "errors": []
+}
