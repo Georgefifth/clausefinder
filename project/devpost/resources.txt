@@ -1,0 +1,368 @@
+Devpost
+
+We've detected that you are using an unsupported browser. Please
+upgrade your browser
+to Internet Explorer 10 or higher.
+
+Log in
+
+Sign up
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Log in
+
+Sign up
+
+Dev Winter of Creativity
+
+Deadline: Dec 4, 2026 @ 5:00pm EST
+
+Join hackathon
+
+Descend
+
+Overview
+
+My projects
+
+Participants (18)
+
+Resources
+
+Rules
+
+Project gallery
+
+Updates
+
+Discussions
+
+Participant Resources & Development Guide
+Welcome to the Resources section of Dev Winter of Creativity. This section is designed to help participants explore useful development platforms, technical documentation, datasets, design applications, research materials, and learning resources while developing their projects.
+
+Since this is a multidisciplinary hackathon, participants may require different tools depending on their selected domain. Whether you are developing an AI model, designing a digital product, building a financial application, conducting research, or creating a hardware prototype, the resources below can help you get started.
+
+Participants are free to use appropriate tools and platforms of their choice. The resources listed here are suggestions rather than mandatory requirements.
+
+1. Software Development & Programming
+For participants interested in building applications, websites, APIs, and software products:
+
+GitHub: https://github.com — Source code hosting, version control, collaboration, and project management.
+
+GitLab: https://gitlab.com — Repository management and software development workflows.
+
+MDN Web Docs: https://developer.mozilla.org — Documentation and learning materials for web development.
+
+Python Documentation: https://docs.python.org — Official Python language documentation.
+
+freeCodeCamp: https://www.freecodecamp.org — Programming tutorials and practical learning resources.
+
+2. Artificial Intelligence & Machine Learning
+Participants working on intelligent systems, predictive models, automation, and generative AI may explore:
+
+Hugging Face: https://huggingface.co — Machine learning models, datasets, and development libraries.
+
+Kaggle: https://www.kaggle.com — Datasets, notebooks, competitions, and machine learning resources.
+
+Google Colab: https://colab.research.google.com — Cloud-based Python notebooks for experimentation.
+
+TensorFlow: https://www.tensorflow.org — Machine learning framework and official tutorials.
+
+PyTorch: https://pytorch.org — Deep learning development framework and documentation.
+
+3. Finance & FinTech
+Participants interested in financial technology, economic analysis, and financial applications may explore:
+
+World Bank Open Data: https://data.worldbank.org — Global economic and development datasets.
+
+FRED: https://fred.stlouisfed.org — Economic and financial time-series data.
+
+Kaggle Finance Datasets: https://www.kaggle.com/datasets — Publicly available financial and economic datasets.
+
+Alpha Vantage: https://www.alphavantage.co — Financial market data APIs.
+
+SEBI: https://www.sebi.gov.in — Indian securities market regulatory information.
+
+4. Healthcare & Life Sciences
+For healthcare-related innovation, medical research, and health data analysis:
+
+World Health Organization: https://www.who.int — Global health information and publications.
+
+PubMed: https://pubmed.ncbi.nlm.nih.gov — Biomedical and life sciences research literature.
+
+PhysioNet: https://physionet.org — Research resources and physiological datasets.
+
+ClinicalTrials.gov: https://clinicaltrials.gov — Clinical study information.
+
+CDC: https://www.cdc.gov — Public health information and resources.
+
+Participants must observe applicable privacy, ethical, and data protection requirements when working with healthcare information.
+
+5. Education & Research
+For educational technology, academic projects, and research-based submissions:
+
+Google Scholar: https://scholar.google.com — Academic research discovery.
+
+arXiv: https://arxiv.org — Open research papers across scientific and technical fields.
+
+MIT OpenCourseWare: https://ocw.mit.edu — Open educational materials.
+
+Khan Academy: https://www.khanacademy.org — Educational tutorials and learning resources.
+
+OpenAlex: https://openalex.org — Open scholarly research information.
+
+6. Cybersecurity & Privacy
+Participants exploring digital security and privacy can refer to:
+
+OWASP: https://owasp.org — Web application security guidance.
+
+NIST: https://www.nist.gov — Cybersecurity frameworks and technical publications.
+
+PortSwigger Web Security Academy: https://portswigger.net/web-security — Web security learning resources.
+
+Have I Been Pwned: https://haveibeenpwned.com — Public breach-awareness resource.
+
+All security experimentation must be conducted in authorized environments.
+
+7. Robotics, Electronics & IoT
+For hardware development, embedded systems, automation, and connected devices:
+
+Arduino: https://www.arduino.cc — Hardware prototyping and electronics development.
+
+Raspberry Pi: https://www.raspberrypi.com — Computing and hardware projects.
+
+ESPRESSIF: https://www.espressif.com — Embedded systems and IoT development resources.
+
+ROS: https://www.ros.org — Robot operating system and robotics development.
+
+Wokwi: https://wokwi.com — Online electronics simulation.
+
+8. Sustainability & Environmental Innovation
+For climate, environmental, and sustainable development projects:
+
+NASA Earthdata: https://www.earthdata.nasa.gov — Earth science and environmental datasets.
+
+NASA Open Data: https://data.nasa.gov — Publicly available NASA datasets.
+
+Our World in Data: https://ourworldindata.org — Global development and environmental research.
+
+UN Data: https://data.un.org — International statistical information.
+
+Global Forest Watch: https://www.globalforestwatch.org — Forest monitoring and environmental data.
+
+9. Creative Design & Digital Media
+For UI/UX, visual communication, digital art, and creative projects:
+
+Figma: https://www.figma.com — Interface design and collaborative prototyping.
+
+Canva: https://www.canva.com — Graphic design and presentation creation.
+
+Blender: https://www.blender.org — 3D modeling, animation, and creative production.
+
+Penpot: https://penpot.app — Open-source interface design and prototyping.
+
+Behance: https://www.behance.net — Creative portfolios and design inspiration.
+
+10. Business & Entrepreneurship
+For startup concepts, market research, product strategy, and business innovation:
+
+Y Combinator Startup Library: https://www.ycombinator.com/library — Startup education and founder resources.
+
+Strategyzer: https://www.strategyzer.com — Business model and value proposition tools.
+
+Google Trends: https://trends.google.com — Search interest and trend exploration.
+
+SCORE: https://www.score.org — Business mentoring and educational resources.
+
+11. Data Science & Visualization
+For analytics, research, and data-driven applications:
+
+Google Dataset Search: https://datasetsearch.research.google.com — Discover publicly available datasets.
+
+UCI Machine Learning Repository: https://archive.ics.uci.edu — Machine learning datasets.
+
+Tableau Public: https://public.tableau.com — Data visualization and interactive dashboards.
+
+Power BI: https://www.microsoft.com/power-platform/products/power-bi — Business intelligence and analytics.
+
+General Participant Guidance
+Participants are encouraged to select tools that are relevant to their project objectives rather than using technologies simply because they are popular. Always review the applicable terms of use, data licenses, API restrictions, and attribution requirements before incorporating external resources.
+
+The resources listed above are optional and are provided for educational and development purposes. The hackathon does not require participants to purchase subscriptions or use any particular commercial platform.
+
+Participants should maintain clear documentation, organize their development work, test their solutions, and ensure that all external dependencies are properly acknowledged.
+
+Build with curiosity. Learn through experimentation. Use technology responsibly. Turn your ideas into meaningful innovation.
+
+Devpost
+
+About
+
+Careers
+
+Contact
+
+Help
+
+Hackathons
+
+Browse hackathons
+
+Explore projects
+
+Host a hackathon
+
+Hackathon guides
+
+Portfolio
+
+Your projects
+
+Your hackathons
+
+Settings
+
+Connect
+
+Twitter
+
+Discord
+
+Facebook
+
+LinkedIn
+
+© 2026 Devpost, Inc. All rights reserved.
+
+Community guidelines
+
+Security
+
+CA notice
+
+Privacy policy
+
+Terms of service

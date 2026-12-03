@@ -1,17 +1,20 @@
 {
   "hackathon_name": "devwoc",
   "devpost_url": "https://devwoc.devpost.com/",
-  "deadline_iso": "",
+  "deadline_iso": "2026-12-04T17:00:00-05:00",
   "video_max_seconds": 180,
   "required_paths": [
     "LICENSE"
   ],
   "sponsor_tech": [],
-  "processes_user_input": false,
+  "processes_user_input": true,
   "review_profile": "vultr",
   "idea_selection": "evidence-first",
   "slice_candidates": 2,
-  "quality_commands": [],
+  "quality_commands": [
+    "npx tsc --noEmit",
+    "npm test"
+  ],
   "fix_commands": {
     "js": [],
     "rust": []
@@ -19,7 +22,7 @@
   "app_dir": ".",
   "install": "npm install",
   "build": "npm run build",
-  "test": "",
+  "test": "npm test",
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
   "live_url": "",

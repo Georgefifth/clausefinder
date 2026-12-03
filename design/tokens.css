@@ -1,0 +1,69 @@
+/* ClauseFinder design tokens — compiled from design/direction.md (product-grade).
+   One spacing scale, one radius scale, one accent, three elevation levels. */
+
+:root {
+  /* Palette — canonical token names used by every component */
+  --bg-canvas: #fcfcfc;      /* page background everywhere */
+  --bg-surface: #ffffff;     /* cards, panes, inputs */
+  --border-subtle: #e5e5e5;  /* hairline borders */
+  --text-primary: #0d0d0d;   /* ink: headings, sentences, quotes */
+  --text-muted: #5d5d5d;     /* secondary text: ids, counts, captions */
+  --accent-primary: #7c4dff; /* the one violet: primary action + selection + highlight only */
+  --accent-ink: #ffffff;      /* text on accent */
+
+  --tint: #f2f2f6;           /* large rounded container behind the report */
+
+  /* Semantic severities — always paired with a word + icon, never colour alone */
+  --serious: #c92a2a;
+  --worth-knowing: #b8860b;
+  --standard-severity: #5d5d5d;
+  --success: #2f9e44;
+
+  /* Accent-tinted highlights for the matched phrase in the source pane */
+  --highlight: rgba(124, 77, 255, 0.12);
+  --highlight-active: rgba(124, 77, 255, 0.22);
+
+  /* Type — one family for display and body, mono for data only */
+  --font-display: "Geist", system-ui, sans-serif;
+  --font-body: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+
+  --text-xl: 28px;    /* page heading */
+  --text-lg: 20px;    /* section labels, summary numbers */
+  --text-md: 17px;    /* verbatim quotes */
+  --text-body: 16px;  /* body, meanings, buttons */
+  --text-small: 14px; /* secondary explanations */
+  --text-label: 12px; /* uppercase labels, rule ids */
+
+  /* Spacing scale (4px base) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  /* Radius scale */
+  --radius-md: 14px;        /* buttons, inputs, chips (controls) */
+  --radius-lg: 24px;         /* report/source panes, cards */
+  --radius-pill: 999px;
+
+  /* Elevation (three levels only) */
+  --shadow-1: 0 1px 2px rgba(13, 13, 13, 0.04);
+  --shadow-2: 0 2px 8px rgba(13, 13, 13, 0.06);
+  --shadow-3: 0 8px 24px rgba(13, 13, 13, 0.08);
+
+  /* Motion: state changes only */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+
+  /* Layout */
+  --content-narrow: 720px;
+  --content-wide: 1200px;
+}
+
+/* Font loading with safe fallbacks — the app works if the CDN is unreachable. */
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap");

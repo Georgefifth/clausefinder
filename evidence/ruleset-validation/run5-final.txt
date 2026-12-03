@@ -1,0 +1,561 @@
+
+=== apple.txt — 8647 words, 310 sentences, 22ms ===
+Findings: 27 (high 4, medium 15, low 8)
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you hereby grant Apple a worldwide, royalty-free, perpetual, nonexclusive license"
+    quote: Except to the extent prohibited by law, you hereby grant Apple a worldwide, royalty-free, perpetual, nonexclusive license to use the materials you submit within the Services and related marketing as well as to use the ma…
+
+  [HIGH] UNI-1 Terms can change at any time
+    match: "at any time to modify this Agreement and to add new or additional terms or conditions"
+    quote: Apple reserves the right at any time to modify this Agreement and to add new or additional terms or conditions on your use of the Services.
+
+  [HIGH] TRM-1 Account can end at any time
+    match: "MAY REMOVE THE SERVICES FOR INDEFINITE PERIODS OF TIME, CANCEL THE SERVICES AT ANY TIME, OR OTHERWISE LIMIT OR DISABLE YOUR ACCESS TO THE SERVICES WITHOUT NOTICE"
+    quote: APPLE DOES NOT GUARANTEE, REPRESENT, OR WARRANT THAT YOUR USE OF THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE, AND YOU AGREE THAT FROM TIME TO TIME APPLE MAY REMOVE THE SERVICES FOR INDEFINITE PERIODS OF TIME, CANCEL…
+
+  [HIGH] IND-1 You indemnify the company
+    match: "YOU AGREE, TO THE EXTENT PERMITTED BY LAW, TO INDEMNIFY"
+    quote: BY USING THE SERVICES, YOU AGREE, TO THE EXTENT PERMITTED BY LAW, TO INDEMNIFY AND HOLD APPLE, ITS DIRECTORS, OFFICERS, EMPLOYEES, AFFILIATES, AGENTS, CONTRACTORS, AND LICENSORS HARMLESS WITH RESPECT TO ANY CLAIMS ARISIN…
+
+  [MEDIUM] UNI-6 Prices can change
+    match: "prices may change at any time"
+    quote: All Transactions are final. Content prices may change at any time.
+
+  [MEDIUM] REN-2 No refunds
+    match: "no refund"
+    quote: For Subscriptions that require your commitment to a specified number of billing periods, any such refund will relate only to the period of access already paid for but not yet provided, and no refund is due in respect of …
+
+  [MEDIUM] UNI-4 They reserve the right to change things
+    match: "reserves the right to modify, suspend, or discontinue the Services"
+    quote: Apple further reserves the right to modify, suspend, or discontinue the Services (or any part or Content thereof) at any time with or without notice to you, and Apple will not be liable to you or to any third party shoul…
+
+  [MEDIUM] UNI-2 Service can change or disappear
+    match: "Content also may be removed from our Services at any time"
+    quote: Content also may be removed from our Services at any time (for instance, because Apple loses its right from the Content provider to make it available), after which it cannot be downloaded, redownloaded, or otherwise acce…
+
+  [MEDIUM] REN-1 Subscription renews automatically
+    match: "automatically renew"
+    quote: Subscriptions automatically renew until cancelled in the Manage Subscriptions section of your account settings.
+
+  [MEDIUM] TRI-1 Free trial becomes paid
+    match: "free trial prior to charging"
+    quote: Certain Subscriptions may offer a free trial prior to charging your payment method.
+
+  [MEDIUM] LIA-1 No liability for damages
+    match: "shall not be liable"
+    quote: Licensor is not responsible for examining or evaluating the content or accuracy of any third-party External Services, and shall not be liable for any such third-party External Services.
+
+  [MEDIUM] LIA-1 No liability for damages
+    match: "IN NO EVENT SHALL LICENSOR BE LIABLE FOR PERSONAL INJURY OR ANY INCIDENTAL, SPECIAL, INDIRECT, OR CONSEQUENTIAL DAMAGES"
+    quote: f. Limitation of Liability. TO THE EXTENT NOT PROHIBITED BY LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR PERSONAL INJURY OR ANY INCIDENTAL, SPECIAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER, INCLUDING, WITHOUT LIMI…
+
+  [MEDIUM] LIA-1 No liability for damages
+    match: "In no event shall Licensor's total liability to you for all damages"
+    quote: In no event shall Licensor's total liability to you for all damages (other than as may be required by applicable law in cases involving personal injury) exceed the amount of two hundred and fifty dollars ($250.00).
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "exclusive jurisdiction"
+    quote: You and Apple agree to submit to the personal and exclusive jurisdiction of the courts located within the county of Santa Clara, California, to resolve any dispute or claim arising from this Agreement.
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "exclusive jurisdiction"
+    quote: If (a) you are not a U.S. citizen; (b) you do not reside in the U.S.; (c) you are not accessing the Service from the U.S.; and (d) you are a citizen of one of the countries identified below, you hereby agree that any dis…
+
+  [MEDIUM] UNI-3 Continued use counts as agreement
+    match: "continued use of the Services will be deemed"
+    quote: Your continued use of the Services will be deemed acceptance thereof.
+
+  [MEDIUM] TRM-3 Sole discretion
+    match: "sole discretion suspend, disable and/or terminate the accounts"
+    quote: As part of implementing such policy, Apple may in its sole discretion suspend, disable and/or terminate the accounts of users who have been identified as repeatedly engaging in infringing activities or for other related …
+
+  [MEDIUM] LIA-1 No liability for damages
+    match: "IN NO CASE SHALL APPLE, ITS DIRECTORS, OFFICERS, EMPLOYEES, AFFILIATES, AGENTS, CONTRACTORS, OR LICENSORS BE LIABLE"
+    quote: IN NO CASE SHALL APPLE, ITS DIRECTORS, OFFICERS, EMPLOYEES, AFFILIATES, AGENTS, CONTRACTORS, OR LICENSORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, PUNITIVE, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING FROM YOUR USE …
+
+  [MEDIUM] LIA-2 Liability capped
+    match: "LIABILITY SHALL BE LIMITED"
+    quote: BECAUSE SOME COUNTRIES, STATES OR JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR THE LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, IN SUCH COUNTRIES, STATES OR JURISDICTIONS, APPLE'S LIABILITY SHALL BE LI…
+
+  [LOW] LIA-3 Service provided as-is
+    match: "AS IS" AND "AS AVAILABLE"
+    quote: TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSED APPLICATION AND ANY SERVICES PERFORMED OR PROVIDED BY THE LICENSED APPLICATION ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY…
+
+  [LOW] VEN-2 Their home law applies
+    match: "governed by the laws of"
+    quote: i. Except to the extent expressly provided in the following paragraph, this Agreement and the relationship between you and Apple shall be governed by the laws of the State of California, excluding its conflicts of law pr…
+
+  [LOW] LIA-3 Service provided as-is
+    match: "provided on an "AS IS"
+    quote: You agree to use iCloud Music Library only for lawfully acquired content. iCloud Music Library is provided on an "AS IS" basis and could contain errors or inaccuracies.
+
+  [LOW] COP-1 Repeat infringer termination
+    match: "terminate in appropriate circumstances the accounts of users who are found repeatedly to infringe"
+    quote: Apple has adopted a policy to disable and/or terminate in appropriate circumstances the accounts of users who are found repeatedly to infringe or are repeatedly claimed to infringe the copyrights of others.
+
+  [LOW] COP-1 Repeat infringer termination
+    match: "terminate the accounts of users who have been identified as repeatedly engaging in infringing"
+    quote: As part of implementing such policy, Apple may in its sole discretion suspend, disable and/or terminate the accounts of users who have been identified as repeatedly engaging in infringing activities or for other related …
+
+  [LOW] LIA-3 Service provided as-is
+    match: "AS IS" AND "AS AVAILABLE"
+    quote: THE SERVICES AND ALL CONTENT DELIVERED TO YOU THROUGH THE SERVICES ARE (EXCEPT AS EXPRESSLY STATED BY APPLE) PROVIDED "AS IS" AND "AS AVAILABLE" FOR YOUR USE, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, IN…
+
+  [LOW] VEN-2 Their home law applies
+    match: "governed by the laws of"
+    quote: Except to the extent expressly provided in the following paragraph or to the extent required by applicable law, this Agreement and the relationship between you and Apple, and all Transactions on the Services shall be gov…
+
+  [LOW] VEN-2 Their home law applies
+    match: "governed by the applicable law"
+    quote: If (a) you are not a U.S. citizen; (b) you do not reside in the U.S.; (c) you are not accessing the Service from the U.S.; and (d) you are a citizen of one of the countries identified below, you hereby agree that any dis…
+
+=== discord.txt — 9769 words, 343 sentences, 15ms ===
+Findings: 24 (high 15, medium 6, low 3)
+
+  [HIGH] CAW-1 Class action waiver
+    match: "class-action waiver"
+    quote: ‍IMPORTANT NOTE: The section titled "Settling Disputes Between You and Discord" contains an arbitration clause and class-action waiver that applies to all U.S. or Canada-based Discord users.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant us a license"
+    quote: But by using our services, you grant us a license to use, reproduce, distribute, create derivative works of, display, and perform your content.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant in this license"
+    quote: The rights you grant in this license are for the limited purpose of providing, developing, and improving our services as permitted by applicable laws.
+
+  [HIGH] LIC-2 Licence is perpetual and irrevocable
+    match: "worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license"
+    quote: This license is worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license), sublicensable, and transferable.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant us a non-exclusive, perpetual, irrevocable, transferable license"
+    quote: We welcome feedback on our services. By sending us feedback, you grant us a non-exclusive, perpetual, irrevocable, transferable license to use the feedback and ideas generated from the feedback without any restrictions, …
+
+  [HIGH] TRM-1 Account can end at any time
+    match: "reserve the right to suspend or terminate your account and/or your access to some or all of our services with or without notice, at our discretion for any reason"
+    quote: Our right to terminate. Subject to applicable law, we reserve the right to suspend or terminate your account and/or your access to some or all of our services with or without notice, at our discretion for any reason, inc…
+
+  [HIGH] IND-1 You indemnify the company
+    match: "You will indemnify"
+    quote: You will indemnify and hold Discord and its officers, directors, employees and agents harmless from and against any claims, liabilities, damages, and costs (including reasonable legal and accounting fees) related to (a) …
+
+  [HIGH] CAW-1 Class action waiver
+    match: "Class Action Waiver"
+    quote: Class Action Waiver. You agree that any Dispute between you and Discord that for any reason is not subject to the "Agreement to Arbitrate" section below may only be pursued by you on an individual basis, and you may not …
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "MANDATORY ARBITRATION"
+    quote: IF YOU'RE A U.S. OR CANADIAN RESIDENT YOU AGREE TO THE FOLLOWING "AGREEMENT TO ARBITRATE" WHICH, CONTAINS MANDATORY ARBITRATION PROVISIONS.
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "BINDING ARBITRATION"
+    quote: IF YOU'RE NOT A U.S. OR CANADIAN RESIDENT, BUT CHOOSE TO INITIATE ARBITRATION, YOU ALSO AGREE TO THE FOLLOWING "AGREEMENT TO ARBITRATE" AND AGREE TO THE APPOINTMENT OF A US ARBITRATOR AND THE FOLLOWING BINDING ARBITRATIO…
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "binding arbitration as the sole means to resolve Disputes, subject to the terms of this Agreement to Arbitrate"
+    quote: Only after engaging in the Informal Dispute Resolution process set forth in these Terms, and only after those efforts fail to resolve the Dispute, then either Party may initiate binding arbitration as the sole means to r…
+
+  [HIGH] ARB-4 Jury trial waived
+    match: "WAIVE YOUR RIGHT TO A JURY"
+    quote: ARBITRATION MEANS THAT YOU WAIVE YOUR RIGHT TO A JURY TRIAL.
+
+  [HIGH] ARB-4 Jury trial waived
+    match: "WAIVING THE RIGHT TO A TRIAL BY JURY"
+    quote: YOU HEREBY ACKNOWLEDGE AND AGREE THAT YOU AND DISCORD ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+
+  [HIGH] ARB-2 Claims decided by arbitration
+    match: "Dispute Resolution procedures set forth above resolved by a court as a precursor to arbitration; otherwise it shall be resolved in the arbitration"
+    quote: Either Party may elect to have Disputes regarding whether a complaining Party has satisfied the Informal Dispute Resolution procedures set forth above resolved by a court as a precursor to arbitration; otherwise it shall…
+
+  [HIGH] UNI-1 Terms can change at any time
+    match: "update these terms for any reason"
+    quote: Updates to these terms. We may decide to update these terms for any reason including: (1) to reflect changes to our services or our business, (2) for legal or regulatory reasons, (3) to prevent abuse on or of our service…
+
+  [MEDIUM] CRE-1 Content can be removed without notice
+    match: "remove, and/or permanently delete your content for any reason"
+    quote: We reserve the right to block, remove, and/or permanently delete your content for any reason, including if we determine it is in breach of these terms, our Community Guidelines, our other policies, or any applicable law …
+
+  [MEDIUM] ACC-1 They can access your content
+    match: "we may disclose your content"
+    quote: You agree that we may disclose your content to third parties outside of the services when we believe we're required to do so by law or regulation or that doing so is necessary to prevent harm to a person or to protect Di…
+
+  [MEDIUM] LIA-4 No indirect damages
+    match: "NEITHER DISCORD, ITS AFFILIATES, NOR OUR SUPPLIERS INVOLVED IN CREATING, PRODUCING, OR DELIVERING THE SERVICES WILL BE LIABLE, TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW, FOR ANY INCIDENTAL, SPECIAL"
+    quote: IN JURISDICTIONS WHERE EXCLUSIONS OR LIMITATIONS OF LIABILITY ARE ALLOWED, NEITHER DISCORD, ITS AFFILIATES, NOR OUR SUPPLIERS INVOLVED IN CREATING, PRODUCING, OR DELIVERING THE SERVICES WILL BE LIABLE, TO THE MAXIMUM EXT…
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "exclusive jurisdiction"
+    quote: If you are a consumer residing in the European Union, this clause and these terms in general do not affect any mandatory consumer rights you may have under your local law, and all Disputes arising in connection with the …
+
+  [MEDIUM] UNI-3 Continued use counts as agreement
+    match: "continued use of the Discord product(s) or services 30 days after such change will be deemed"
+    quote: If Discord changes this Agreement to Arbitrate after the date you first accepted this agreement (or accepted any subsequent changes to this agreement), you agree that your continued use of the Discord product(s) or servi…
+
+  [MEDIUM] UNI-3 Continued use counts as agreement
+    match: "continue to use our services after the changes have taken effect, it means"
+    quote: If you continue to use our services after the changes have taken effect, it means that you agree to the changes.
+
+  [LOW] LIA-3 Service provided as-is
+    match: "PROVIDED "AS IS"
+    quote: THE SERVICES ARE PROVIDED "AS IS." WE CANNOT AND DO NOT REPRESENT OR WARRANT THAT THE SERVICES WILL ALWAYS BE SECURE OR ERROR-FREE OR THAT THE SERVICES WILL ALWAYS FUNCTION WITHOUT DELAYS, DISRUPTIONS, OR IMPERFECTIONS.
+
+  [LOW] LIA-3 Service provided as-is
+    match: "DISCLAIM ANY IMPLIED WARRANTIES"
+    quote: WE ALSO DISCLAIM ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT, AND NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF DEALING OR USAGE OF TRADE.
+
+  [LOW] VEN-2 Their home law applies
+    match: "governed by the law of"
+    quote: Choice of Law. These terms and all Disputes between you and Discord, whether in arbitration or court (if a Dispute is non-arbitrable under these terms for any other reason), shall be governed by the law of the United Sta…
+
+=== google.txt — 4725 words, 201 sentences, 6ms ===
+Findings: 10 (high 2, medium 5, low 3)
+
+  [HIGH] LIC-2 Licence is perpetual and irrevocable
+    match: "royalty-free, which means there are no monetary fees for this license"
+    quote: royalty-free, which means there are no monetary fees for this license
+
+  [HIGH] IND-1 You indemnify the company
+    match: "you'll indemnify"
+    quote: To the extent allowed by applicable law, you'll indemnify Google and its directors, officers, employees, and contractors for any third-party legal proceedings (including actions by government authorities) arising out of …
+
+  [MEDIUM] LIC-4 They can build on your work
+    match: "modify and create derivative works"
+    quote: modify and create derivative works based on your content, such as reformatting or translating it
+
+  [MEDIUM] LIC-3 Licence can be passed to others
+    match: "sublicense"
+    quote: sublicense these rights to:
+
+  [MEDIUM] DAT-4 Data used for targeted ads
+    match: "personalized search results, content, and ads"
+    quote: to customize our services for you, such as providing recommendations and personalized search results, content, and ads (which you can change or turn off in Ads Settings)
+
+  [MEDIUM] LIA-2 Liability capped
+    match: "liability arising out of or relating to these terms is limited"
+    quote: Except as stated in the For all users section above, Google's total liability arising out of or relating to these terms is limited to the greater of (1) US$500 or (2) 125% of the fees that you paid to use the relevant se…
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "resolved exclusively in"
+    quote: These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts.
+
+  [LOW] COP-1 Repeat infringer termination
+    match: "repeat copyright infringers"
+    quote: For example, we suspend or close the Google Accounts of repeat copyright infringers as described in our Copyright Help Center.
+
+  [LOW] VEN-2 Their home law applies
+    match: "California law will govern"
+    quote: California law will govern these terms and all disputes arising out of or relating to these terms, service-specific additional terms, or any related services, regardless of any conflict of laws rules.
+
+  [LOW] DAT-5 Data shared within the corporate group
+    match: "affiliate that provides the services to you and that processes your information"
+    quote: the Google affiliate that provides the services to you and that processes your information as you use the services
+
+=== microsoft.txt — 17891 words, 696 sentences, 21ms ===
+Findings: 28 (high 9, medium 11, low 8)
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "binding arbitration"
+    quote: The Microsoft Services Agreement contains binding arbitration and class action waiver terms that apply to U.S. residents.
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "BINDING ARBITRATION"
+    quote: IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant to Microsoft a worldwide and royalty-free intellectual property license"
+    quote: b. To the extent necessary to provide the Services to you and others, to protect you and the Services, and to improve Microsoft products and services, you grant to Microsoft a worldwide and royalty-free intellectual prop…
+
+  [HIGH] UNI-1 Terms can change at any time
+    match: "change these Terms at any time"
+    quote: a. We may change these Terms at any time, and we'll tell you when we do.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant to Microsoft, its affiliates and sublicensees a free and worldwide right to use"
+    quote: iii. Your Content. As part of building the XBOX Services community, you grant to Microsoft, its affiliates and sublicensees a free and worldwide right to use, modify, reproduce, distribute, broadcast, share and display Y…
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant Microsoft a worldwide, royalty-free license"
+    quote: iii. Bing Places. When you provide your Data or Your Content to Bing Places, you grant Microsoft a worldwide, royalty-free license to use, reproduce, save, modify, aggregate, promote, transmit, display, and distribute yo…
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "Binding Arbitration"
+    quote: 15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States.
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "binding individual arbitration before JAMS under the Federal Arbitration"
+    quote: If we can't, you and we agree to binding individual arbitration before JAMS under the Federal Arbitration Act ("FAA"), and not to sue in court in front of a judge or jury.
+
+  [HIGH] CAW-2 Individual claims only
+    match: "representative capacity aren't"
+    quote: Class action lawsuits, class-wide arbitrations, private attorney-general actions, requests for public injunctions, and any other proceeding or request for relief where someone acts in a representative capacity aren't all…
+
+  [MEDIUM] ACC-1 They can access your content
+    match: "we may be required to disable access to some or all of Your Content"
+    quote: Based on the nature of the compromise, we may be required to disable access to some or all of Your Content.
+
+  [MEDIUM] REN-2 No refunds
+    match: "non-refundable"
+    quote: f. Refund Policy. Unless otherwise provided by law or by a particular Service offer, all purchases are final and non-refundable.
+
+  [MEDIUM] REN-1 Subscription renews automatically
+    match: "auto-renewal"
+    quote: For certain trial-period offers, we may require auto-renewal to be turned on.
+
+  [MEDIUM] UNI-6 Prices can change
+    match: "change the price of the Services at any time"
+    quote: j. Price Changes. We may change the price of the Services at any time and if you have a recurring purchase, we will notify you by email, or other reasonable manner, at least 15 days before the price change.
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "exclusive jurisdiction"
+    quote: You and we irrevocably consent to the exclusive jurisdiction and venue of the state or federal courts in King County, Washington, for all disputes arising out of or relating to these Terms or the Services that are not he…
+
+  [MEDIUM] UNI-6 Prices can change
+    match: "change its calling rates at any time"
+    quote: Skype may change its calling rates at any time by posting such change at www.skype.com/go/allrates.
+
+  [MEDIUM] ACC-1 They can access your content
+    match: "we reserve the right to delete or disable access to Your Content"
+    quote: If you fail to remove excess content or obtain sufficient additional storage after receiving notice from Microsoft, we reserve the right to delete or disable access to Your Content.
+
+  [MEDIUM] UNI-4 They reserve the right to change things
+    match: "reserves the right to change, modify, discontinue, or cancel the Rewards Program"
+    quote: xi. Program Changes or Discontinuation. Microsoft reserves the right to change, modify, discontinue, or cancel the Rewards Program or any part thereof at any time, in its sole discretion, and without prior notice.
+
+  [MEDIUM] LIC-4 They can build on your work
+    match: "make, have made, create derivative works"
+    quote: obligation to you, the right to make, have made, create derivative works, use, share and commercialize your Feedback in any way and for any purpose.
+
+  [MEDIUM] UNI-4 They reserve the right to change things
+    match: "reserves the right to modify Microsoft's Usage Rules"
+    quote: Microsoft reserves the right to modify Microsoft's Usage Rules (https://go.microsoft.com/fwlink/p/?LinkId=723143) at any time.
+
+  [MEDIUM] LIA-4 No indirect damages
+    match: "waive any right to, seek to recover any other damages, including lost profits and consequential, special, direct, indirect, or incidental damages"
+    quote: You will not, and waive any right to, seek to recover any other damages, including lost profits and consequential, special, direct, indirect, or incidental damages, from the application publisher.
+
+  [LOW] COP-2 No circumventing protections
+    match: "circumvent"
+    quote: vi. Don't circumvent any restrictions on access to, usage, or availability of the Services (e.g., attempting to "jailbreak" an AI system or impermissible scraping).
+
+  [LOW] SEC-1 You are responsible for your account
+    match: "responsible for all activity that occurs under your Microsoft account"
+    quote: You are responsible for all activity that occurs under your Microsoft account.
+
+  [LOW] SEC-1 You are responsible for your account
+    match: "responsible for all use of the Microsoft account"
+    quote: If you are the parent or legal guardian of a minor, you and the minor accept and agree to be bound by these Terms and are responsible for all use of the Microsoft account or Services, including purchases, whether the min…
+
+  [LOW] COP-2 No circumventing protections
+    match: "circumvent"
+    quote: i. circumvent or bypass any technological protection measures in or relating to the software or Services;
+
+  [LOW] LIA-3 Service provided as-is
+    match: "AS IS" BASIS "WITH ALL FAULTS" AND "AS AVAILABLE"
+    quote: WE PROVIDE THE SERVICES ON AN "AS IS" BASIS "WITH ALL FAULTS" AND "AS AVAILABLE." YOU BEAR
+
+  [LOW] DAT-5 Data shared within the corporate group
+    match: "affiliates and sublicensees a free and worldwide right to use, modify, reproduce, distribute, broadcast, share and display Your Content"
+    quote: iii. Your Content. As part of building the XBOX Services community, you grant to Microsoft, its affiliates and sublicensees a free and worldwide right to use, modify, reproduce, distribute, broadcast, share and display Y…
+
+  [LOW] COP-1 Repeat infringer termination
+    match: "repeat infringers"
+    quote: In appropriate circumstances, Microsoft may also disable or terminate accounts of users of Microsoft services who may be repeat infringers.
+
+  [LOW] LIA-3 Service provided as-is
+    match: "as is," "with all faults," and "as available"
+    quote: 10. DISCLAIMER OF WARRANTY. The application is licensed "as is," "with all faults," and "as available."
+
+=== spotify.txt — 6814 words, 188 sentences, 7ms ===
+Findings: 22 (high 7, medium 11, low 4)
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you hereby grant to Spotify a non-exclusive, transferable, sub-licensable, royalty-free, fully paid, irrevocable, worldwide license"
+    quote: Accordingly, you hereby grant to Spotify a non-exclusive, transferable, sub-licensable, royalty-free, fully paid, irrevocable, worldwide license to reproduce, make available, perform and display, translate, modify, creat…
+
+  [HIGH] LIA-5 Short deadline to sue
+    match: "commenced (by filing a demand for arbitration or filing an individual action under the arbitration agreement below) within one (1) year"
+    quote: Except where such restriction is prohibited under applicable law, any claim arising under these terms must be commenced (by filing a demand for arbitration or filing an individual action under the arbitration agreement b…
+
+  [HIGH] IND-1 You indemnify the company
+    match: "You agree to indemnify"
+    quote: You agree to indemnify and hold Spotify harmless from and against any reasonably foreseeable direct losses, damages, and reasonable expenses (including reasonable attorney fees and costs) suffered or incurred by Spotify …
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "mandatory arbitration"
+    quote: If you are located in, are based in, have offices in, or do business in a jurisdiction in which this Section 6.3. is enforceable, the following mandatory arbitration provisions apply to you:
+
+  [HIGH] ARB-1 Binding arbitration
+    match: "mandatory binding individual arbitration"
+    quote: You and Spotify agree that any dispute, claim, or controversy between you and Spotify arising in connection with or relating in any way to these Agreements or to your relationship with Spotify as a user of the Service (w…
+
+  [HIGH] LIA-5 Short deadline to sue
+    match: "commenced by filing a demand for arbitration within ONE (1) YEAR"
+    quote: Any arbitration must be commenced by filing a demand for arbitration within ONE (1) YEAR after the date the party asserting the claim first knows or reasonably should know of the act, omission, or default giving rise to …
+
+  [HIGH] TRM-2 Termination without notice
+    match: "your account with Spotify shall be immediately terminated and this arbitration provision, as in effect immediately"
+    quote: In the event that Spotify makes any future change to this arbitration provision (other than a change to Spotify's address for Notice), you may reject any such change by sending us written notice within 30 days of the cha…
+
+  [MEDIUM] CRE-1 Content can be removed without notice
+    match: "remove access to particular songs, videos, podcasts, audiobooks and other Content without notice"
+    quote: Spotify has no obligation to provide any specific content through the Spotify Service, and Spotify or the applicable owners may remove access to particular songs, videos, podcasts, audiobooks and other Content without no…
+
+  [MEDIUM] LIA-1 No liability for damages
+    match: "no liability"
+    quote: Spotify has no liability to you, nor any obligation to provide a refund to you, in connection with internet or other service outages or failures that are caused by the actions of government authorities, other third parti…
+
+  [MEDIUM] UNI-6 Prices can change
+    match: "may from time to time change the price"
+    quote: Spotify may from time to time change the price for the Paid Subscriptions, including recurring subscription fees, the Pre-Paid Period (for periods not yet paid), or Codes (defined above), and will communicate any price c…
+
+  [MEDIUM] TRI-1 Free trial becomes paid
+    match: "Trial, you agree that the withdrawal right for the Paid"
+    quote: If you sign up for a Trial, you agree that the withdrawal right for the Paid Subscription for which you are receiving a Trial ends fourteen (14) days after you start the Trial.
+
+  [MEDIUM] TRI-1 Free trial becomes paid
+    match: "Trial ends, you lose your right of withdrawal and authorise Spotify to automatically charge"
+    quote: If you don't cancel the Paid Subscription before the Trial ends, you lose your right of withdrawal and authorise Spotify to automatically charge you the agreed price each month until you cancel the Paid Subscription.
+
+  [MEDIUM] LIA-1 No liability for damages
+    match: "no liability"
+    quote: If you or Spotify terminate these Terms, or if Spotify suspends your access to the Spotify Service, you agree that Spotify shall, subject to applicable laws, have no liability or responsibility to you, and (except as exp…
+
+  [MEDIUM] LIA-2 Liability capped
+    match: "the greater of"
+    quote: In no event will Spotify, its officers, shareholders, employees, agents, directors, subsidiaries, affiliates, successors, assigns, suppliers, or licensors be liable for (1) any indirect, special, incidental, punitive, ex…
+
+  [MEDIUM] LIA-2 Liability capped
+    match: "liability we do have for losses you suffer is strictly limited"
+    quote: Any liability we do have for losses you suffer is strictly limited to losses that were reasonably foreseeable.
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "exclusive jurisdiction"
+    quote: If the class action waiver at Section 6.2 is found to be unenforceable in arbitration or if any part of this Section 6.3 is found to be invalid or unenforceable, then the entirety of this Section 6.3 shall be null and vo…
+
+  [MEDIUM] UNI-3 Continued use counts as agreement
+    match: "use of the Spotify Service following any changes to these Terms will constitute your acceptance"
+    quote: Your use of the Spotify Service following any changes to these Terms will constitute your acceptance of such changes.
+
+  [MEDIUM] ASG-1 Contract can be reassigned
+    match: "may assign any or all of these Terms, and may assign or delegate, in whole or in part, any of its rights or obligations under these Terms"
+    quote: Spotify may assign any or all of these Terms, and may assign or delegate, in whole or in part, any of its rights or obligations under these Terms.
+
+  [LOW] SEC-1 You are responsible for your account
+    match: "responsible for all use (including any unauthorized use) of your username and password"
+    quote: You understand that you are responsible for all use (including any unauthorized use) of your username and password.
+
+  [LOW] MRL-1 Moral rights waived
+    match: "waive, and not to enforce, any "moral rights"
+    quote: Where applicable and to the extent permitted under applicable law, you also agree to waive, and not to enforce, any "moral rights" or equivalent rights, such as your right to be identified as the author of any User Conte…
+
+  [LOW] LIA-3 Service provided as-is
+    match: "as is" and "as available"
+    quote: Spotify will provide the Spotify Service using reasonable care and skill and in accordance with any specification of the Spotify Service provided by Spotify, however, subject to that, the Spotify Service is provided "as …
+
+  [LOW] LIA-3 Service provided as-is
+    match: "disclaim any express, implied, and statutory warranties"
+    quote: Further, Spotify and all owners of the content disclaim any express, implied, and statutory warranties regarding the content, including warranties of satisfactory quality, merchantability, fitness for a particular purpos…
+
+=== steam.txt — 7726 words, 243 sentences, 8ms ===
+Findings: 24 (high 7, medium 10, low 7)
+
+  [HIGH] TRM-2 Termination without notice
+    match: "not required to provide you notice before terminating"
+    quote: You acknowledge that Valve is not required to provide you notice before terminating your Subscription(s) and/or Account.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant Valve and its affiliates the worldwide, non-exclusive right to use"
+    quote: When you upload your content to Steam to make it available to other users and/or to Valve, you grant Valve and its affiliates the worldwide, non-exclusive right to use, reproduce, modify, create derivative works from, di…
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you use Valve cloud storage, you grant us a license"
+    quote: If you use Valve cloud storage, you grant us a license to store your information as part of that service.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant this license"
+    quote: Consequently, you grant this license to Valve and its affiliates for free, notwithstanding any other contrary terms provided in App-Specific Terms, as defined under Section 6.B below.
+
+  [HIGH] LIC-1 Broad licence to your content
+    match: "you grant for free to Valve and its affiliates the right to modify"
+    quote: Under Section 6.A, you grant for free to Valve and its affiliates the right to modify, including to create derivative works from, your Workshop Contribution.
+
+  [HIGH] UNI-1 Terms can change at any time
+    match: "amend this Agreement (including any Subscription Terms or Rules of Use) unilaterally at any time"
+    quote: Furthermore, Valve may amend this Agreement (including any Subscription Terms or Rules of Use) unilaterally at any time in its sole discretion.
+
+  [HIGH] TRM-1 Account can end at any time
+    match: "may restrict or cancel your Account or any particular Subscription(s) at any time"
+    quote: Valve may restrict or cancel your Account or any particular Subscription(s) at any time in the event that (a) Valve ceases providing such Subscriptions to similarly situated Subscribers generally, or (b) you breach any t…
+
+  [MEDIUM] REN-2 No refunds
+    match: "non-refundable"
+    quote: Subject to Section 3.I, funds added to the Steam Wallet are non-refundable and non-transferable.
+
+  [MEDIUM] LIC-3 Licence can be passed to others
+    match: "sub-licensees"
+    quote: The termination of said license does not affect the rights of any sub-licensees pursuant to any sub-license granted by Valve prior to termination of the license.
+
+  [MEDIUM] LIC-4 They can build on your work
+    match: "derivative works"
+    quote: Valve is the sole owner of the derivative works created by Valve from your User Generated Content, and is therefore entitled to grant licenses on these derivative works.
+
+  [MEDIUM] LIC-4 They can build on your work
+    match: "modify including to create derivative works"
+    quote: Notwithstanding the license described in Section 6.A, Valve will only have the right to modify including to create derivative works from your Workshop Contribution in the following cases: (a) Valve may make modifications…
+
+  [MEDIUM] LIA-1 No liability for damages
+    match: "IN NO EVENT WILL VALVE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES, OR ANY OTHER DAMAGES"
+    quote: IN NO EVENT WILL VALVE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES, OR ANY OTHER DAMAGES ARISING OUT OF OR IN ANY WAY CONNECTED WITH STEAM, THE CONTENT AND SERVICES, THE …
+
+  [MEDIUM] LIA-2 Liability capped
+    match: "LIABILITY SHALL BE LIMITED"
+    quote: BECAUSE SOME STATES OR JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR THE LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, IN SUCH STATES OR JURISDICTIONS, EACH OF VALVE, ITS LICENSORS, AND ITS AFFILIATES' L…
+
+  [MEDIUM] TRM-4 No payout on termination
+    match: "terminated or cancelled by Valve for a violation of this Agreement or improper or illegal activity, no refund"
+    quote: In the event that your Account or a particular Subscription is restricted or terminated or cancelled by Valve for a violation of this Agreement or improper or illegal activity, no refund, including of any Subscription fe…
+
+  [MEDIUM] REN-2 No refunds
+    match: "no refund"
+    quote: In the event that your Account or a particular Subscription is restricted or terminated or cancelled by Valve for a violation of this Agreement or improper or illegal activity, no refund, including of any Subscription fe…
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "maintained exclusively in"
+    quote: You and Valve agree that all disputes and claims between you and Valve (including any dispute or claim that arose before the existence of this or any prior agreement) shall be commenced and maintained exclusively in any …
+
+  [MEDIUM] VEN-1 Exclusive venue
+    match: "exclusive jurisdiction"
+    quote: You and Valve hereby consent to the exclusive jurisdiction of such courts and waive any objections as to personal jurisdiction or venue in such courts.
+
+  [LOW] DAT-5 Data shared within the corporate group
+    match: "affiliate may request or require that you provide suggestions, feedback, or data"
+    quote: Valve or any Valve affiliate may request or require that you provide suggestions, feedback, or data regarding your use of the Beta Software, which will be deemed User Generated Content under Section 6 (User Generated Con…
+
+  [LOW] COP-2 No circumventing protections
+    match: "circumvent"
+    quote: You agree that you will not use IP proxying or other methods to disguise the place of your residence, whether to circumvent geographical restrictions on game content, to order or purchase at pricing not applicable to you…
+
+  [LOW] COP-2 No circumventing protections
+    match: "circumvent"
+    quote: You agree that you will not directly or indirectly disable, circumvent, or otherwise interfere with the operation of software designed to prevent or report the use of Cheats.
+
+  [LOW] DAT-5 Data shared within the corporate group
+    match: "affiliates through your use of the Content"
+    quote: "User Generated Content" means any content you make available to other users through your use of multi-user features of Steam, or to Valve or its affiliates through your use of the Content and Services or otherwise.
+
+  [LOW] LIA-3 Service provided as-is
+    match: "DISCLAIM (I) ANY WARRANTY"
+    quote: TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, VALVE AND ITS AFFILIATES AND SERVICE PROVIDERS EXPRESSLY DISCLAIM (I) ANY WARRANTY FOR STEAM, THE CONTENT AND SERVICES, AND THE SUBSCRIPTIONS, AND (II) ANY COMMON LAW DU…
+
+  [LOW] LIA-3 Service provided as-is
+    match: "AS IS" AND "AS AVAILABLE"
+    quote: STEAM, THE CONTENT AND SERVICES, THE SUBSCRIPTIONS, AND ANY INFORMATION AVAILABLE IN CONNECTION THEREWITH ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS, "WITH ALL FAULTS" AND WITHOUT WARRANTY OF ANY KIND, EITHER EX…
+
+  [LOW] VEN-2 Their home law applies
+    match: "Washington law, excluding conflict of laws principles and the Convention on Contracts for the International Sale of Goods, governs"
+    quote: You and Valve agree that this Agreement shall be deemed to have been made and executed in the State of Washington, U.S.A., and Washington law, excluding conflict of laws principles and the Convention on Contracts for the…
+
+TOTAL: 135 findings across 6 policies (51 rules)
+Full dump: evidence/ruleset-validation/findings.json
