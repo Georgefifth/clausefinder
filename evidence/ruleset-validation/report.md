@@ -60,6 +60,10 @@ The guard system suppressed negations and reversals that fooled pattern-only mat
 - Google: "Google's total liability … is limited to the greater of (1) US$500 or (2) 125% of the fees" (LIA-2, medium)
 - Spotify: "you also agree to waive, and not to enforce, any 'moral rights'" (MRL-1, low)
 
+## Post-benchmark addendum (2026-12-04)
+
+After the first competitor-UX benchmark round, four guard refinements were applied to improve evidence quality in the *report* (not detection coverage): ARB-1 and CAW-1 now suppress announcement sentences ("contains an arbitration clause…", "IMPORTANT NOTE", "PLEASE READ") so the top card is the operative clause rather than a notice about it; LIC-1 suppresses scope-restriction follow-ups ("for the limited purpose…") and now also matches "you give … licence" phrasing. The smoke test still exits 0 (all big-4 catches intact). New totals: **132 findings** (Apple 27, Discord 22, Google 10, Microsoft 27, Spotify 22, Steam 24). Discord's first card by document position is now the operative content licence ("Your content is yours, but you give us a license…"), not the cross-reference notice. The FP tally is unchanged in kind: 1 header fragment (the Microsoft section-15 title sentence, which ends with a period and so survives the heading heuristic) plus 2 cross-family duplicate displays = 3/132 = 2.3%.
+
 ## Decision
 
 The kill criterion **passes with large margin** (2.2% FP vs 25% allowed; zero big-4 misses). The ruleset is deterministic (pure regex, no network, no model), scans 17,891 words in 21 ms, and its rule IDs, patterns, plain-English meanings and action lines are all inspectable in `src/engine/rules.ts`. The evidentiary-discipline wedge (exact verbatim sentence + inspectable rule + plain-English meaning + concrete action) is technically sound to build.

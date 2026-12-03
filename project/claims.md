@@ -9,8 +9,8 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | Claim (exactly as written in public copy) | Evidence | Kind |
 |---|---|---|
 | 51 deterministic rules | node scripts/smoke-ruleset.ts | cmd |
-| 135 verified flags across six real policies | evidence/ruleset-validation/report.md | file |
-| 2.2% false positives | evidence/ruleset-validation/report.md | file |
+| 132 verified flags across six real policies | evidence/ruleset-validation/report.md | file |
+| 2.3% false positives | evidence/ruleset-validation/report.md | file |
 | every arbitration/indemnification/unilateral-change/termination clause caught | evidence/ruleset-validation/report.md | file |
 | the ruleset was tested against six real policies: Apple, Discord, Google, Microsoft, Spotify, Steam | evidence/ruleset-validation/corpus | file |
 | pasting the full Discord ToS yields findings for rules ARB-1, ARB-4, CAW-1, IND-1, TRM-1 | node scripts/smoke-ruleset.ts | cmd |

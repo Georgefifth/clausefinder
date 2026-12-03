@@ -1,0 +1,86 @@
+{
+  "status": "compared",
+  "task": "Same task, same starting knowledge, one desktop viewport (1366x625). A first-time visitor wants to know what Discord's Terms of Service make them agree to - binding arbitration and the class-action waiver, the right to terminate the account, indemnification - and then check at least one finding against the actual sentence of the terms. Our product received the full real Discord ToS (evidence/ruleset-validation/corpus/discord.txt, 9,769 words, 61 KB) pasted into its paste box and was asked to find the red flags. ToS;DR received the same goal by searching its curated database for 'Discord'. Expected useful outcome: a plain-language statement of what you are agreeing to, plus a way to see the source sentence. Recorded difference in starting conditions: ToS;DR has no paste-your-own-text input at all (no textarea or upload on its service page), so it can only answer for services its volunteers already curated, while our product only answers for text the user supplies.",
+  "viewport": "1366x625",
+  "model": "vultr/mimo-v2.6-flash",
+  "products": {
+    "ours": {
+      "kind": "ours",
+      "access": "observed",
+      "trace": "ours-retest.md",
+      "captures": {
+        "image1": {
+          "state": "first",
+          "file": "ours-first-retest.png",
+          "sha256": "e18101e571e4ca74f40d86536b279e012b12219d3f7ad8d8ca3c3af1b11295a4"
+        },
+        "image2": {
+          "state": "outcome",
+          "file": "ours-outcome-retest.png",
+          "sha256": "deb372387dd99bb189ae952e49f96c747bcbc853eda6717e38e38c0c3ed8f025"
+        }
+      },
+      "ratings": {
+        "hierarchy": {
+          "score": 4,
+          "observation": "The primary task is unmistakable on both screens: the landing headline states the job in two lines ('Paste any terms of service. / See what you're agreeing to.') directly above the paste box and the single primary CTA, and the report leads with a severity summary bar (13 Serious, 6 Worth knowing, 3 Standard, reading time saved) followed by cards that pair a plain-English reading with the verbatim quote and a source-text panel on the right. Small issue visible in the outcome: the same card ('Broad licence to your content', rule LIC-1, SERIOUS) appears twice at the top of the list, and the source panel starts at the top of the document rather than at the quoted clause, so the eye has to work to connect finding to source.",
+          "evidence": "image2"
+        },
+        "craft": {
+          "score": 4,
+          "observation": "Typography, alignment and spacing are coherent: centered single-column landing with a consistent purple accent, clearly differentiated primary/secondary buttons, and a report layout with consistent severity color-coding (red/amber/grey left rules), aligned card headers with rule-code chips, and even card rhythm. Small issues: the duplicated LIC-1 card reads as a rendering defect, and the right-hand source panel uses loose, uneven vertical spacing (numbered headings each isolated with large gaps), which wastes the column and weakens the pairing with the finding.",
+          "evidence": "image2"
+        },
+        "feedback": {
+          "score": 5,
+          "observation": "Every state change is announced: after pasting, the input reports '9,769 words pasted — ready to scan' so the user knows the paste registered before committing to a scan; the report header confirms what was scanned (word count and reading time) and offers 'Scan different text' and 'Copy report'; each card carries 'See it in the text', giving a direct path from a finding to the source sentence. The trace confirms the verification loop closed: 22 quotes, 0 not found, first card's quote verbatim: true. No dead or silent controls were observed.",
+          "evidence": "browser trace"
+        },
+        "task friction": {
+          "score": 5,
+          "observation": "Three actions to the outcome (click box, paste, click 'Find the red flags') and a fourth to verify a finding against the actual sentence — no account, no upload, no navigation away, no recovery steps. All four findings the task asked about (arbitration/class-action waiver, termination, indemnification) come back as findings with their source text in the same viewport, so the 'check one finding against the actual sentence' half of the goal is completed inside the product.",
+          "evidence": "browser trace"
+        }
+      }
+    },
+    "tosdr": {
+      "kind": "competitor",
+      "access": "observed",
+      "trace": "tosdr.md",
+      "captures": {
+        "image3": {
+          "state": "first",
+          "file": "tosdr-first.png",
+          "sha256": "38d37ae80dac6951928188bf3bb45c238cae58016a11eccbe7a37777d159fb55"
+        },
+        "image4": {
+          "state": "outcome",
+          "file": "tosdr-outcome.png",
+          "sha256": "a13c21f733bd255776355f77eb1428b4cc4aa843d82460f1f6e3875c7c3224b3"
+        }
+      },
+      "ratings": {
+        "hierarchy": {
+          "score": 3,
+          "observation": "The service name and the verdict are legible — 'Discord' with a 'Grade E' badge sits at the top of the outcome page above a single 'Points' heading — but the primary question is not answerable from the first screen: a funding banner and whitespace occupy roughly the first 200px, only 66 words of body text sit above the 625px fold, and the arbitration point the task needs is buried at document y≈982px (screen 2 of 12) as a yellow 'bad' row rather than one of the 3 red blockers, with a contradictory green point ('You aren't forced into binding arbitration…') 3 screens later and no indication of which one applies.",
+          "evidence": "image4"
+        },
+        "craft": {
+          "score": 3,
+          "observation": "Type, card styling and navigation are consistent and readable — grade badges, red-tinted point rows, a clear top nav — but the first screen has visible defects: the logo/headline is clipped by the top of the 625px viewport, the press-logo row is cut mid-item ('Dating …'), several result rows render without logos (blocked requests), and the outcome page leaves a large empty gap between the donation banner and the Discord header, so the top third of the viewport carries no task content.",
+          "evidence": "image3"
+        },
+        "feedback": {
+          "score": 3,
+          "observation": "Basic state changes work: typing 'Discord' and submitting returns a results page in ~3.5s with grade badges and a match percentage, and the donation banner has a visible close ×. However, each point row exposes three unlabeled icon controls (chevron, clock, pencil) whose effect is not discoverable, nothing on the page signals where a point's source sentence is (0 blockquotes; the arbitration point's only link is an internal edit.tosdr.org editor link), and the conflicting arbitration points are shown with no reconciliation cue — so the user is never told what happened on click or where to verify. Console errors (ReferenceError: initial is not defined) and blocked logo loads are also visible symptoms of unstable state.",
+          "evidence": "browser trace"
+        },
+        "task friction": {
+          "score": 2,
+          "observation": "Reaching one requested clause takes 5 actions (click search, type, submit, open result, scroll) plus dismissing the funding banner, and the clause sits ~1 screen down past privacy points in an undivided 86-point list. The second half of the task — checking a finding against the actual sentence — cannot be done at all on the site: no point is tied to a source quote, Discord's terms appear only as 5 whole-document links at screen 11 of 12, so the user must leave, open the 9,769-word document themselves and search it. For any text the user actually holds (the product's starting condition) the task is impossible outright, since ToS;DR has no paste/upload input.",
+          "evidence": "browser trace"
+        }
+      }
+    }
+  }
+}

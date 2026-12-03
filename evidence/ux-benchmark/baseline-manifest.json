@@ -1,0 +1,21 @@
+{
+  "builder_model": "vultr/glm-5.3",
+  "task": "Same task, same starting knowledge, one desktop viewport (1366x625). A first-time visitor wants to know what Discord's Terms of Service make them agree to - binding arbitration and the class-action waiver, the right to terminate the account, indemnification - and then check at least one finding against the actual sentence of the terms. Our product received the full real Discord ToS (evidence/ruleset-validation/corpus/discord.txt, 9,769 words, 61 KB) pasted into its paste box and was asked to find the red flags. ToS;DR received the same goal by searching its curated database for 'Discord'. Expected useful outcome: a plain-language statement of what you are agreeing to, plus a way to see the source sentence. Recorded difference in starting conditions: ToS;DR has no paste-your-own-text input at all (no textarea or upload on its service page), so it can only answer for services its volunteers already curated, while our product only answers for text the user supplies.",
+  "viewport": "1366x625",
+  "products": [
+    {
+      "id": "ours",
+      "kind": "ours",
+      "access": "observed",
+      "trace": "ours.md",
+      "screens": { "first": "ours-first.png", "outcome": "ours-outcome.png" }
+    },
+    {
+      "id": "tosdr",
+      "kind": "competitor",
+      "access": "observed",
+      "trace": "tosdr.md",
+      "screens": { "first": "tosdr-first.png", "outcome": "tosdr-outcome.png" }
+    }
+  ]
+}

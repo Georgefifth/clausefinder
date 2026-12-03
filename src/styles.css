@@ -57,7 +57,7 @@ button {
   justify-content: center;
   align-items: center;
   gap: var(--sp-3);
-  padding: var(--sp-6);
+  padding: var(--sp-3) var(--sp-6);
   color: var(--text-muted);
   font-size: var(--text-small);
 }
@@ -89,7 +89,7 @@ button {
 
 .hero {
   text-align: center;
-  padding-top: var(--sp-8);
+  padding-top: var(--sp-6);
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -108,7 +108,7 @@ button {
   font-size: var(--text-body);
   font-weight: 700;
   letter-spacing: 0.2px;
-  margin: 0 0 var(--sp-8);
+  margin: 0 0 var(--sp-6);
 }
 
 .wordmark svg {
@@ -130,7 +130,7 @@ button {
 
 .support {
   color: var(--text-muted);
-  margin: 0 0 var(--sp-8);
+  margin: 0 0 var(--sp-4);
   max-width: 52ch;
   margin-inline: auto;
 }
@@ -141,7 +141,7 @@ button {
 
 textarea {
   width: 100%;
-  height: 220px;
+  height: 170px;
   resize: none;
   padding: var(--sp-4);
   border: 1px solid var(--border-subtle);
@@ -174,6 +174,19 @@ textarea[aria-invalid="true"] {
   margin: var(--sp-3) 0 0;
   color: var(--serious);
   font-size: var(--text-small);
+  font-weight: 500;
+}
+
+.input-count,
+.input-ready {
+  margin: var(--sp-3) 0 0;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.input-ready {
+  color: var(--text-primary);
   font-weight: 500;
 }
 
@@ -244,7 +257,7 @@ textarea[aria-invalid="true"] {
   justify-content: center;
   align-items: center;
   gap: var(--sp-2);
-  margin: var(--sp-6) auto 0;
+  margin: var(--sp-4) auto 0;
   color: var(--text-muted);
   font-size: var(--text-small);
   max-width: 60ch;

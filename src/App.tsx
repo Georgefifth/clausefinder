@@ -26,6 +26,8 @@ export function App() {
   const sourceRef = useRef<HTMLDivElement | null>(null);
 
   const isExample = result !== null && text === exampleText;
+  const textWords = text.trim() ? text.trim().split(/\s+/).length : 0;
+  const readyToScan = text.trim().length >= MIN_CHARS;
 
   function runScan(input: string) {
     if (input.trim().length < MIN_CHARS) {
@@ -163,10 +165,17 @@ export function App() {
             }}
           />
         </div>
-        {showShortError && (
+        {showShortError ? (
           <p className="input-error" id="input-error">
             Paste the terms of service you want to check — at least a few sentences.
           </p>
+        ) : (
+          textWords > 0 && (
+            <p className={readyToScan ? "input-ready" : "input-count"}>
+              {textWords.toLocaleString("en-US")} word{textWords === 1 ? "" : "s"} pasted
+              {readyToScan ? " — ready to scan" : " — keep going, a few sentences is enough"}
+            </p>
+          )
         )}
         <div className="actions">
           <button type="button" className="btn btn-primary" onClick={() => runScan(text)}>

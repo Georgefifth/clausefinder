@@ -1,0 +1,64 @@
+{
+  "accessed": "2026-12-03T15:45:32.566Z",
+  "viewport": "1366x625",
+  "scale": 1,
+  "url": "https://tosdr.org/en/service/536",
+  "docHeight": 7331,
+  "screensAt625": 12,
+  "totalPointRows": 86,
+  "byClass": {
+    "point-blocker": {
+      "count": 3,
+      "background": "rgb(248, 215, 218)"
+    },
+    "point-bad": {
+      "count": 26,
+      "background": "rgb(255, 243, 205)"
+    },
+    "point-good": {
+      "count": 22,
+      "background": "rgb(209, 231, 221)"
+    },
+    "point-neutral": {
+      "count": 35,
+      "background": "rgb(226, 227, 229)"
+    }
+  },
+  "arbitrationRows": [
+    {
+      "cls": "point-bad",
+      "text": "You are forced into binding arbitration in case of disputes if living in Canada or the U.S.",
+      "y": 1115
+    },
+    {
+      "cls": "point-good",
+      "text": "You aren’t forced into binding arbitration in case of disputes",
+      "y": 3059
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Discord",
+      "y": 323
+    },
+    {
+      "tag": "H2",
+      "text": "Points",
+      "y": 429
+    },
+    {
+      "tag": "H2",
+      "text": "Documents",
+      "y": 6659
+    }
+  ],
+  "blockquotes": 0,
+  "linksIntoDiscordTerms": [
+    "https://discord.com/terms/paid-services-terms",
+    "https://discord.com/guidelines",
+    "https://discord.com/privacy",
+    "https://discord.com/terms",
+    "https://discord.com/terms/cookie-policy"
+  ]
+}

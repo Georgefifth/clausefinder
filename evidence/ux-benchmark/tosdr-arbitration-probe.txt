@@ -1,0 +1,12 @@
+accessed 2026-12-03T15:44:40.807Z at https://tosdr.org/en/service/536 — viewport 1366x625, scale 1, donation banner dismissed before capture
+the red point "You are forced into binding arbitration in case of disputes if living in Canada or the U.S." is at document y=982px, i.e. screen 2 of 12 at a 625px viewport
+
+point rows visible in tosdr-arbitration.png after that scroll:
+point-bad: Your account can be deleted without prior notice and without a reason
+point-bad: You are forced into binding arbitration in case of disputes if living in Canada or the U.S.
+point-bad: Instead of asking directly, this Service will assume your consent merely from your usage.
+point-bad: Extra data may be collected about you through promotions
+point-bad: Your personal data may be sold or otherwise transferred as part of a bankruptcy proceeding or other type of fi
+point-bad: You are being tracked via social media cookies/pixels
+
+each point row carries three unlabeled icon controls (chevron / clock / pencil); the only link inside the arbitration row is an edit.tosdr.org editor link — no quote of, or link into, Discord's own terms sentence (see tosdr-point-citation-probe.json)
