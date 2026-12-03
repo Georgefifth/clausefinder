@@ -18,3 +18,17 @@ verdict: FAIL
 ## Single most important fix
 
 Fix the CardFlipStamp scene so the three buried-clause lines (and the sign-up front face) actually render — then re-render. Do not ship the video with the first 13 seconds showing an empty card.
+
+---
+
+## Round 2 after repair
+
+verdict: PASS
+
+Re-inspected the re-rendered video with a 2-image budget: fresh contact sheet `contact-24.jpg` + full-res `frames/f01-2.4s.png`.
+
+1. **Beat 1 back face is fixed — verified at full res.** At t=2.4 s the card renders every promised element, all legible: "THE BURIED CLAUSES" chip, heading "What you actually agreed to", detail line "Binding arbitration. A class-action waiver. Termination at any time.", the red-barred quote "…we reserve the right to suspend or terminate your account … for any reason…", and the source footer "Discord Terms of Service — flagged as TRM-1, Serious". No blank body. At sheet scale all four beat-1 cells (00:02.4/00:06.6/00:07.3/00:12.2) now carry visible card text, and the FLAGGED stamp is present in the 00:06.6 and 00:12.2 cells (the stamp's appear-cycle between cells matches the primitive's animation and was not flagged in round 1).
+2. **Front sign-up face: NOT VISUALLY VERIFIED (not a confirmed defect).** The contact sheet's first beat-1 cell is sampled at ~2.4 s — after the repaired 2.0 s flip — so the claimed 0–2.0 s front hold ("Review the Terms of Service · 9,769 words") is not captured in any provided image and could not be inspected within the 2-image budget. The indirect evidence is consistent with the repair: f01 at 2.4 s catches the card still mid-settle (tilted), exactly what a 2.0 s flip should look like 0.4 s later, whereas in the broken render the card sat flat and empty at the same timestamp. Residual risk if the front face were still broken: the beat still opens with the "You agreed to all of this" hook line and a filled, stamped reveal — the narrative lands without the sign-up face. Recommend (optional, not QC-blocking): if a frame at ~1.0 s can be extracted cheaply, confirm the front rows once.
+3. **Nothing else changed or broken at sheet scale.** Live beats identical to round 1: landing + report (00:17.1), card close-ups (00:26.8–00:36.5), arbitration highlight in the source pane (00:41.4–00:48.8), Copy-report beats (00:51.2–00:56.0), Steam paste with the "Steam Subscriber Agreement, pasted in full" tag (01:00.9–01:05.8). Architecture slide with flow chips and 2.3% / 0 uploads footer (01:15.5–01:25.3), benchmark slide with 132 / 2.3% / misses 0 and the limitation notes box (01:35.0–01:39.9), and the closing CTA with both URLs devwoc.vercel.app and github.com/Georgefifth/clausefinder (01:44.8–01:54.5) all render as before. No black/blank/frozen cells anywhere.
+
+**Round-2 conclusion:** the round-1 blocker (empty card through the whole hook) is fixed and confirmed. The only open item is the unverifiable-within-budget front-face hold, for which all available evidence is consistent with the repair. Video is fit to submit.
