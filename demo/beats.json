@@ -1,0 +1,61 @@
+[
+  {
+    "id": "hook",
+    "kind": "slide",
+    "minSeconds": 10,
+    "vo": "Every app asks the same thing: agree to the terms. Nobody reads the wall of legal text — so clauses like binding arbitration get accepted blind."
+  },
+  {
+    "id": "landing",
+    "kind": "live",
+    "segment": "landing",
+    "minSeconds": 9,
+    "vo": "ClauseFinder shows you what you're agreeing to. Click Try a real example — this is Discord's real terms of service. The red flags come back instantly, ranked by severity."
+  },
+  {
+    "id": "cards",
+    "kind": "live",
+    "segment": "cards",
+    "minSeconds": 10,
+    "vo": "Every flag shows the exact sentence from your own text. The rule that matched it, with its ID. What it means in plain English. And one concrete thing you can do."
+  },
+  {
+    "id": "jump",
+    "kind": "live",
+    "segment": "jump",
+    "minSeconds": 9,
+    "vo": "Click a finding, and the sentence lights up in your own document. You don't trust a score — you verify the words yourself. Nothing you paste ever leaves your browser tab."
+  },
+  {
+    "id": "copy",
+    "kind": "live",
+    "segment": "copy",
+    "minSeconds": 6,
+    "vo": "Copy the report, and you get a plain-text summary of every flag — ready to send to anyone."
+  },
+  {
+    "id": "own-text",
+    "kind": "live",
+    "segment": "own-text",
+    "minSeconds": 11,
+    "vo": "Try your own text. Scan different text, and paste Steam's subscriber agreement — 7,726 words. The scanner catches the unilateral amendment and the termination-without-notice clause, each with its exact sentence."
+  },
+  {
+    "id": "arch",
+    "kind": "slide",
+    "minSeconds": 11,
+    "vo": "How it works: your text goes through 51 deterministic rules — patterns with negation guards — right in the browser. No AI calls, no backend. Each finding carries its verbatim quote."
+  },
+  {
+    "id": "proof",
+    "kind": "slide",
+    "minSeconds": 13,
+    "vo": "Before any interface existed, the ruleset was tested against six real policies. 132 flags. 2.3 percent false positives. And every arbitration, indemnification, unilateral-change and termination clause caught."
+  },
+  {
+    "id": "close",
+    "kind": "slide",
+    "minSeconds": 10,
+    "vo": "Reading this by hand takes about 49 minutes. ClauseFinder takes seconds. It's live now — paste the next terms of service you're about to accept. Every rule is readable on GitHub."
+  }
+]

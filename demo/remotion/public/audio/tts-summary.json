@@ -1,0 +1,23 @@
+{
+  "providersConfigured": [
+    "vultr",
+    "alibaba",
+    "edge-tts"
+  ],
+  "providerUsage": {
+    "vultr": 9
+  },
+  "cacheHits": 8,
+  "trippedProviders": [],
+  "copiedSfx": [
+    "sfx-alert.wav",
+    "sfx-chime.wav",
+    "sfx-click.wav",
+    "sfx-stamp.wav",
+    "sfx-whoosh.wav"
+  ],
+  "totalAudioSec": 110.136,
+  "totalWords": 254,
+  "estimatedWpm": 138.4,
+  "errorsFile": null
+}

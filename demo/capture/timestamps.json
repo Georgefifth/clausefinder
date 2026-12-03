@@ -1,0 +1,174 @@
+[
+  {
+    "idx": 0,
+    "name": "landing",
+    "session": "demo",
+    "focus": [
+      {
+        "t": 2.11,
+        "x": 1071,
+        "y": 676,
+        "rect": {
+          "xPct": 49.82,
+          "yPct": 59.63,
+          "wPct": 11.88,
+          "hPct": 5.93
+        }
+      }
+    ],
+    "spotlights": [],
+    "file": "/home/yap/Hack/devwoc/demo/capture/raw/session-demo.webm",
+    "range": [
+      0,
+      11.71
+    ],
+    "fastForwards": []
+  },
+  {
+    "idx": 1,
+    "name": "cards",
+    "session": "demo",
+    "focus": [
+      {
+        "t": 0.42,
+        "x": 681,
+        "y": 1287,
+        "rect": {
+          "xPct": 20.63,
+          "yPct": 98.03,
+          "wPct": 29.65,
+          "hPct": 1.97
+        }
+      },
+      {
+        "t": 5.31,
+        "x": 681,
+        "y": 1814
+      },
+      {
+        "t": 10.21,
+        "x": 681,
+        "y": 1539
+      }
+    ],
+    "spotlights": [],
+    "file": "/home/yap/Hack/devwoc/demo/capture/raw/session-demo.webm",
+    "range": [
+      11.71,
+      25.92
+    ],
+    "fastForwards": []
+  },
+  {
+    "idx": 2,
+    "name": "jump",
+    "session": "demo",
+    "focus": [
+      {
+        "t": 0.43,
+        "x": 682,
+        "y": 364,
+        "rect": {
+          "xPct": 21.67,
+          "yPct": 31.81,
+          "wPct": 27.73,
+          "hPct": 3.7
+        }
+      }
+    ],
+    "spotlights": [],
+    "file": "/home/yap/Hack/devwoc/demo/capture/raw/session-demo.webm",
+    "range": [
+      25.92,
+      37.34
+    ],
+    "fastForwards": []
+  },
+  {
+    "idx": 3,
+    "name": "copy",
+    "session": "demo",
+    "focus": [
+      {
+        "t": 0.39,
+        "x": 1437,
+        "y": -112
+      },
+      {
+        "t": 1.59,
+        "x": 1437,
+        "y": 99,
+        "rect": {
+          "xPct": 70.16,
+          "yPct": 6.39,
+          "wPct": 9.38,
+          "hPct": 5.56
+        }
+      }
+    ],
+    "spotlights": [],
+    "file": "/home/yap/Hack/devwoc/demo/capture/raw/session-demo.webm",
+    "range": [
+      37.35,
+      46.94
+    ],
+    "fastForwards": []
+  },
+  {
+    "idx": 4,
+    "name": "own-text",
+    "session": "demo",
+    "focus": [
+      {
+        "t": 0.42,
+        "x": 1241,
+        "y": 99,
+        "rect": {
+          "xPct": 58.7,
+          "yPct": 6.39,
+          "wPct": 11.88,
+          "hPct": 5.56
+        }
+      },
+      {
+        "t": 0.94,
+        "x": 960,
+        "y": 520,
+        "rect": {
+          "xPct": 32.08,
+          "yPct": 39.49,
+          "wPct": 35.83,
+          "hPct": 17.22
+        }
+      },
+      {
+        "t": 2.08,
+        "x": 848,
+        "y": 693,
+        "rect": {
+          "xPct": 38.31,
+          "yPct": 61.16,
+          "wPct": 11.72,
+          "hPct": 5.93
+        }
+      },
+      {
+        "t": 6.49,
+        "x": 681,
+        "y": 1389
+      },
+      {
+        "t": 9.9,
+        "x": 681,
+        "y": 2191
+      }
+    ],
+    "spotlights": [],
+    "file": "/home/yap/Hack/devwoc/demo/capture/raw/session-demo.webm",
+    "range": [
+      46.94,
+      60.84
+    ],
+    "fastForwards": []
+  }
+]

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,357
+ClauseFinder shows you what you're agreeing to.
+
+2
+00:00:03,357 --> 00:00:08,143
+Click Try a real example — this is Discord's real terms of service.
+
+3
+00:00:08,143 --> 00:00:12,000
+The red flags come back instantly, ranked by severity.

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,558
+Every app asks the same thing:
+
+2
+00:00:02,558 --> 00:00:04,178
+agree to the terms.
+
+3
+00:00:04,178 --> 00:00:09,380
+Nobody reads the wall of legal text — so clauses like binding
+
+4
+00:00:09,380 --> 00:00:12,024
+arbitration get accepted blind.

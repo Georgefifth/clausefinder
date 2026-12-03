@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:05,312
+Before any interface existed, the ruleset was tested against six
+
+2
+00:00:05,312 --> 00:00:06,474
+real policies.
+
+3
+00:00:06,474 --> 00:00:07,304
+132 flags.
+
+4
+00:00:07,304 --> 00:00:09,628
+2.3 percent false positives.
+
+5
+00:00:09,628 --> 00:00:14,691
+And every arbitration, indemnification, unilateral-change and
+
+6
+00:00:14,691 --> 00:00:16,848
+termination clause caught.

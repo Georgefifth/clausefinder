@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:03,743
+Every flag shows the exact sentence from your own text.
+
+2
+00:00:03,743 --> 00:00:06,329
+The rule that matched it, with its ID.
+
+3
+00:00:06,329 --> 00:00:08,439
+What it means in plain English.
+
+4
+00:00:08,439 --> 00:00:10,752
+And one concrete thing you can do.

@@ -1,0 +1,459 @@
+{
+  "fps": 30,
+  "frames": 3509,
+  "durationSec": 116.967,
+  "overlapFrames": 8,
+  "preset": "product-first",
+  "bgm": "editorial",
+  "mixAudioFile": "audio/mix.m4a",
+  "bgmDuckedFile": "audio/bgm-ducked-only.m4a",
+  "firstLiveSec": 12.93,
+  "liveRatio": 0.512,
+  "totalWords": 254,
+  "estimatedWpm": 138.4,
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "slide",
+      "minSeconds": 10,
+      "vo": "Every app asks the same thing: agree to the terms. Nobody reads the wall of legal text — so clauses like binding arbitration get accepted blind.",
+      "audioDuration": 12.024,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 0,
+      "frames": 396,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.729,
+      "audioStepSec": 12.9333,
+      "durationSec": 13.2,
+      "audioDur": 12.024
+    },
+    {
+      "id": "landing",
+      "kind": "live",
+      "segment": "landing",
+      "minSeconds": 9,
+      "vo": "ClauseFinder shows you what you're agreeing to. Click Try a real example — this is Discord's real terms of service. The red flags come back instantly, ranked by severity.",
+      "audioDuration": 12,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 388,
+      "frames": 390,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.553,
+      "audioStepSec": 12.7333,
+      "durationSec": 13,
+      "audioDur": 12,
+      "focusFrames": [
+        {
+          "frame": 70,
+          "x": 1071,
+          "y": 676,
+          "rect": {
+            "xPct": 49.82,
+            "yPct": 59.63,
+            "wPct": 11.88,
+            "hPct": 5.93
+          }
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "kind": "live",
+      "segment": "cards",
+      "minSeconds": 10,
+      "vo": "Every flag shows the exact sentence from your own text. The rule that matched it, with its ID. What it means in plain English. And one concrete thing you can do.",
+      "audioDuration": 10.752,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 770,
+      "frames": 353,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.568,
+      "audioStepSec": 11.5,
+      "durationSec": 11.767,
+      "audioDur": 10.752,
+      "focusFrames": [
+        {
+          "frame": 10,
+          "x": 681,
+          "y": 1287,
+          "rect": {
+            "xPct": 20.63,
+            "yPct": 98.03,
+            "wPct": 29.65,
+            "hPct": 1.97
+          }
+        },
+        {
+          "frame": 132,
+          "x": 681,
+          "y": 1814
+        },
+        {
+          "frame": 254,
+          "x": 681,
+          "y": 1539
+        }
+      ]
+    },
+    {
+      "id": "jump",
+      "kind": "live",
+      "segment": "jump",
+      "minSeconds": 9,
+      "vo": "Click a finding, and the sentence lights up in your own document. You don't trust a score — you verify the words yourself. Nothing you paste ever leaves your browser tab.",
+      "audioDuration": 11.04,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 1115,
+      "frames": 362,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.58,
+      "audioStepSec": 11.8,
+      "durationSec": 12.067,
+      "audioDur": 11.04,
+      "focusFrames": [
+        {
+          "frame": 14,
+          "x": 682,
+          "y": 364,
+          "rect": {
+            "xPct": 21.67,
+            "yPct": 31.81,
+            "wPct": 27.73,
+            "hPct": 3.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "copy",
+      "kind": "live",
+      "segment": "copy",
+      "minSeconds": 6,
+      "vo": "Copy the report, and you get a plain-text summary of every flag — ready to send to anyone.",
+      "audioDuration": 6.864,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 1469,
+      "frames": 236,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.556,
+      "audioStepSec": 7.6,
+      "durationSec": 7.867,
+      "audioDur": 6.864,
+      "focusFrames": [
+        {
+          "frame": 10,
+          "x": 1437,
+          "y": -112
+        },
+        {
+          "frame": 39,
+          "x": 1437,
+          "y": 99,
+          "rect": {
+            "xPct": 70.16,
+            "yPct": 6.39,
+            "wPct": 9.38,
+            "hPct": 5.56
+          }
+        }
+      ]
+    },
+    {
+      "id": "own-text",
+      "kind": "live",
+      "segment": "own-text",
+      "minSeconds": 11,
+      "vo": "Try your own text. Scan different text, and paste Steam's subscriber agreement — 7,726 words. The scanner catches the unilateral amendment and the termination-without-notice clause, each with its exact sentence.",
+      "audioDuration": 15.408,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 1697,
+      "frames": 497,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.712,
+      "audioStepSec": 16.3,
+      "durationSec": 16.567,
+      "audioDur": 15.408,
+      "focusFrames": [
+        {
+          "frame": 15,
+          "x": 1241,
+          "y": 99,
+          "rect": {
+            "xPct": 58.7,
+            "yPct": 6.39,
+            "wPct": 11.88,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 34,
+          "x": 960,
+          "y": 520,
+          "rect": {
+            "xPct": 32.08,
+            "yPct": 39.49,
+            "wPct": 35.83,
+            "hPct": 17.22
+          }
+        },
+        {
+          "frame": 74,
+          "x": 848,
+          "y": 693,
+          "rect": {
+            "xPct": 38.31,
+            "yPct": 61.16,
+            "wPct": 11.72,
+            "hPct": 5.93
+          }
+        },
+        {
+          "frame": 232,
+          "x": 681,
+          "y": 1389
+        },
+        {
+          "frame": 354,
+          "x": 681,
+          "y": 2191
+        }
+      ]
+    },
+    {
+      "id": "arch",
+      "kind": "slide",
+      "minSeconds": 11,
+      "vo": "How it works: your text goes through 51 deterministic rules — patterns with negation guards — right in the browser. No AI calls, no backend. Each finding carries its verbatim quote.",
+      "audioDuration": 13.08,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 2186,
+      "frames": 423,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.573,
+      "audioStepSec": 13.8333,
+      "durationSec": 14.1,
+      "audioDur": 13.08
+    },
+    {
+      "id": "proof",
+      "kind": "slide",
+      "minSeconds": 13,
+      "vo": "Before any interface existed, the ruleset was tested against six real policies. 132 flags. 2.3 percent false positives. And every arbitration, indemnification, unilateral-change and termination clause caught.",
+      "audioDuration": 16.848,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 2601,
+      "frames": 536,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.572,
+      "audioStepSec": 17.6,
+      "durationSec": 17.867,
+      "audioDur": 16.848
+    },
+    {
+      "id": "close",
+      "kind": "slide",
+      "minSeconds": 10,
+      "vo": "Reading this by hand takes about 49 minutes. ClauseFinder takes seconds. It's live now — paste the next terms of service you're about to accept. Every rule is readable on GitHub.",
+      "audioDuration": 12.12,
+      "voice": "qwen3-tts-12hz-1.7b:ryan",
+      "ttsProvider": "vultr",
+      "from": 3129,
+      "frames": 380,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.367,
+      "audioStepSec": 12.6667,
+      "durationSec": 12.667,
+      "audioDur": 12.12
+    }
+  ],
+  "captions": [
+    {
+      "startMs": 180,
+      "endMs": 2738,
+      "text": "Every app asks the same thing:"
+    },
+    {
+      "startMs": 2738,
+      "endMs": 4358,
+      "text": "agree to the terms."
+    },
+    {
+      "startMs": 4358,
+      "endMs": 9560,
+      "text": "Nobody reads the wall of legal text — so clauses like binding"
+    },
+    {
+      "startMs": 9560,
+      "endMs": 12204,
+      "text": "arbitration get accepted blind."
+    },
+    {
+      "startMs": 13113,
+      "endMs": 16470,
+      "text": "ClauseFinder shows you what you're agreeing to."
+    },
+    {
+      "startMs": 16470,
+      "endMs": 21256,
+      "text": "Click Try a real example — this is Discord's real terms of service."
+    },
+    {
+      "startMs": 21256,
+      "endMs": 25113,
+      "text": "The red flags come back instantly, ranked by severity."
+    },
+    {
+      "startMs": 25847,
+      "endMs": 29590,
+      "text": "Every flag shows the exact sentence from your own text."
+    },
+    {
+      "startMs": 29590,
+      "endMs": 32176,
+      "text": "The rule that matched it, with its ID."
+    },
+    {
+      "startMs": 32176,
+      "endMs": 34286,
+      "text": "What it means in plain English."
+    },
+    {
+      "startMs": 34286,
+      "endMs": 36599,
+      "text": "And one concrete thing you can do."
+    },
+    {
+      "startMs": 37347,
+      "endMs": 41618,
+      "text": "Click a finding, and the sentence lights up in your own document."
+    },
+    {
+      "startMs": 41618,
+      "endMs": 45298,
+      "text": "You don't trust a score — you verify the words yourself."
+    },
+    {
+      "startMs": 45298,
+      "endMs": 48387,
+      "text": "Nothing you paste ever leaves your browser tab."
+    },
+    {
+      "startMs": 49147,
+      "endMs": 54160,
+      "text": "Copy the report, and you get a plain-text summary of every flag —"
+    },
+    {
+      "startMs": 54160,
+      "endMs": 56011,
+      "text": "ready to send to anyone."
+    },
+    {
+      "startMs": 56747,
+      "endMs": 58087,
+      "text": "Try your own text."
+    },
+    {
+      "startMs": 58087,
+      "endMs": 63074,
+      "text": "Scan different text, and paste Steam's subscriber agreement — 7,726"
+    },
+    {
+      "startMs": 63074,
+      "endMs": 63521,
+      "text": "words."
+    },
+    {
+      "startMs": 63521,
+      "endMs": 67392,
+      "text": "The scanner catches the unilateral amendment and the"
+    },
+    {
+      "startMs": 67392,
+      "endMs": 72155,
+      "text": "termination-without-notice clause, each with its exact sentence."
+    },
+    {
+      "startMs": 73047,
+      "endMs": 74008,
+      "text": "How it works:"
+    },
+    {
+      "startMs": 74008,
+      "endMs": 78516,
+      "text": "your text goes through 51 deterministic rules — patterns with"
+    },
+    {
+      "startMs": 78516,
+      "endMs": 81398,
+      "text": "negation guards — right in the browser."
+    },
+    {
+      "startMs": 81398,
+      "endMs": 83172,
+      "text": "No AI calls, no backend."
+    },
+    {
+      "startMs": 83172,
+      "endMs": 86127,
+      "text": "Each finding carries its verbatim quote."
+    },
+    {
+      "startMs": 86880,
+      "endMs": 92192,
+      "text": "Before any interface existed, the ruleset was tested against six"
+    },
+    {
+      "startMs": 92192,
+      "endMs": 93354,
+      "text": "real policies."
+    },
+    {
+      "startMs": 93354,
+      "endMs": 94184,
+      "text": "132 flags."
+    },
+    {
+      "startMs": 94184,
+      "endMs": 96508,
+      "text": "2.3 percent false positives."
+    },
+    {
+      "startMs": 96508,
+      "endMs": 101571,
+      "text": "And every arbitration, indemnification, unilateral-change and"
+    },
+    {
+      "startMs": 101571,
+      "endMs": 103728,
+      "text": "termination clause caught."
+    },
+    {
+      "startMs": 104480,
+      "endMs": 107527,
+      "text": "Reading this by hand takes about 49 minutes."
+    },
+    {
+      "startMs": 107527,
+      "endMs": 109397,
+      "text": "ClauseFinder takes seconds."
+    },
+    {
+      "startMs": 109397,
+      "endMs": 114314,
+      "text": "It's live now — paste the next terms of service you're about to accept."
+    },
+    {
+      "startMs": 114314,
+      "endMs": 116600,
+      "text": "Every rule is readable on GitHub."
+    }
+  ]
+}

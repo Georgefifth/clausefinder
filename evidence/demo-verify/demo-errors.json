@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp": "2026-12-03T16:57:21.765Z",
+    "attempt": 1,
+    "maxAttempts": 2,
+    "ok": false,
+    "exhaustedRetries": false,
+    "video": "/home/yap/Hack/devwoc/submission/assets/demo.mp4",
+    "failedChecks": [
+      {
+        "name": "srt_sidecar",
+        "status": "FAIL",
+        "observed": "0 cues",
+        "threshold": ">= 1 subtitle cue"
+      }
+    ],
+    "warnChecks": []
+  }
+]

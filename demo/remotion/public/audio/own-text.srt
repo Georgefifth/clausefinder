@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:01,340
+Try your own text.
+
+2
+00:00:01,340 --> 00:00:06,327
+Scan different text, and paste Steam's subscriber agreement — 7,726
+
+3
+00:00:06,327 --> 00:00:06,774
+words.
+
+4
+00:00:06,774 --> 00:00:10,645
+The scanner catches the unilateral amendment and the
+
+5
+00:00:10,645 --> 00:00:15,408
+termination-without-notice clause, each with its exact sentence.

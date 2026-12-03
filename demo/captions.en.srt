@@ -1,0 +1,143 @@
+1
+00:00:00,180 --> 00:00:02,738
+Every app asks the same thing:
+
+2
+00:00:02,738 --> 00:00:04,358
+agree to the terms.
+
+3
+00:00:04,358 --> 00:00:09,560
+Nobody reads the wall of legal text — so clauses like binding
+
+4
+00:00:09,560 --> 00:00:12,204
+arbitration get accepted blind.
+
+5
+00:00:13,113 --> 00:00:16,470
+ClauseFinder shows you what you're agreeing to.
+
+6
+00:00:16,470 --> 00:00:21,256
+Click Try a real example — this is Discord's real terms of service.
+
+7
+00:00:21,256 --> 00:00:25,113
+The red flags come back instantly, ranked by severity.
+
+8
+00:00:25,847 --> 00:00:29,590
+Every flag shows the exact sentence from your own text.
+
+9
+00:00:29,590 --> 00:00:32,176
+The rule that matched it, with its ID.
+
+10
+00:00:32,176 --> 00:00:34,286
+What it means in plain English.
+
+11
+00:00:34,286 --> 00:00:36,599
+And one concrete thing you can do.
+
+12
+00:00:37,347 --> 00:00:41,618
+Click a finding, and the sentence lights up in your own document.
+
+13
+00:00:41,618 --> 00:00:45,298
+You don't trust a score — you verify the words yourself.
+
+14
+00:00:45,298 --> 00:00:48,387
+Nothing you paste ever leaves your browser tab.
+
+15
+00:00:49,147 --> 00:00:54,160
+Copy the report, and you get a plain-text summary of every flag —
+
+16
+00:00:54,160 --> 00:00:56,011
+ready to send to anyone.
+
+17
+00:00:56,747 --> 00:00:58,087
+Try your own text.
+
+18
+00:00:58,087 --> 00:01:03,074
+Scan different text, and paste Steam's subscriber agreement — 7,726
+
+19
+00:01:03,074 --> 00:01:03,521
+words.
+
+20
+00:01:03,521 --> 00:01:07,392
+The scanner catches the unilateral amendment and the
+
+21
+00:01:07,392 --> 00:01:12,155
+termination-without-notice clause, each with its exact sentence.
+
+22
+00:01:13,047 --> 00:01:14,008
+How it works:
+
+23
+00:01:14,008 --> 00:01:18,516
+your text goes through 51 deterministic rules — patterns with
+
+24
+00:01:18,516 --> 00:01:21,398
+negation guards — right in the browser.
+
+25
+00:01:21,398 --> 00:01:23,172
+No AI calls, no backend.
+
+26
+00:01:23,172 --> 00:01:26,127
+Each finding carries its verbatim quote.
+
+27
+00:01:26,880 --> 00:01:32,192
+Before any interface existed, the ruleset was tested against six
+
+28
+00:01:32,192 --> 00:01:33,354
+real policies.
+
+29
+00:01:33,354 --> 00:01:34,184
+132 flags.
+
+30
+00:01:34,184 --> 00:01:36,508
+2.3 percent false positives.
+
+31
+00:01:36,508 --> 00:01:41,571
+And every arbitration, indemnification, unilateral-change and
+
+32
+00:01:41,571 --> 00:01:43,728
+termination clause caught.
+
+33
+00:01:44,480 --> 00:01:47,527
+Reading this by hand takes about 49 minutes.
+
+34
+00:01:47,527 --> 00:01:49,397
+ClauseFinder takes seconds.
+
+35
+00:01:49,397 --> 00:01:54,314
+It's live now — paste the next terms of service you're about to accept.
+
+36
+00:01:54,314 --> 00:01:56,600
+Every rule is readable on GitHub.

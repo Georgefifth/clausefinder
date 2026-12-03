@@ -1,0 +1,88 @@
+[
+  {
+    "id": "hook",
+    "kind": "slide",
+    "minSeconds": 10,
+    "vo": "Every app asks the same thing: agree to the terms. Nobody reads the wall of legal text \u2014 so clauses like binding arbitration get accepted blind.",
+    "audioDuration": 12.024,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "landing",
+    "kind": "live",
+    "segment": "landing",
+    "minSeconds": 9,
+    "vo": "ClauseFinder shows you what you're agreeing to. Click Try a real example \u2014 this is Discord's real terms of service. The red flags come back instantly, ranked by severity.",
+    "audioDuration": 12.0,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "cards",
+    "kind": "live",
+    "segment": "cards",
+    "minSeconds": 10,
+    "vo": "Every flag shows the exact sentence from your own text. The rule that matched it, with its ID. What it means in plain English. And one concrete thing you can do.",
+    "audioDuration": 10.752,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "jump",
+    "kind": "live",
+    "segment": "jump",
+    "minSeconds": 9,
+    "vo": "Click a finding, and the sentence lights up in your own document. You don't trust a score \u2014 you verify the words yourself. Nothing you paste ever leaves your browser tab.",
+    "audioDuration": 11.04,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "copy",
+    "kind": "live",
+    "segment": "copy",
+    "minSeconds": 6,
+    "vo": "Copy the report, and you get a plain-text summary of every flag \u2014 ready to send to anyone.",
+    "audioDuration": 6.864,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "own-text",
+    "kind": "live",
+    "segment": "own-text",
+    "minSeconds": 11,
+    "vo": "Try your own text. Scan different text, and paste Steam's subscriber agreement \u2014 7,726 words. The scanner catches the unilateral amendment and the termination-without-notice clause, each with its exact sentence.",
+    "audioDuration": 15.408,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "arch",
+    "kind": "slide",
+    "minSeconds": 11,
+    "vo": "How it works: your text goes through 51 deterministic rules \u2014 patterns with negation guards \u2014 right in the browser. No AI calls, no backend. Each finding carries its verbatim quote.",
+    "audioDuration": 13.08,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "proof",
+    "kind": "slide",
+    "minSeconds": 13,
+    "vo": "Before any interface existed, the ruleset was tested against six real policies. 132 flags. 2.3 percent false positives. And every arbitration, indemnification, unilateral-change and termination clause caught.",
+    "audioDuration": 16.848,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  },
+  {
+    "id": "close",
+    "kind": "slide",
+    "minSeconds": 10,
+    "vo": "Reading this by hand takes about 49 minutes. ClauseFinder takes seconds. It's live now \u2014 paste the next terms of service you're about to accept. Every rule is readable on GitHub.",
+    "audioDuration": 12.12,
+    "voice": "qwen3-tts-12hz-1.7b:ryan",
+    "ttsProvider": "vultr"
+  }
+]

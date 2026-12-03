@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:03,047
+Reading this by hand takes about 49 minutes.
+
+2
+00:00:03,047 --> 00:00:04,917
+ClauseFinder takes seconds.
+
+3
+00:00:04,917 --> 00:00:09,834
+It's live now — paste the next terms of service you're about to accept.
+
+4
+00:00:09,834 --> 00:00:12,120
+Every rule is readable on GitHub.

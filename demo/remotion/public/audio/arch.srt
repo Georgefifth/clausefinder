@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:00,961
+How it works:
+
+2
+00:00:00,961 --> 00:00:05,469
+your text goes through 51 deterministic rules — patterns with
+
+3
+00:00:05,469 --> 00:00:08,351
+negation guards — right in the browser.
+
+4
+00:00:08,351 --> 00:00:10,125
+No AI calls, no backend.
+
+5
+00:00:10,125 --> 00:00:13,080
+Each finding carries its verbatim quote.

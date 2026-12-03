@@ -1,0 +1,21 @@
+{
+  "mode": "light",
+  "sourceUrl": "https://devwoc.vercel.app",
+  "detectedAt": "2026-12-03T16:50:57.426Z",
+  "theme": {
+    "bg": "#fcfcfc",
+    "surface": "#ffffff",
+    "ink": "#0d0d0d",
+    "muted": "#686868",
+    "accent": "#7c4dff",
+    "accentSoft": "#eae4fc",
+    "warn": "#b45309",
+    "warnSoft": "#fef3c7",
+    "danger": "#b91c1c",
+    "rule": "#d6d6d6",
+    "stageBg": "#111820",
+    "stageInk": "#f6f3ee",
+    "fontDisplay": "Geist, system-ui, sans-serif",
+    "fontSans": "Geist, system-ui, sans-serif"
+  }
+}

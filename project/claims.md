@@ -15,4 +15,10 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | the ruleset was tested against six real policies: Apple, Discord, Google, Microsoft, Spotify, Steam | evidence/ruleset-validation/corpus | file |
 | pasting the full Discord ToS yields findings for rules ARB-1, ARB-4, CAW-1, IND-1, TRM-1 | node scripts/smoke-ruleset.ts | cmd |
 | ordinary prose produces no findings | node scripts/smoke-ruleset.ts | cmd |
+| the ruleset's kill threshold was 25% false positives — validation measured 2.3% | evidence/ruleset-validation/report.md | file |
+| pasting the full Discord Terms of Service returns 22 findings | evaluation/fixture-results.md | file |
+| pasting Steam's Subscriber Agreement (7,726 words) catches the unilateral-change rule (UNI-1) and termination without notice (TRM-2) | evaluation/fixture-results.md | file |
+| nothing you paste leaves the browser tab — no uploads, no accounts, no API keys, no analytics | evidence/eval/slice-r2/desktop-r2-results.json | file |
+| no AI model calls and no backend — the scan is a deterministic ruleset running client-side | src/engine/rules.ts | file |
+| a 9,769-word policy takes about 49 minutes to read at 200 words per minute — the report shows the reading time it saves | evidence/eval/final-fixtures/fixtures-live-rerun.json | file |
 

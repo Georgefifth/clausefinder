@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:04,271
+Click a finding, and the sentence lights up in your own document.
+
+2
+00:00:04,271 --> 00:00:07,951
+You don't trust a score — you verify the words yourself.
+
+3
+00:00:07,951 --> 00:00:11,040
+Nothing you paste ever leaves your browser tab.

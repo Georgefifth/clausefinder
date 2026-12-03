@@ -1,0 +1,171 @@
+{
+  "ok": true,
+  "attempt": 1,
+  "maxAttempts": 2,
+  "exhaustedRetries": false,
+  "video": "/home/yap/Hack/devwoc/submission/assets/demo.mp4",
+  "durationSec": 116.971,
+  "sizeBytes": 22275989,
+  "bitRate": 1523522,
+  "videoStream": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1"
+  },
+  "audioStream": {
+    "codec": "aac"
+  },
+  "decodeClean": true,
+  "decodeErrors": null,
+  "loudness": {
+    "integratedLufs": -16.24,
+    "truePeakDbTp": -1.47,
+    "lra": 4.1
+  },
+  "silenceFinal": {
+    "count": 0,
+    "maxSec": 0,
+    "gaps": []
+  },
+  "silenceVoiceOnly": {
+    "count": 8,
+    "maxSec": 1.076,
+    "gaps": [
+      {
+        "startSec": 12.119,
+        "endSec": 13.194,
+        "durationSec": 1.076
+      },
+      {
+        "startSec": 25.039,
+        "endSec": 25.94,
+        "durationSec": 0.901
+      },
+      {
+        "startSec": 36.535,
+        "endSec": 37.431,
+        "durationSec": 0.896
+      },
+      {
+        "startSec": 48.304,
+        "endSec": 49.227,
+        "durationSec": 0.924
+      },
+      {
+        "startSec": 55.945,
+        "endSec": 56.828,
+        "durationSec": 0.882
+      },
+      {
+        "startSec": 72.098,
+        "endSec": 73.128,
+        "durationSec": 1.03
+      },
+      {
+        "startSec": 86.058,
+        "endSec": 86.96,
+        "durationSec": 0.903
+      },
+      {
+        "startSec": 103.654,
+        "endSec": 104.56,
+        "durationSec": 0.906
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "streams_and_resolution",
+      "status": "PASS",
+      "observed": "1920x1080, dur=117.0s",
+      "threshold": "video+audio, width>=1280, dur>1s"
+    },
+    {
+      "name": "decode_clean",
+      "status": "PASS",
+      "observed": "clean",
+      "threshold": "0 decode errors"
+    },
+    {
+      "name": "voice_silence_gap",
+      "status": "PASS",
+      "observed": "1.076s (8 gaps)",
+      "threshold": "PASS<=1.5s, hard FAIL>3.0s"
+    },
+    {
+      "name": "loudness_lufs",
+      "status": "PASS",
+      "observed": "-16.24 LUFS, peak -1.47 dBTP",
+      "threshold": "target -16 +-2.5 LUFS, peak <=0 dBTP"
+    },
+    {
+      "name": "product_first_entry",
+      "status": "PASS",
+      "observed": "12.93s",
+      "threshold": "<= 45.0s before live UI"
+    },
+    {
+      "name": "live_product_ratio",
+      "status": "PASS",
+      "observed": "52.4%",
+      "threshold": ">= 50% target (FAIL < 42%)"
+    },
+    {
+      "name": "narration_wpm",
+      "status": "PASS",
+      "observed": "138.4 WPM",
+      "threshold": "target 135-175 WPM (FAIL <115 or >195)"
+    },
+    {
+      "name": "spotlight_bounds",
+      "status": "PASS",
+      "observed": "all in bounds",
+      "threshold": "all rects within [0..100]%"
+    },
+    {
+      "name": "srt_sidecar",
+      "status": "PASS",
+      "observed": "36 cues",
+      "threshold": ">= 1 subtitle cue"
+    }
+  ],
+  "failedCount": 0,
+  "warnCount": 0,
+  "contactSheet24": "/home/yap/Hack/devwoc/evidence/demo-verify/contact-24.jpg",
+  "contactSheet": "/home/yap/Hack/devwoc/evidence/demo-verify/contact.jpg",
+  "frames": [
+    {
+      "timeSec": 2.44,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f01-2.4s.png"
+    },
+    {
+      "timeSec": 12.18,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f02-12.2s.png"
+    },
+    {
+      "timeSec": 31.55,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f03-31.6s.png"
+    },
+    {
+      "timeSec": 43.2,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f04-43.2s.png"
+    },
+    {
+      "timeSec": 65.8,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f05-65.8s.png"
+    },
+    {
+      "timeSec": 90.17,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f06-90.2s.png"
+    },
+    {
+      "timeSec": 99.91,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f07-99.9s.png"
+    },
+    {
+      "timeSec": 114.53,
+      "file": "/home/yap/Hack/devwoc/evidence/demo-verify/frames/f08-114.5s.png"
+    }
+  ]
+}
