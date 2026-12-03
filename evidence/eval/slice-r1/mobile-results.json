@@ -1,0 +1,154 @@
+{
+  "results": [
+    {
+      "name": "INFO-m-landing-metrics",
+      "ok": true,
+      "sw": 390,
+      "cw": 390,
+      "btns": [
+        {
+          "t": "Find the red flags",
+          "h": 48,
+          "w": 342
+        },
+        {
+          "t": "Try a real example",
+          "h": 48,
+          "w": 342
+        },
+        {
+          "t": "See the 51 rules",
+          "h": 45,
+          "w": 123
+        }
+      ]
+    },
+    {
+      "name": "m0-landing-no-hscroll-buttons-44",
+      "ok": true,
+      "ms": 5
+    },
+    {
+      "name": "INFO-m-stack-order",
+      "ok": true,
+      "order": {
+        "summary": 24,
+        "cards": 376,
+        "source": 7338
+      }
+    },
+    {
+      "name": "INFO-m-card-body-tap",
+      "ok": true,
+      "bodyAct": 0,
+      "note": "body tap did nothing"
+    },
+    {
+      "name": "m10-tap-finding-scrolls-and-highlights",
+      "ok": true,
+      "ms": 2749
+    },
+    {
+      "name": "INFO-m-report-buttons",
+      "ok": true,
+      "m": [
+        {
+          "t": "Scan different text",
+          "h": 74,
+          "w": 150
+        },
+        {
+          "t": "Copy report",
+          "h": 74,
+          "w": 150
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See it in the text",
+          "h": 44,
+          "w": 107
+        },
+        {
+          "t": "See the 51 rules",
+          "h": 45,
+          "w": 123
+        }
+      ]
+    },
+    {
+      "name": "m-report-primary-44-and-full-width",
+      "ok": true,
+      "ms": 1
+    },
+    {
+      "name": "m11-not-legal-advice-report-state",
+      "ok": true,
+      "ms": 1098
+    },
+    {
+      "name": "INFO-m-inspector-small-targets",
+      "ok": true,
+      "small": []
+    },
+    {
+      "name": "m-inspector-tap-targets",
+      "ok": true,
+      "ms": 60
+    },
+    {
+      "name": "m-console-clean",
+      "ok": true,
+      "errors": []
+    }
+  ],
+  "errors": []
+}

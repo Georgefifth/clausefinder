@@ -51,8 +51,9 @@ export function SummaryBar({
         <CountChip severity="low" count={counts.standard} />
       </div>
       <p className="saved">
-        Reading time saved: about {minutes} minute{minutes === 1 ? "" : "s"} · {words} words
+        Reading time saved: about {minutes} minute{minutes === 1 ? "" : "s"} ({words.toLocaleString("en-US")} words)
       </p>
+      <span className="summary-legal">Not legal advice.</span>
       <div className="summary-actions">
         <button type="button" className="btn btn-secondary btn-edit" onClick={onEdit}>
           <PencilLine aria-hidden="true" size={16} />

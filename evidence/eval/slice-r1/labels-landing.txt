@@ -1,0 +1,15 @@
+ClauseFinder
+
+Paste any terms of service.
+See what you're agreeing to.
+
+The scan runs in this tab, with 51 deterministic rules you can read. Nothing is uploaded and nothing is saved.
+
+Paste the terms of service here
+Find the red flags
+Try a real example
+
+Your text never leaves this tab, and nothing is saved — refreshing clears it. No uploads, no accounts, no API keys.
+
+Not legal advice.
+See the 51 rules

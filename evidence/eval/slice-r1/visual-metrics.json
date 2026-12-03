@@ -1,0 +1,19 @@
+{
+  "legalVisibleInFold_1366": "below-fold",
+  "copyBtn_1366": {
+    "top": 37,
+    "left": 1078,
+    "w": 164,
+    "h": 44
+  },
+  "legalVisibleInFold_390": "below-fold",
+  "copyBtn_390": {
+    "top": 175,
+    "left": 199,
+    "w": 150,
+    "h": 74
+  },
+  "zoom_hscroll": false,
+  "zoom_controlsVisible": 0,
+  "offlineScan": "works"
+}

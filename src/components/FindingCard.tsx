@@ -50,7 +50,10 @@ export function FindingCard({
   onJump: () => void;
 }) {
   return (
-    <article className={`card sev-border-${finding.severity}${active ? " card-active" : ""}`}>
+    <article
+      className={`card sev-border-${finding.severity}${active ? " card-active" : ""}`}
+      onClick={onJump}
+    >
       <p className="card-top">
         <SeverityMark severity={finding.severity} />
         <span className="card-family">{finding.family}</span>
@@ -71,7 +74,10 @@ export function FindingCard({
       <button
         type="button"
         className="jump-btn"
-        onClick={onJump}
+        onClick={(e) => {
+          e.stopPropagation();
+          onJump();
+        }}
         aria-label={`Show this sentence in your text (finding ${index + 1} of the list, ${finding.ruleName})`}
       >
         See it in the text

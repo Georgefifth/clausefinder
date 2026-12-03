@@ -1,0 +1,181 @@
+10
+Serious
+1
+Worth knowing
+0
+Standard
+
+Reading time saved: about 4 minutes · 898 words
+
+Scan different text
+Copy report
+
+Example: an excerpt of Discord's real Terms of Service (effective December 15, 2026).
+
+SERIOUS
+YOUR CONTENT
+
+Broad licence to your content
+LIC-1
+“Your content is yours, but you give us a license (which is a form of permission) to it when you use Discord.”
+
+IN PLAIN ENGLISH
+You hand the company a licence to use what you post — sometimes to profit from it.
+
+WHAT YOU CAN DO
+You usually still own it, but the licence can cover commercial reuse — check the adjectives.
+
+See it in the text
+
+SERIOUS
+YOUR CONTENT
+
+Broad licence to your content
+LIC-1
+“But by using our services, you grant us a license to use, reproduce, distribute, create derivative works of, display, and perform your content.”
+
+IN PLAIN ENGLISH
+You hand the company a licence to use what you post — sometimes to profit from it.
+
+WHAT YOU CAN DO
+You usually still own it, but the licence can cover commercial reuse — check the adjectives.
+
+See it in the text
+
+SERIOUS
+YOUR CONTENT
+
+Licence is perpetual and irrevocable
+LIC-2
+“This license is worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license), sublicensable, and transferable.”
+
+IN PLAIN ENGLISH
+The licence cannot be taken back (irrevocable), never expires (perpetual) and applies worldwide.
+
+WHAT YOU CAN DO
+Even deleting your account may not undo what was already licensed.
+
+See it in the text
+
+SERIOUS
+THEY CAN END YOUR ACCOUNT
+
+Account can end at any time
+TRM-1
+“Subject to applicable law, we reserve the right to suspend or terminate your account and/or your access to some or all of our services with or without notice, at our discretion for any reason, including but not limited to the following reasons:”
+
+IN PLAIN ENGLISH
+The company can end or suspend your account whenever it wants, with no reason.
+
+WHAT YOU CAN DO
+Export anything you care about — this clause means no warning is owed.
+
+See it in the text
+
+SERIOUS
+YOU PAY THEIR LEGAL COSTS
+
+You indemnify the company
+IND-1
+“You will indemnify and hold Discord and its officers, directors, employees and agents harmless from and against any claims, liabilities, damages, and costs (including reasonable legal and accounting fees) related to (a) your access to or use of our services or third-party services, (b) your content, (c) your violation of these terms, or (d) your negligence or willful misconduct.”
+
+IN PLAIN ENGLISH
+If someone sues the company over something you did or posted, you pay their damages and legal costs.
+
+WHAT YOU CAN DO
+This is standard but broad — bear it in mind before posting or reselling anything.
+
+See it in the text
+
+SERIOUS
+GOING TO COURT
+
+Class action waiver
+CAW-1
+“You agree that any Dispute between you and Discord that for any reason is not subject to the "Agreement to Arbitrate" section below may only be pursued by you on an individual basis, and you may not bring a claim as a plaintiff or a class member in a class, collective, or representative action.”
+
+IN PLAIN ENGLISH
+You cannot join other users in a group lawsuit against the company.
+
+WHAT YOU CAN DO
+Group claims are how small individual losses become actionable — note this before counting on one.
+
+See it in the text
+
+SERIOUS
+GOING TO COURT
+
+Binding arbitration
+ARB-1
+“Only after engaging in the Informal Dispute Resolution process set forth in these Terms, and only after those efforts fail to resolve the Dispute, then either Party may initiate binding arbitration as the sole means to resolve Disputes, subject to the terms of this Agreement to Arbitrate and the applicable arbitration rules.”
+
+IN PLAIN ENGLISH
+Disputes with the company go to a private arbitrator, not a public court.
+
+WHAT YOU CAN DO
+Look for an opt-out clause — it often has a deadline (commonly 30 days after you sign up) and a mailing address.
+
+See it in the text
+
+SERIOUS
+GOING TO COURT
+
+Jury trial waived
+ARB-4
+“ARBITRATION MEANS THAT YOU WAIVE YOUR RIGHT TO A JURY TRIAL.”
+
+IN PLAIN ENGLISH
+You give up the right to have a jury decide your case.
+
+WHAT YOU CAN DO
+This usually travels with arbitration — the opt-out route may restore it.
+
+See it in the text
+
+SERIOUS
+GOING TO COURT
+
+Jury trial waived
+ARB-4
+“YOU HEREBY ACKNOWLEDGE AND AGREE THAT YOU AND DISCORD ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY TO THE MAXIMUM EXTENT PERMITTED BY LAW. ‍Opt-out.”
+
+IN PLAIN ENGLISH
+You give up the right to have a jury decide your case.
+
+WHAT YOU CAN DO
+This usually travels with arbitration — the opt-out route may restore it.
+
+See it in the text
+
+SERIOUS
+THEY CAN CHANGE THE TERMS
+
+Terms can change at any time
+UNI-1
+“We may decide to update these terms for any reason including: (1) to reflect changes to our services or our business, (2) for legal or regulatory reasons, (3) to prevent abuse on or of our services, or (4) to better protect or serve users of our services.”
+
+IN PLAIN ENGLISH
+The company can change the contract whenever it wants, without asking you.
+
+WHAT YOU CAN DO
+The version you agreed to is not the one that applies later — check back occasionally.
+
+See it in the text
+
+WORTH KNOWING
+THEY CAN CHANGE THE TERMS
+
+Continued use counts as agreement
+UNI-3
+“If you continue to use our services after the changes have taken effect, it means that you agree to the changes.”
+
+IN PLAIN ENGLISH
+If you keep using the service after a change, you are treated as accepting the new terms.
+
+WHAT YOU CAN DO
+The only refusal this clause recognises is leaving — decide before the next time you open the app.
+
+See it in the text
+Your text, with every flag marked
+
+Your content is yours, but you give us a license (which is a form of permission) to it when you use Discord. Your content may be protected by certain intellectual property rights. We don't own those. But by using our services, you grant us a license to use, reproduce, distribute, create derivative works of, display, and perform your content. The rights you gran

@@ -1,0 +1,122 @@
+{
+  "results": [
+    {
+      "name": "INFO-example-kept-on-edit-back",
+      "ok": true,
+      "exampleCards": 11,
+      "keptLen": 5442
+    },
+    {
+      "name": "INFO-discord-scan-timing",
+      "ok": true,
+      "fillMs": 110,
+      "scanMs": 73
+    },
+    {
+      "name": "c04-example-loaded-then-own-paste",
+      "ok": true,
+      "ms": 319
+    },
+    {
+      "name": "INFO-discord-findings",
+      "ok": true,
+      "total": 22,
+      "uniq": [
+        "LIC-1",
+        "LIC-2",
+        "TRM-1",
+        "IND-1",
+        "CAW-1",
+        "ARB-1",
+        "ARB-4",
+        "ARB-2",
+        "UNI-1",
+        "CRE-1",
+        "ACC-1",
+        "LIA-4",
+        "VEN-1",
+        "UNI-3",
+        "LIA-3",
+        "VEN-2"
+      ]
+    },
+    {
+      "name": "c04-discord-expected-rules",
+      "ok": true,
+      "ms": 4
+    },
+    {
+      "name": "c04-all-discord-quotes-verbatim",
+      "ok": true,
+      "ms": 36
+    },
+    {
+      "name": "c04-trm1-click-highlights",
+      "ok": true,
+      "ms": 1648
+    },
+    {
+      "name": "INFO-discord-summary",
+      "ok": true,
+      "saved": "Reading time saved: about 49 minutes · 9769 words"
+    },
+    {
+      "name": "c09-discord-summary-math",
+      "ok": true,
+      "ms": 2
+    },
+    {
+      "name": "c05-copy-after-discord",
+      "ok": true,
+      "ms": 75
+    },
+    {
+      "name": "INFO-empty-state-text",
+      "ok": true,
+      "emptyTxt": "No red flags found in this text.\n\nThat's rare — you can still read the full text beside this list."
+    },
+    {
+      "name": "c06-clear-then-new-doc",
+      "ok": true,
+      "ms": 104
+    },
+    {
+      "name": "e2-copy-empty-state",
+      "ok": true,
+      "ms": 71
+    },
+    {
+      "name": "INFO-prose-no-findings",
+      "ok": true
+    },
+    {
+      "name": "e3-ordinary-prose-no-fabrication",
+      "ok": true,
+      "ms": 694
+    },
+    {
+      "name": "e1-short-input-0-199-201",
+      "ok": true,
+      "ms": 178
+    },
+    {
+      "name": "INFO-msft",
+      "ok": true,
+      "totalMs": 886,
+      "findings": 27,
+      "responded": true,
+      "respondMs": 99
+    },
+    {
+      "name": "e4-microsoft-large-paste",
+      "ok": true,
+      "ms": 921
+    },
+    {
+      "name": "repro-console-clean",
+      "ok": true,
+      "errors": []
+    }
+  ],
+  "errors": []
+}

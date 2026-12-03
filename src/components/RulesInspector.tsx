@@ -6,6 +6,7 @@ const families = [...new Set(RULES.map((r) => r.family))];
 export function RulesInspector() {
   return (
     <div className="rules">
+      <p className="rules-legal">Not legal advice.</p>
       <h1>The {RULES.length} rules, in plain words</h1>
       <p className="rules-intro">
         Every rule the scanner can match, with the plain-English meaning it shows. Family names

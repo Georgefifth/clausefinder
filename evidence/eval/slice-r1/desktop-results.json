@@ -1,0 +1,310 @@
+{
+  "results": [
+    {
+      "name": "c12-not-legal-advice-on-landing",
+      "ok": true,
+      "ms": 15
+    },
+    {
+      "name": "c01-example-under-10s",
+      "ok": true,
+      "ms": 63
+    },
+    {
+      "name": "c01-example-label",
+      "ok": true,
+      "ms": 2
+    },
+    {
+      "name": "c02-five-elements-on-a-finding",
+      "ok": true,
+      "ms": 8
+    },
+    {
+      "name": "INFO-example-finding-count",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "c02-all-cards-have-five-elements",
+      "ok": true,
+      "ms": 57
+    },
+    {
+      "name": "c03-every-quote-verbatim-in-source",
+      "ok": true,
+      "ms": 17
+    },
+    {
+      "name": "INFO-card-body-click-activates",
+      "ok": true,
+      "activeAfterBody": 0
+    },
+    {
+      "name": "c03-click-finding-works",
+      "ok": true,
+      "ms": 2165
+    },
+    {
+      "name": "INFO-summary-example",
+      "ok": true,
+      "saved": "Reading time saved: about 4 minutes · 898 words",
+      "countsTxt": "10\nSerious\n1\nWorth knowing\n0\nStandard"
+    },
+    {
+      "name": "c09-summary-bar-math",
+      "ok": true,
+      "ms": 7
+    },
+    {
+      "name": "c05-copy-report-exact-note",
+      "ok": true,
+      "ms": 66
+    },
+    {
+      "name": "INFO-requests",
+      "ok": true,
+      "requests": [
+        {
+          "url": "https://devwoc.vercel.app/",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Cn1XYVWQ.js",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Xr0Diml2.css",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFU.woff2",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Cn1XYVWQ.js",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Xr0Diml2.css",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFU.woff2",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Cn1XYVWQ.js",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Xr0Diml2.css",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFU.woff2",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Cn1XYVWQ.js",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://devwoc.vercel.app/assets/index-Xr0Diml2.css",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFU.woff2",
+          "method": "GET",
+          "post": ""
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+          "method": "GET",
+          "post": ""
+        }
+      ]
+    },
+    {
+      "name": "c07-no-network-during-use",
+      "ok": true,
+      "ms": 0
+    },
+    {
+      "name": "INFO-inspector",
+      "ok": true,
+      "n": 51,
+      "families": 13,
+      "sample": {
+        "id": "ARB-1",
+        "name": "Binding arbitration"
+      }
+    },
+    {
+      "name": "c08-rules-inspector-51",
+      "ok": true,
+      "ms": 53
+    },
+    {
+      "name": "c11-not-legal-advice-on-inspector",
+      "ok": true,
+      "ms": 2
+    },
+    {
+      "name": "c08-inspector-back-to-report",
+      "ok": true,
+      "ms": 35
+    },
+    {
+      "name": "c11-not-legal-advice-on-report",
+      "ok": true,
+      "ms": 1
+    },
+    {
+      "name": "INFO-autofocus",
+      "ok": true,
+      "focused": "tos-input"
+    },
+    {
+      "name": "INFO-tab-seen",
+      "ok": true,
+      "seen": [
+        {
+          "label": "Find the red flags",
+          "outline": true,
+          "ring": true
+        },
+        {
+          "label": "Try a real example",
+          "outline": true,
+          "ring": false
+        },
+        {
+          "label": "See the 51 rules",
+          "outline": true,
+          "ring": false
+        },
+        {
+          "label": "BODY",
+          "outline": false,
+          "ring": false
+        }
+      ]
+    },
+    {
+      "name": "k01-tab-order-and-focus-visible",
+      "ok": true,
+      "ms": 583
+    },
+    {
+      "name": "INFO-dblclick-cards",
+      "ok": true,
+      "cards": 11,
+      "dupes": 0
+    },
+    {
+      "name": "e01-double-click-no-damage",
+      "ok": true,
+      "ms": 468
+    },
+    {
+      "name": "e02-refresh-clears-and-works",
+      "ok": true,
+      "ms": 599
+    },
+    {
+      "name": "INFO-back-from-inspector",
+      "ok": true,
+      "histLen": 2,
+      "before": "https://devwoc.vercel.app/",
+      "nowUrl": "about:blank",
+      "landedOn": {
+        "rows": 0
+      }
+    },
+    {
+      "name": "OBS-back-leaves-app",
+      "ok": false,
+      "note": "Back from inspector left the app to about:blank",
+      "histLen": 2
+    },
+    {
+      "name": "e03-browser-back-from-inspector",
+      "ok": true,
+      "ms": 759
+    },
+    {
+      "name": "console-clean",
+      "ok": true,
+      "errors": []
+    }
+  ],
+  "timeline": [
+    "0.8s landing loaded ",
+    "0.9s report appeared 63ms",
+    "1.0s clicking example (stranger path) +63ms to report"
+  ],
+  "errors": []
+}

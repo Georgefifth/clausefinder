@@ -1,0 +1,60 @@
+ClauseFinder — red flags report
+10 Serious · 1 Worth knowing · 0 Standard · 898 words · about 4 minutes of reading skipped
+
+[Serious] Broad licence to your content (LIC-1)
+"Your content is yours, but you give us a license (which is a form of permission) to it when you use Discord."
+Plain English: You hand the company a licence to use what you post — sometimes to profit from it.
+What you can do: You usually still own it, but the licence can cover commercial reuse — check the adjectives.
+
+[Serious] Broad licence to your content (LIC-1)
+"But by using our services, you grant us a license to use, reproduce, distribute, create derivative works of, display, and perform your content."
+Plain English: You hand the company a licence to use what you post — sometimes to profit from it.
+What you can do: You usually still own it, but the licence can cover commercial reuse — check the adjectives.
+
+[Serious] Licence is perpetual and irrevocable (LIC-2)
+"This license is worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license), sublicensable, and transferable."
+Plain English: The licence cannot be taken back (irrevocable), never expires (perpetual) and applies worldwide.
+What you can do: Even deleting your account may not undo what was already licensed.
+
+[Serious] Account can end at any time (TRM-1)
+"Subject to applicable law, we reserve the right to suspend or terminate your account and/or your access to some or all of our services with or without notice, at our discretion for any reason, including but not limited to the following reasons:"
+Plain English: The company can end or suspend your account whenever it wants, with no reason.
+What you can do: Export anything you care about — this clause means no warning is owed.
+
+[Serious] You indemnify the company (IND-1)
+"You will indemnify and hold Discord and its officers, directors, employees and agents harmless from and against any claims, liabilities, damages, and costs (including reasonable legal and accounting fees) related to (a) your access to or use of our services or third-party services, (b) your content, (c) your violation of these terms, or (d) your negligence or willful misconduct."
+Plain English: If someone sues the company over something you did or posted, you pay their damages and legal costs.
+What you can do: This is standard but broad — bear it in mind before posting or reselling anything.
+
+[Serious] Class action waiver (CAW-1)
+"You agree that any Dispute between you and Discord that for any reason is not subject to the "Agreement to Arbitrate" section below may only be pursued by you on an individual basis, and you may not bring a claim as a plaintiff or a class member in a class, collective, or representative action."
+Plain English: You cannot join other users in a group lawsuit against the company.
+What you can do: Group claims are how small individual losses become actionable — note this before counting on one.
+
+[Serious] Binding arbitration (ARB-1)
+"Only after engaging in the Informal Dispute Resolution process set forth in these Terms, and only after those efforts fail to resolve the Dispute, then either Party may initiate binding arbitration as the sole means to resolve Disputes, subject to the terms of this Agreement to Arbitrate and the applicable arbitration rules."
+Plain English: Disputes with the company go to a private arbitrator, not a public court.
+What you can do: Look for an opt-out clause — it often has a deadline (commonly 30 days after you sign up) and a mailing address.
+
+[Serious] Jury trial waived (ARB-4)
+"ARBITRATION MEANS THAT YOU WAIVE YOUR RIGHT TO A JURY TRIAL."
+Plain English: You give up the right to have a jury decide your case.
+What you can do: This usually travels with arbitration — the opt-out route may restore it.
+
+[Serious] Jury trial waived (ARB-4)
+"YOU HEREBY ACKNOWLEDGE AND AGREE THAT YOU AND DISCORD ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+‍Opt-out."
+Plain English: You give up the right to have a jury decide your case.
+What you can do: This usually travels with arbitration — the opt-out route may restore it.
+
+[Serious] Terms can change at any time (UNI-1)
+"We may decide to update these terms for any reason including: (1) to reflect changes to our services or our business, (2) for legal or regulatory reasons, (3) to prevent abuse on or of our services, or (4) to better protect or serve users of our services."
+Plain English: The company can change the contract whenever it wants, without asking you.
+What you can do: The version you agreed to is not the one that applies later — check back occasionally.
+
+[Worth knowing] Continued use counts as agreement (UNI-3)
+"If you continue to use our services after the changes have taken effect, it means that you agree to the changes."
+Plain English: If you keep using the service after a change, you are treated as accepting the new terms.
+What you can do: The only refusal this clause recognises is leaving — decide before the next time you open the app.
+
+Scanned by ClauseFinder with 51 deterministic rules, in your browser. Not legal advice.

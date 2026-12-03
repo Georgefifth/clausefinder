@@ -24,10 +24,36 @@ export function App() {
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
   const scrollToken = useRef(0);
   const sourceRef = useRef<HTMLDivElement | null>(null);
+  const returnView = useRef<View>("home");
+  const pushedRules = useRef(false);
+  const popBound = useRef(false);
 
   const isExample = result !== null && text === exampleText;
   const textWords = text.trim() ? text.trim().split(/\s+/).length : 0;
   const readyToScan = text.trim().length >= MIN_CHARS;
+
+  function openRules() {
+    returnView.current = view === "rules" ? returnView.current : view;
+    window.history.pushState({ cfRules: true }, "");
+    pushedRules.current = true;
+    if (!popBound.current) {
+      popBound.current = true;
+      window.addEventListener("popstate", () => {
+        pushedRules.current = false;
+        setView((v) => (v === "rules" ? returnView.current : v));
+      });
+    }
+    setView("rules");
+  }
+
+  function closeRules() {
+    if (pushedRules.current) {
+      pushedRules.current = false;
+      window.history.back();
+    } else {
+      setView(returnView.current);
+    }
+  }
 
   function runScan(input: string) {
     if (input.trim().length < MIN_CHARS) {
@@ -67,12 +93,12 @@ export function App() {
     return (
       <div className="page">
         <main className="wrap rules-wrap">
-          <button type="button" className="btn btn-ghost btn-back" onClick={() => setView(result ? "report" : "home")}>
+          <button type="button" className="btn btn-ghost btn-back" onClick={closeRules}>
             <ChevronLeft aria-hidden="true" size={18} /> Back
           </button>
           <RulesInspector />
         </main>
-        <Footer onRules={() => setView(result ? "report" : "home")} rulesActive />
+        <Footer onRules={closeRules} rulesActive />
       </div>
     );
   }
@@ -124,7 +150,7 @@ export function App() {
             <SourcePane ref={sourceRef} text={text} findings={result.findings} active={active} />
           </div>
         </main>
-        <Footer onRules={() => setView("rules")} />
+        <Footer onRules={openRules} />
       </div>
     );
   }
@@ -195,7 +221,7 @@ export function App() {
           </span>
         </p>
       </main>
-      <Footer onRules={() => setView("rules")} />
+      <Footer onRules={openRules} />
     </div>
   );
 }

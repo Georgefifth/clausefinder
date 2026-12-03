@@ -681,6 +681,20 @@ textarea[aria-invalid="true"] {
 
 /* Mobile ----------------------------------------------------------------- */
 
+.summary-legal {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 500;
+}
+
+.rules-legal {
+  margin: 0 0 var(--sp-2);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 500;
+}
+
 @media (max-width: 900px) {
   .hero {
     padding-top: var(--sp-8);
@@ -697,10 +711,20 @@ textarea[aria-invalid="true"] {
   .summary-actions {
     width: 100%;
     margin-left: 0;
+    display: grid;
+    gap: var(--sp-2);
   }
 
   .summary-actions .btn {
-    flex: 1;
+    width: 100%;
+  }
+
+  .summary-actions .btn-primary {
+    order: 1;
+  }
+
+  .summary-actions .btn-edit {
+    order: 2;
   }
 
   .workspace {
