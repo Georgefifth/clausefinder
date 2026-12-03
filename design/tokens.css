@@ -1,6 +1,9 @@
 /* ClauseFinder design tokens — compiled from design/direction.md (product-grade).
    One spacing scale, one radius scale, one accent, three elevation levels. */
 
+/* Font loading with safe fallbacks — the app works if the CDN is unreachable. */
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap");
+
 :root {
   /* Palette — canonical token names used by every component */
   --bg-canvas: #fcfcfc;      /* page background everywhere */
@@ -64,6 +67,3 @@
   --content-narrow: 720px;
   --content-wide: 1200px;
 }
-
-/* Font loading with safe fallbacks — the app works if the CDN is unreachable. */
-@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap");

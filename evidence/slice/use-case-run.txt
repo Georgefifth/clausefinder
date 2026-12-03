@@ -1,7 +1,7 @@
-# Representative product-use case run — 2026-12-03T15:32:44.226Z
+# Representative product-use case run — 2026-12-03T15:41:17.356Z
 - Input: full Discord Terms of Service (evidence/ruleset-validation/corpus/discord.txt, 9769 words, fetched 2026-12-03) — independent of the bundled example excerpt.
-- URL: http://localhost:5173
-- Steps: pasted the full ToS into the input → clicked "Find the red flags" → report rendered in 224 ms.
+- URL: https://devwoc.vercel.app
+- Steps: pasted the full ToS into the input → clicked "Find the red flags" → report rendered in 201 ms.
 - Observed: 24 findings. Rule IDs: CAW-1, LIC-1, LIC-2, TRM-1, IND-1, ARB-1, ARB-4, ARB-2, UNI-1, CRE-1, ACC-1, LIA-4, VEN-1, UNI-3, LIA-3, VEN-2
 - Summary bar: 15 | Serious | 6 | Worth knowing | 3 | Standard |  | Reading time saved: about 49 minutes · 9769 words |  | Scan different text | Copy report
 - Expected big-4 rules (ARB-1, ARB-4, CAW-1, IND-1, TRM-1): ALL PRESENT

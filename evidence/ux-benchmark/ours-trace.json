@@ -1,0 +1,118 @@
+{
+  "product": "ours",
+  "url": "http://localhost:5173",
+  "accessed": "2026-12-03T15:41:06.249Z",
+  "viewport": "1366x625",
+  "scale": 1,
+  "actions": [
+    {
+      "n": 1,
+      "label": "click into the paste box",
+      "ms": 55
+    },
+    {
+      "n": 2,
+      "label": "paste the full Discord Terms of Service (60 KB, 1 action)",
+      "ms": 115
+    },
+    {
+      "n": 3,
+      "label": "click \"Find the red flags\"",
+      "ms": 94
+    },
+    {
+      "n": 4,
+      "label": "click the arbitration card's jump-to-source control",
+      "ms": 929
+    }
+  ],
+  "actionCount": 4,
+  "scanMs": 94,
+  "totalMs": 3111,
+  "fold": {
+    "h1": "Paste any terms of service. See what you're agreeing to.",
+    "buttons": [
+      "Find the red flags",
+      "Try a real example"
+    ],
+    "hasTextarea": true,
+    "textareaVisible": true,
+    "docHeight": 736,
+    "innerHeight": 625
+  },
+  "afterPaste": {
+    "valueLen": 60984,
+    "counter": null
+  },
+  "primaryActionGeometry": {
+    "buttonTop": 505,
+    "buttonOnScreenWithoutScrolling": true,
+    "textareaTop": 254,
+    "textareaHeight": 220,
+    "docHeight": 736,
+    "innerHeight": 625
+  },
+  "report": {
+    "cardCount": 24,
+    "families": [
+      "Going to court",
+      "Your content",
+      "They can end your account",
+      "You pay their legal costs",
+      "They can change the terms",
+      "What they owe you",
+      "Where disputes happen"
+    ],
+    "summary": "15 Serious 6 Worth knowing 3 Standard Reading time saved: about 49 minutes · 9769 words Scan different text Copy report SERIOUS GOING TO COURT Class action waiver CAW-1 “‍IMPORTANT NOTE: The section titled \"Settling Disputes Between You and Discord\" contains an arbitration clause and class-action waiver that applies to all U.S. or Canada-based Discord users.” IN PLAIN ENGLISH You cannot join other"
+  },
+  "arbitration": {
+    "present": true,
+    "jumpControl": "button",
+    "quote": "“‍IMPORTANT NOTE: The section titled \"Settling Disputes Between You and Discord\" contains an arbitration clause and class-action waiver that applies to all U.S. or Canada-based Discord users.”",
+    "verbatimInSource": true,
+    "sourceHighlight": {
+      "markCount": 48,
+      "marks": [
+        "class-action waiver",
+        "you grant us a license",
+        "you grant in this license",
+        "worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license",
+        "you grant us a non-exclusive, perpetual, irrevocable, transferable license"
+      ],
+      "activeText": "class-action waiver"
+    }
+  },
+  "coverage": {
+    "arbitration": true,
+    "indemnification": true,
+    "termination": true,
+    "retroactiveChange": true
+  },
+  "scroll": {
+    "docHeight": 852,
+    "innerHeight": 625
+  },
+  "consoleErrors": [],
+  "failedRequests": [],
+  "log": [
+    "15:41:03.885  navigate  — 696ms",
+    "15:41:04.322  screenshot  — ours-first.png (viewport only)",
+    "15:41:04.326  first-screen read  — {\"h1\":\"Paste any terms of service. See what you're agreeing to.\",\"buttons\":[\"Find the red flags\",\"Try a real example\"],\"hasTextarea\":true,\"textareaVisible\":true,\"docHeight\":736,\"innerHeight\":625}",
+    "15:41:04.381  ACTION 1: click into the paste box  — 55ms",
+    "15:41:04.496  ACTION 2: paste the full Discord Terms of Service (60 KB, 1 action)  — 115ms",
+    "15:41:04.498  field state after paste  — {\"valueLen\":60984,\"counter\":null}",
+    "15:41:04.500  primary action geometry after paste  — {\"buttonTop\":505,\"buttonOnScreenWithoutScrolling\":true,\"textareaTop\":254,\"textareaHeight\":220,\"docHeight\":736,\"innerHeight\":625}",
+    "15:41:04.630  ACTION 3: click \"Find the red flags\"  — 94ms",
+    "15:41:04.630  time from click to report  — 94ms",
+    "15:41:05.261  screenshot  — ours-outcome.png (viewport only)",
+    "15:41:05.264  report read  — cards=24 families=7",
+    "15:41:05.268  arbitration card present  — true",
+    "15:41:05.270  arbitration quote  — \"“‍IMPORTANT NOTE: The section titled \\\"Settling Disputes Between You and Discord\\\" contains an arbitration clause and class-action waiver that applies to all U.S.\"",
+    "15:41:06.201  ACTION 4: click the arbitration card's jump-to-source control  — 929ms",
+    "15:41:06.246  screenshot  — ours-verify-arbitration.png",
+    "15:41:06.247  source pane highlight  — {\"markCount\":48,\"marks\":[\"class-action waiver\",\"you grant us a license\",\"you grant in this license\",\"worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license\",\"you grant us a non-exclusive, perpetual, irrevocabl",
+    "15:41:06.248  quote verbatim in source file  — true",
+    "15:41:06.249  clause coverage in report  — {\"arbitration\":true,\"indemnification\":true,\"termination\":true,\"retroactiveChange\":true}",
+    "15:41:06.249  report scroll height  — {\"docHeight\":852,\"innerHeight\":625}"
+  ]
+}

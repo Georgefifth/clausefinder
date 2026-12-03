@@ -1,0 +1,4 @@
+QUOTE (on screen):
+“‍IMPORTANT NOTE: The section titled "Settling Disputes Between You and Discord" contains an arbitration clause and class-action waiver that applies to all U.S. or Canada-based Discord users.”
+
+VERBATIM SUBSTRING OF discord.txt: true
